@@ -850,6 +850,29 @@ def _write_grant(path: Path, key: str) -> None:
 
 MODEL_NOT_ALLOWED = "This model is not enabled for your account. Ask the Unsloth owner to allow it."
 
+MODEL_LOADING_DISABLED = (
+    "Model loading is disabled for your account. Ask the Unsloth owner to enable it."
+)
+
+
+def model_loading_allowed() -> bool:
+    """The owner-set ``can_load_models`` flag; the owner is never restricted. An unreadable
+    store fails closed, like the model allowlist."""
+    if not managed_account():
+        return True
+    from auth import storage
+
+    try:
+        return storage.account_permissions(current_account_id())[0]
+    except Exception:  # noqa: BLE001 - never grant a blocked capability on a transient error
+        return False
+
+
+def require_model_loading_allowed() -> None:
+    if not model_loading_allowed():
+        raise HTTPException(status_code = 403, detail = MODEL_LOADING_DISABLED)
+
+
 _allowlists: dict[str, tuple[int, tuple[str, ...] | None]] = {}
 _allowlists_lock = threading.Lock()
 
@@ -1151,6 +1174,7 @@ def require_model_access(
     offline: bool = False,
     hf_token = None,
 ) -> None:
+    require_model_loading_allowed()
     access_options = {"offline": True} if offline else {}
     if not model_visible(reference, repo_type = repo_type, **access_options):
         from utils.paths.path_utils import is_network_or_device_path
@@ -1191,6 +1215,7 @@ def require_media_model_access(request) -> None:
 
 def require_model_allowed(reference) -> None:
     """The allowlist alone, for routes that fetch a Hub model without the visibility gate."""
+    require_model_loading_allowed()
     if not isinstance(reference, str) or model_allowlist() is None:
         return
     reference = reference.strip()

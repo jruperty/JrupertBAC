@@ -17,6 +17,7 @@ from models.auth import (
     AccountActiveRequest,
     AccountListResponse,
     AccountModelAccessRequest,
+    AccountPermissionsRequest,
     AccountResponse,
     AccountSetupResponse,
     CreateAccountRequest,
@@ -265,6 +266,18 @@ def set_account_model_access(account_id: str, payload: AccountModelAccessRequest
         result = storage.set_account_model_allowlist(account_id, payload.model_allowlist)
     # A shared resident it may no longer use needs a fresh, gated load to join again.
     account_access.retire_resident_shares(account_id)
+    return result
+
+
+@router.put("/{account_id}/permissions", response_model = AccountResponse)
+def set_account_permissions(account_id: str, payload: AccountPermissionsRequest):
+    with _account_errors():
+        result = storage.set_account_permissions(
+            account_id, payload.can_load_models, payload.sandbox_enabled
+        )
+    if not payload.can_load_models:
+        # A shared resident it may no longer load needs a fresh, gated load to join again.
+        account_access.retire_resident_shares(account_id)
     return result
 
 

@@ -73,6 +73,33 @@ def normalize_tool_permissions(
 
 OS_SANDBOXED_TOOLS = frozenset({"python", "terminal"})
 
+SANDBOX_DISABLED_MESSAGE = (
+    "Error: Python and Terminal tools are disabled for your account. "
+    "Ask the Unsloth owner to enable them."
+)
+
+
+def account_sandbox_enabled() -> bool:
+    """The owner-set ``sandbox_enabled`` flag; the owner is never restricted. An unreadable
+    store fails closed, like the model allowlist."""
+    from utils.account_context import is_owner_context, current_account
+
+    if is_owner_context():
+        return True
+    from auth import storage
+
+    try:
+        return storage.account_permissions(current_account().account_id)[1]
+    except Exception:  # noqa: BLE001 - never grant a blocked capability on a transient error
+        return False
+
+
+def os_tool_block_message(name: str) -> Optional[str]:
+    """The refusal for a Python/Terminal call when the account's sandbox is off; None otherwise."""
+    if name not in OS_SANDBOXED_TOOLS or account_sandbox_enabled():
+        return None
+    return SANDBOX_DISABLED_MESSAGE
+
 
 def _is_computer_tool(name: str) -> bool:
     from core.inference.computer_use import is_computer_tool

@@ -184,6 +184,8 @@ def test_owner_alice_bob_endpoint_matrix(matrix, actor, operation, target):
                 "setup_status",
                 "model_allowlist",
                 "login_alias",
+                "can_load_models",
+                "sandbox_enabled",
                 "display_name",
                 "avatar_url",
             }

@@ -15977,6 +15977,11 @@ def execute_tool(
     from state.tool_policy import require_tool_access
 
     require_tool_access(disable_sandbox = disable_sandbox)
+    from state.tool_policy import os_tool_block_message
+
+    blocked = os_tool_block_message(name)
+    if blocked is not None:
+        return blocked
     logger.info(f"execute_tool: name={name}, session_id={session_id}, timeout={timeout}")
     # Set unconditionally so a stale value from this thread is never read; no reset needed.
     _REQUEST_CONTEXT_TOKENS.set(context_tokens)

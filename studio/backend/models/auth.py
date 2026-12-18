@@ -181,6 +181,13 @@ class AccountModelAccessRequest(BaseModel):
         return normalize_model_allowlist(value)
 
 
+class AccountPermissionsRequest(BaseModel):
+    can_load_models: bool = Field(description = "False blocks every model load for this account")
+    sandbox_enabled: bool = Field(
+        description = "False blocks the Python and Terminal sandbox tools for this account"
+    )
+
+
 class AccountResponse(BaseModel):
     account_id: str
     username: str
@@ -191,6 +198,8 @@ class AccountResponse(BaseModel):
     setup_status: Optional[Literal["pending", "expired", "password_not_set"]] = None
     model_allowlist: Optional[list[str]] = None
     login_alias: Optional[str] = None
+    can_load_models: bool = True
+    sandbox_enabled: bool = True
     display_name: Optional[str] = None
     avatar_url: Optional[str] = None
 

@@ -413,6 +413,9 @@ _ACCOUNT_COLUMNS = (
     ("model_allowlist", "TEXT"),
     # Owner's extra sign-in name; NULL = "unsloth" only.
     ("login_alias", "TEXT"),
+    # Owner-set capability flags for managed accounts; both default on.
+    ("can_load_models", "INTEGER NOT NULL DEFAULT 1"),
+    ("sandbox_enabled", "INTEGER NOT NULL DEFAULT 1"),
 )
 
 
@@ -866,6 +869,12 @@ def _public_account(row) -> dict:
             else None
         ),
         "login_alias": row["login_alias"] if "login_alias" in row.keys() else None,
+        "can_load_models": (
+            bool(row["can_load_models"]) if "can_load_models" in row.keys() else True
+        ),
+        "sandbox_enabled": (
+            bool(row["sandbox_enabled"]) if "sandbox_enabled" in row.keys() else True
+        ),
     }
 
 
@@ -1186,6 +1195,42 @@ def account_model_allowlist(account_id: str) -> Optional[tuple[str, ...]]:
         return None
     allowlist = _decode_model_allowlist(row["model_allowlist"])
     return None if allowlist is None else tuple(allowlist)
+
+
+def account_permissions(account_id: str) -> tuple[bool, bool]:
+    """``(can_load_models, sandbox_enabled)``. The owner is never restricted; an unreadable
+    store raises, so capability checks can fail closed instead of silently granting."""
+    conn = get_connection()
+    try:
+        row = conn.execute(
+            "SELECT role, can_load_models, sandbox_enabled FROM auth_user WHERE account_id = ?",
+            (account_id,),
+        ).fetchone()
+    finally:
+        conn.close()
+    if row is None or row["role"] == "owner":
+        return True, True
+    return bool(row["can_load_models"]), bool(row["sandbox_enabled"])
+
+
+def set_account_permissions(account_id: str, can_load_models: bool, sandbox_enabled: bool) -> dict:
+    from auth.policy import account_mutation
+
+    with account_mutation():
+        conn = get_connection()
+        try:
+            with conn:
+                conn.execute("BEGIN IMMEDIATE")
+                _managed_account(conn, account_id)
+                conn.execute(
+                    "UPDATE auth_user SET can_load_models = ?, sandbox_enabled = ? "
+                    "WHERE account_id = ?",
+                    (int(can_load_models), int(sandbox_enabled), account_id),
+                )
+                result = _public_account(_managed_account(conn, account_id))
+        finally:
+            conn.close()
+    return result
 
 
 def delete_account(account_id: str, retire) -> None:
