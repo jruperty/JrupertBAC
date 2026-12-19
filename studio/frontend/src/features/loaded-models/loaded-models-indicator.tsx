@@ -11,6 +11,7 @@ import {
 } from "@/components/ui/tooltip";
 import { useAudioWorkspaceStore } from "@/features/audio/stores/audio-workspace-store";
 import { hasAuthToken, mustChangePassword } from "@/features/auth";
+import { useAccountCapabilities } from "@/features/auth/account-capabilities";
 import { useSettingsDialogStore } from "@/features/settings/stores/settings-dialog-store";
 import { usePersistedToggle } from "@/hooks/use-persisted-toggle";
 import { useT } from "@/i18n";
@@ -140,6 +141,7 @@ function LoadedModelRow({
   onOpen: () => void;
 }) {
   const t = useT();
+  const { canLoadModels } = useAccountCapabilities();
   const label = loadedModelLabel(entry);
   const target = loadedModelTarget(entry.source, entry.workflows);
   return (
@@ -193,7 +195,7 @@ function LoadedModelRow({
             label={t("floatingPanels.loadedModels.loading")}
           />
         </span>
-      ) : (
+      ) : canLoadModels ? (
         <Tooltip>
           <TooltipTrigger asChild={true}>
             <button
@@ -224,7 +226,7 @@ function LoadedModelRow({
             {t("floatingPanels.loadedModels.ejectToFree")}
           </TooltipContent>
         </Tooltip>
-      )}
+      ) : null}
     </div>
   );
 }

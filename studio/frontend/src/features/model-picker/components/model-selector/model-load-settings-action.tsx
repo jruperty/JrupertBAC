@@ -12,6 +12,7 @@ import { Settings01Icon } from "@/lib/hugeicons-derived";
 import { cn } from "@/lib/utils";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { useHasRememberedRunSettings } from "../../model-config/remembered-run-settings";
+import { useAccountCapabilities } from "@/features/auth/account-capabilities";
 import type { ModelPickTarget } from "./types";
 
 export function ModelLoadSettingsAction({
@@ -31,7 +32,9 @@ export function ModelLoadSettingsAction({
   savedFor?: ModelPickTarget;
 }) {
   const t = useT();
+  const { canLoadModels } = useAccountCapabilities();
   const saved = useHasRememberedRunSettings(savedFor ?? null);
+  if (!canLoadModels) return null;
   return (
     <Tooltip delayDuration={0} disableHoverableContent={true}>
       <TooltipTrigger asChild={true}>
