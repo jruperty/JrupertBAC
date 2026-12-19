@@ -2,7 +2,7 @@
 // Copyright 2026-present the Unsloth AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
 
 import { BrushCleaningIcon } from "@/lib/brush-cleaning-icon";
-import { useIsAccountOwner } from "@/features/auth";
+import { useAccountCapabilities, useIsAccountOwner } from "@/features/auth";
 import { resolveSettingsTab, settingsTabVisible } from "./settings-tab-visibility";
 import { Button } from "@/components/ui/button";
 import { DropdownGlowContext } from "@/components/ui/dropdown-glow";
@@ -474,13 +474,15 @@ const SettingsPanelPane = memo(function SettingsPanelPane({
   scrollRef,
 }: SettingsPanelPaneProps) {
   const t = useT();
-  const requestedTab = resolveSettingsTab(activeTab, isOwner);
+  // Section-gated tabs (e.g. API & Deploy) resolve against the account's hidden sections.
+  const { disabledSections } = useAccountCapabilities();
+  const requestedTab = resolveSettingsTab(activeTab, isOwner, disabledSections);
   // Deferred so the nav highlight updates first; null only for a tab's first view.
   const deferredTab = useDeferredValue<SettingsTab | null>(
     requestedTab,
     shownTabs.has(requestedTab) ? undefined : null,
   );
-  const panelTab = deferredTab === null ? null : resolveSettingsTab(deferredTab, isOwner);
+  const panelTab = deferredTab === null ? null : resolveSettingsTab(deferredTab, isOwner, disabledSections);
   // A module that has already arrived renders directly: lazy() would still suspend once on it.
   // Picked once per tab while mounted, so the panel's component type never changes under it.
   const Tab = useMemo(
@@ -580,6 +582,7 @@ const SettingsPanelPane = memo(function SettingsPanelPane({
 export function SettingsDialog() {
   const t = useT();
   const isOwner = useIsAccountOwner();
+  const { disabledSections } = useAccountCapabilities();
   const stacked = useStackedLayout();
   const hubSource = useHubSource();
   const canUpgradeToFullInstall = useFullInstallUpgrade() !== null;
@@ -607,7 +610,10 @@ export function SettingsDialog() {
     },
     [attachRail],
   );
-  const visibleTabs = useMemo(() => TABS.filter((tab) => settingsTabVisible(tab.id, isOwner)), [isOwner]);
+  const visibleTabs = useMemo(
+    () => TABS.filter((tab) => settingsTabVisible(tab.id, isOwner, disabledSections)),
+    [isOwner, disabledSections],
+  );
   // A group whose every tab is hidden (a managed account) drops its heading too.
   const navGroups = useMemo(
     () =>
@@ -619,7 +625,7 @@ export function SettingsDialog() {
   );
   const open = useSettingsDialogStore((s) => s.open);
   const requestedTab = useSettingsDialogStore((s) => s.activeTab);
-  const activeTab = resolveSettingsTab(requestedTab, isOwner);
+  const activeTab = resolveSettingsTab(requestedTab, isOwner, disabledSections);
   const setActiveTab = useSettingsDialogStore((s) => s.setActiveTab);
   const closeDialog = useSettingsDialogStore((s) => s.closeDialog);
   const opener = useSettingsDialogStore((s) => s.opener);
@@ -632,7 +638,13 @@ export function SettingsDialog() {
     let cancelIdle: (() => void) | undefined;
     const timer = window.setTimeout(() => {
       cancelIdle = scheduleIdleTask(() => {
-        prefetchTab(resolveSettingsTab(useSettingsDialogStore.getState().activeTab, isOwner));
+        prefetchTab(
+          resolveSettingsTab(
+            useSettingsDialogStore.getState().activeTab,
+            isOwner,
+            disabledSections,
+          ),
+        );
         prefetchTab("keyboard-shortcuts");
       }, 2000);
     }, STARTUP_PREFETCH_DELAY_MS);
@@ -640,7 +652,7 @@ export function SettingsDialog() {
       window.clearTimeout(timer);
       cancelIdle?.();
     };
-  }, [isOwner]);
+  }, [isOwner, disabledSections]);
 
   // Prefetch other panels on idle once opened; nothing runs while closed.
   useEffect(() => {

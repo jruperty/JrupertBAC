@@ -12,7 +12,7 @@ import {
   CommandSeparator,
   CommandShortcut,
 } from "@/components/ui/command";
-import { useIsAccountOwner } from "@/features/auth";
+import { useAccountCapabilities, useIsAccountOwner } from "@/features/auth";
 import { useChatSearchStore } from "@/features/chat/stores/chat-search-store";
 import { requestFind } from "@/features/find-in-page";
 import { DIALOG_SETTINGS_SEARCH_INDEX } from "@/features/settings/dialog-search-index";
@@ -246,6 +246,7 @@ function PaletteContent() {
   const navigate = useNavigate();
   const close = useCommandPaletteStore((s) => s.close);
   const isOwner = useIsAccountOwner();
+  const { disabledSections } = useAccountCapabilities();
   const { isDark, toggleTheme, anchorRef } = useAnimatedThemeToggle();
   const [query, setQuery] = useState("");
   // Content stays mounted through the exit animation, so a quick reopen would keep the old filter.
@@ -497,7 +498,7 @@ function PaletteContent() {
               className="p-0"
             >
               {SETTINGS_TABS.filter((tab) =>
-                settingsTabVisible(tab, isOwner),
+                settingsTabVisible(tab, isOwner, disabledSections),
               ).map((tab) => (
                 <PaletteItem
                   key={tab}

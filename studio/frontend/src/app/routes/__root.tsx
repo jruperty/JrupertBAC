@@ -25,6 +25,7 @@ import {
   fetchDisabledSections,
   hasAuthToken,
   hasSettledAuthSession,
+  useAccountCapabilities,
   useIsAccountOwner,
 } from "@/features/auth";
 import {
@@ -657,6 +658,7 @@ function RootLayout() {
   const viaShortcut = (id: Parameters<typeof triggerShortcut>[0], mounted: boolean) =>
     mounted ? () => void triggerShortcut(id) : null;
   const isOwner = useIsAccountOwner();
+  const { disabledSections } = useAccountCapabilities();
   const helpAction = (action: HelpAction) =>
     isAuthFlowRoute || !helpActionAvailable(action, isOwner) ? null : () => runHelpAction(action);
   const goTo = (to: string) => () => void navigate({ to });
@@ -664,7 +666,7 @@ function RootLayout() {
   const settingsActions = Object.fromEntries(
     SETTINGS_TABS.map((tab) => [
       `settings-${tab}`,
-      !isAuthFlowRoute && settingsTabVisible(tab, isOwner)
+      !isAuthFlowRoute && settingsTabVisible(tab, isOwner, disabledSections)
         ? () => useSettingsDialogStore.getState().openDialog(tab)
         : null,
     ]),
