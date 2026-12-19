@@ -19,6 +19,7 @@ export interface StudioAccount {
   // Owner-set capability flags; absent/true = allowed.
   can_load_models?: boolean;
   sandbox_enabled?: boolean;
+  disabled_tools?: string[];
   display_name?: string | null;
   avatar_url?: string | null;
 }
@@ -122,6 +123,7 @@ export async function setAccountPermissions(
   accountId: string,
   canLoadModels: boolean,
   sandboxEnabled: boolean,
+  disabledTools?: string[],
 ): Promise<void> {
   await accountsRequest(`${accountPath(accountId)}/permissions`, {
     method: "PUT",
@@ -129,6 +131,7 @@ export async function setAccountPermissions(
     body: JSON.stringify({
       can_load_models: canLoadModels,
       sandbox_enabled: sandboxEnabled,
+      ...(disabledTools === undefined ? {} : { disabled_tools: disabledTools }),
     }),
   });
 }

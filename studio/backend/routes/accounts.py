@@ -275,6 +275,17 @@ def set_account_permissions(account_id: str, payload: AccountPermissionsRequest)
         result = storage.set_account_permissions(
             account_id, payload.can_load_models, payload.sandbox_enabled
         )
+        if payload.disabled_tools is not None:
+            from core.inference.tools import ALL_TOOLS
+
+            known = {tool["function"]["name"] for tool in ALL_TOOLS}
+            unknown = sorted(set(payload.disabled_tools) - known)
+            if unknown:
+                raise HTTPException(
+                    status_code = status.HTTP_422_UNPROCESSABLE_ENTITY,
+                    detail = f"Unknown tools: {', '.join(unknown)}",
+                )
+            result = storage.set_account_disabled_tools(account_id, payload.disabled_tools)
     if not payload.can_load_models:
         # A shared resident it may no longer load needs a fresh, gated load to join again.
         account_access.retire_resident_shares(account_id)

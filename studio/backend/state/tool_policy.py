@@ -101,6 +101,33 @@ def os_tool_block_message(name: str) -> Optional[str]:
     return SANDBOX_DISABLED_MESSAGE
 
 
+TOOL_DISABLED_MESSAGE = (
+    "Error: {tool} is disabled for your account. Ask the Unsloth owner to enable it."
+)
+
+
+def account_disabled_tool_names() -> frozenset[str]:
+    """Tool names the owner turned off for this account; the owner is never restricted. An
+    unreadable store widens nothing: only known restrictions are enforced."""
+    from utils.account_context import is_owner_context, current_account
+
+    if is_owner_context():
+        return frozenset()
+    from auth import storage
+
+    try:
+        return storage.account_disabled_tools(current_account().account_id)
+    except Exception:  # noqa: BLE001 - a transient error must not block every tool
+        return frozenset()
+
+
+def account_tool_block_message(name: str) -> Optional[str]:
+    """The refusal for a call to a tool the owner turned off for this account; None otherwise."""
+    if name not in account_disabled_tool_names():
+        return None
+    return TOOL_DISABLED_MESSAGE.format(tool=name)
+
+
 def _is_computer_tool(name: str) -> bool:
     from core.inference.computer_use import is_computer_tool
     return is_computer_tool(name)

@@ -78,6 +78,17 @@ const SETUP_HINTS = {
   password_not_set: "settings.accounts.setupPasswordNotSet",
 } as const;
 
+// The chat tools an owner can turn off per account (core.inference.tools ALL_TOOLS minus
+// python/terminal, which the sandbox switch above controls).
+const ACCOUNT_TOOL_SWITCHES = [
+  { name: "web_search", labelKey: "settings.accounts.toolWebSearch" },
+  { name: "edit_file", labelKey: "settings.accounts.toolEditFile" },
+  { name: "view_image", labelKey: "settings.accounts.toolViewImage" },
+  { name: "render_html", labelKey: "settings.accounts.toolRenderHtml" },
+  { name: "search_conversation", labelKey: "settings.accounts.toolSearchConversation" },
+  { name: "search_knowledge_base", labelKey: "settings.accounts.toolSearchKnowledgeBase" },
+] as const;
+
 export function AccountsTab() {
   const owner = useIsAccountOwner();
   return owner ? <OwnerAccountsTab /> : null;
@@ -101,6 +112,7 @@ function OwnerAccountsTab() {
   const [permissions, setPermissions] = useState<StudioAccount | null>(null);
   const [permModels, setPermModels] = useState(true);
   const [permSandbox, setPermSandbox] = useState(true);
+  const [permTools, setPermTools] = useState<string[]>([]);
   const [renaming, setRenaming] = useState<StudioAccount | null>(null);
   const [renameDraft, setRenameDraft] = useState("");
   const [allowlistText, setAllowlistText] = useState("");
@@ -392,6 +404,12 @@ function OwnerAccountsTab() {
                             {t("settings.accounts.sandboxOff")}
                           </p>
                         ) : null}
+                        {account.role !== "owner" &&
+                        account.disabled_tools?.length ? (
+                          <p className="text-xs text-muted-foreground">
+                            {t("settings.accounts.toolsOff")}
+                          </p>
+                        ) : null}
                         {setupHint(account) && (
                           <p className="text-xs text-amber-800 dark:text-amber-300">
                             {setupHint(account)}
@@ -546,6 +564,7 @@ function OwnerAccountsTab() {
                               setError(null);
                               setPermModels(account.can_load_models ?? true);
                               setPermSandbox(account.sandbox_enabled ?? true);
+                              setPermTools(account.disabled_tools ?? []);
                               setPermissions(account);
                             }}
                           >
@@ -935,6 +954,7 @@ function OwnerAccountsTab() {
                   target.account_id,
                   permModels,
                   permSandbox,
+                  permTools,
                 );
                 setPermissions(null);
               });
@@ -972,6 +992,41 @@ function OwnerAccountsTab() {
                   disabled={busy}
                   onCheckedChange={setPermSandbox}
                 />
+              </div>
+            </div>
+            <div className="space-y-2">
+              <p className="text-xs font-medium">
+                {t("settings.accounts.permissionsToolsTitle")}
+              </p>
+              <p className="text-xs text-muted-foreground">
+                {t("settings.accounts.permissionsToolsHint")}
+              </p>
+              <div className="max-h-56 space-y-3 overflow-y-auto rounded-lg border border-border/60 p-3">
+                {ACCOUNT_TOOL_SWITCHES.map((tool) => {
+                  const label = t(tool.labelKey);
+                  return (
+                    <div
+                      key={tool.name}
+                      className="flex items-center justify-between gap-4"
+                    >
+                      <p className="min-w-0 break-words text-xs font-medium">
+                        {label}
+                      </p>
+                      <Switch
+                        aria-label={label}
+                        checked={!permTools.includes(tool.name)}
+                        disabled={busy}
+                        onCheckedChange={(enabled) =>
+                          setPermTools((current) =>
+                            enabled
+                              ? current.filter((name) => name !== tool.name)
+                              : [...current, tool.name],
+                          )
+                        }
+                      />
+                    </div>
+                  );
+                })}
               </div>
             </div>
             {error && (

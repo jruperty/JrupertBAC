@@ -281,3 +281,72 @@ class TestSharedOwnerResident:
         from hub.services.models import account_access
 
         assert account_access.joins_resident_runtime("chat", self.REF) is True
+
+
+class TestDisabledTools:
+    """Per-account tool switches: storage, the public row, and the policy gate."""
+
+    def test_default_empty_and_roundtrip(self, auth_db):
+        from auth import storage
+
+        assert storage.account_disabled_tools("acct-bob") == frozenset()
+        storage.set_account_disabled_tools("acct-bob", ["web_search", "web_search", 42, "edit_file"])
+        assert storage.account_disabled_tools("acct-bob") == frozenset({"web_search", "edit_file"})
+
+    def test_owner_unrestricted(self, auth_db):
+        from auth import storage
+
+        assert storage.account_disabled_tools("owner") == frozenset()
+
+    def test_public_account_exposes_list(self, auth_db):
+        from auth import storage
+
+        storage.set_account_disabled_tools("acct-bob", ["web_search"])
+        accounts = {a["username"]: a for a in storage.list_accounts()}
+        assert accounts["bob"]["disabled_tools"] == ["web_search"]
+        assert accounts["owner"]["disabled_tools"] == []
+
+    def test_block_message_for_disabled_tool(self, auth_db, bob_context):
+        from auth import storage
+        from state.tool_policy import TOOL_DISABLED_MESSAGE, account_tool_block_message
+
+        storage.set_account_disabled_tools("acct-bob", ["web_search"])
+        assert (
+            account_tool_block_message("web_search")
+            == TOOL_DISABLED_MESSAGE.format(tool="web_search")
+        )
+        assert account_tool_block_message("edit_file") is None
+
+    def test_owner_never_restricted(self, auth_db):
+        from state.tool_policy import account_disabled_tool_names, account_tool_block_message
+
+        assert account_disabled_tool_names() == frozenset()
+        assert account_tool_block_message("web_search") is None
+
+    def test_unreadable_store_widens_nothing(self, auth_db, bob_context, monkeypatch):
+        from auth import storage
+        from state.tool_policy import account_disabled_tool_names, account_tool_block_message
+
+        def boom(account_id):
+            raise sqlite3.OperationalError("disk I/O error")
+
+        monkeypatch.setattr(storage, "account_disabled_tools", boom)
+        assert account_disabled_tool_names() == frozenset()
+        assert account_tool_block_message("web_search") is None
+
+    def test_request_tools_hide_disabled(self, auth_db, bob_context, monkeypatch):
+        """The chat request's tool list drops the account's disabled tools entirely."""
+        import asyncio
+
+        from auth import storage
+        from routes.inference import _select_request_tools
+        from models.inference import ChatCompletionRequest
+
+        storage.set_account_disabled_tools("acct-bob", ["web_search"])
+        payload = ChatCompletionRequest(model="test", messages=[])
+        tools = asyncio.run(
+            _select_request_tools(payload, tools_on = True, mcp_allowed = False)
+        )
+        names = {tool["function"]["name"] for tool in tools}
+        assert "web_search" not in names
+        assert {"edit_file", "terminal"} <= names

@@ -7073,6 +7073,13 @@ async def _select_request_tools(
     delegated = _delegated_tool_names.get()
     if delegated is not None:
         tools = [tool for tool in tools if tool["function"]["name"] in delegated]
+    from state.tool_policy import account_disabled_tool_names
+
+    disabled_for_account = account_disabled_tool_names()
+    if disabled_for_account:
+        tools = [
+            tool for tool in tools if tool["function"]["name"] not in disabled_for_account
+        ]
     return tools
 
 

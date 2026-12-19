@@ -416,6 +416,8 @@ _ACCOUNT_COLUMNS = (
     # Owner-set capability flags for managed accounts; both default on.
     ("can_load_models", "INTEGER NOT NULL DEFAULT 1"),
     ("sandbox_enabled", "INTEGER NOT NULL DEFAULT 1"),
+    # JSON list of Studio tool names the owner turned off for this account; NULL = none.
+    ("disabled_tools", "TEXT"),
 )
 
 
@@ -844,6 +846,19 @@ def _decode_model_allowlist(raw) -> Optional[list[str]]:
     return [entry for entry in value if isinstance(entry, str)]
 
 
+def _decode_disabled_tools(raw) -> Optional[list[str]]:
+    """NULL means no tools are disabled; a corrupt row is unreadable (None), not empty."""
+    if raw is None:
+        return []
+    try:
+        value = json.loads(raw)
+    except (TypeError, ValueError):
+        return None
+    if not isinstance(value, list):
+        return None
+    return [entry for entry in value if isinstance(entry, str)]
+
+
 def _setup_status(row) -> Optional[str]:
     if row["role"] == "owner" or not row["must_change_password"]:
         return None
@@ -874,6 +889,11 @@ def _public_account(row) -> dict:
         ),
         "sandbox_enabled": (
             bool(row["sandbox_enabled"]) if "sandbox_enabled" in row.keys() else True
+        ),
+        "disabled_tools": (
+            (_decode_disabled_tools(row["disabled_tools"]) or [])
+            if "disabled_tools" in row.keys()
+            else []
         ),
     }
 
@@ -1226,6 +1246,45 @@ def set_account_permissions(account_id: str, can_load_models: bool, sandbox_enab
                     "UPDATE auth_user SET can_load_models = ?, sandbox_enabled = ? "
                     "WHERE account_id = ?",
                     (int(can_load_models), int(sandbox_enabled), account_id),
+                )
+                result = _public_account(_managed_account(conn, account_id))
+        finally:
+            conn.close()
+    return result
+
+
+def account_disabled_tools(account_id: str) -> frozenset[str]:
+    """Studio tool names the owner turned off for this account. The owner is never restricted;
+    an unreadable store raises, so enforcement can fail closed instead of granting."""
+    conn = get_connection()
+    try:
+        row = conn.execute(
+            "SELECT role, disabled_tools FROM auth_user WHERE account_id = ?",
+            (account_id,),
+        ).fetchone()
+    finally:
+        conn.close()
+    if row is None or row["role"] == "owner":
+        return frozenset()
+    decoded = _decode_disabled_tools(row["disabled_tools"])
+    if decoded is None:
+        raise ValueError("disabled_tools is unreadable")
+    return frozenset(decoded)
+
+
+def set_account_disabled_tools(account_id: str, names) -> dict:
+    from auth.policy import account_mutation
+
+    payload = json.dumps(sorted({name for name in names if isinstance(name, str)}))
+    with account_mutation():
+        conn = get_connection()
+        try:
+            with conn:
+                conn.execute("BEGIN IMMEDIATE")
+                _managed_account(conn, account_id)
+                conn.execute(
+                    "UPDATE auth_user SET disabled_tools = ? WHERE account_id = ?",
+                    (payload, account_id),
                 )
                 result = _public_account(_managed_account(conn, account_id))
         finally:

@@ -48,6 +48,7 @@ def test_account_endpoint_uses_the_api_keys_account(account_client, name):
         "via_api_key": True,
         "can_load_models": True,
         "sandbox_enabled": True,
+        "disabled_tools": [],
     }
     assert current_account().is_owner
 
@@ -60,6 +61,7 @@ def test_account_endpoint_exposes_capability_flags(account_client):
     body = response.json()
     assert body["can_load_models"] is False
     assert body["sandbox_enabled"] is False
+    assert body["disabled_tools"] == []
     owner = client.get("/api/auth/account", headers = {"Authorization": f"Bearer {keys['owner']}"})
     assert owner.json()["can_load_models"] is True
     assert owner.json()["sandbox_enabled"] is True
