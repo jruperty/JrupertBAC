@@ -119,7 +119,7 @@ def account_disabled_tool_names() -> frozenset[str]:
     try:
         account_id = current_account().account_id
         names = set(storage.account_disabled_tools(account_id))
-        _, _, web_search_enabled, code_tools_enabled = storage.account_permissions(account_id)
+        _, _, web_search_enabled, code_tools_enabled, _ = storage.account_permissions(account_id)
         if not web_search_enabled:
             names.add("web_search")
         if not code_tools_enabled:

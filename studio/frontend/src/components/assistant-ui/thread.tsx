@@ -2488,10 +2488,12 @@ export const Thread: FC<{
   // Page-wide drop; the composer's own dropzone calls preventDefault, so those are skipped here.
   const [pageDragging, setPageDragging] = useState(false);
   const dragDepth = useRef(0);
+  // Owner-set uploads flag: a disabled account never attaches, even via drag-drop.
+  const { fileUploadsEnabled: accountFileUploadsEnabled } = useAccountCapabilities();
   const hasFiles = (e: ReactDragEvent) =>
     Array.from(e.dataTransfer?.types ?? []).includes("Files");
   const onDragEnter = (e: ReactDragEvent) => {
-    if (isTauri || !hasFiles(e)) return;
+    if (isTauri || !hasFiles(e) || !accountFileUploadsEnabled) return;
     dragDepth.current += 1;
     setPageDragging(true);
   };
@@ -2514,6 +2516,7 @@ export const Thread: FC<{
     const files = Array.from(e.dataTransfer.files);
     if (files.length === 0) return;
     e.preventDefault();
+    if (!accountFileUploadsEnabled) return;
     for (const file of files) {
       aui
         .composer()
@@ -3310,6 +3313,8 @@ const Composer: FC<{
 }> = ({ disabled, threadId, menuSide, disableQueue }) => {
   const t = useT();
   const aui = useAui();
+  // Owner-set uploads flag: gates every attachment entry point in this composer.
+  const { fileUploadsEnabled: accountFileUploadsEnabled } = useAccountCapabilities();
   const isDictating = useAuiState((s) => s.composer.dictation != null);
   const pageDragging = useContext(PageDragContext);
   const nativeDragging = useContext(NativeAttachmentDragContext);
@@ -3455,35 +3460,38 @@ const Composer: FC<{
         composer.setText(value.slice(0, selectionStart) + value.slice(selectionEnd));
       };
       const attachedPastedText =
+        accountFileUploadsEnabled &&
         !overlay &&
         !plainPaste &&
         pasteGoesLast &&
         pasteLongTextAsFile(
-        event,
-        async (file) => {
-          await aui.composer().addAttachment(file);
-          if (wasAttachmentAddCancelled(file)) return;
-          dropReplacedSelection();
-        },
-        () =>
-          toast.error(translate("chatComposer.toast.pastedTextAttachFailed"), {
-            description: translate("chatComposer.toast.pastedTextAttachFailedDescription"),
-          }),
-        pastedTextMinChars,
-      );
+          event,
+          async (file) => {
+            await aui.composer().addAttachment(file);
+            if (wasAttachmentAddCancelled(file)) return;
+            dropReplacedSelection();
+          },
+          () =>
+            toast.error(translate("chatComposer.toast.pastedTextAttachFailed"), {
+              description: translate("chatComposer.toast.pastedTextAttachFailedDescription"),
+            }),
+          pastedTextMinChars,
+        );
       if (attachedPastedText) return;
-      pasteClipboardFiles(
-        event,
-        async (files) => {
-          await Promise.all(
-            files.map((file) => aui.composer().addAttachment(file)),
-          );
-        },
-        () =>
-          toast.error(translate("chatComposer.toast.pasteFilesFailed"), {
-            description: translate("chatComposer.toast.pasteFilesFailedDescription"),
-          }),
-      );
+      if (accountFileUploadsEnabled) {
+        pasteClipboardFiles(
+          event,
+          async (files) => {
+            await Promise.all(
+              files.map((file) => aui.composer().addAttachment(file)),
+            );
+          },
+          () =>
+            toast.error(translate("chatComposer.toast.pasteFilesFailed"), {
+              description: translate("chatComposer.toast.pasteFilesFailedDescription"),
+            }),
+        );
+      }
       if (event.defaultPrevented) return;
       const markdown =
         richTextPaste && !plainPaste ? richPasteMarkdown(event.clipboardData) : null;
@@ -3532,7 +3540,7 @@ const Composer: FC<{
         justSentRef.current = null;
       }
     },
-    [aui, overlay, pastedTextMinChars, richTextPaste],
+    [aui, overlay, pastedTextMinChars, richTextPaste, accountFileUploadsEnabled],
   );
 
   const composerText = useAuiState(({ composer }) => composer.text);
@@ -5925,6 +5933,8 @@ const Composer: FC<{
       return;
     }
     if (currentDictationEntryMode() === "recording-file") {
+      // Recording-file mode attaches audio; the uploads flag blocks that path.
+      if (!accountFileUploadsEnabled) return;
       if (micRecordsForModel()) {
         pickAudioForModel((file) => aui.composer().addAttachment(file));
       } else {
@@ -5941,11 +5951,15 @@ const Composer: FC<{
     } catch {
       notifyStudioDictationUnavailable();
     }
-  }, [aui, audioUpload, dictationEntryDisabled]);
+  }, [aui, audioUpload, dictationEntryDisabled, accountFileUploadsEnabled]);
   useEffect(
     () =>
       setMicAudioClipTarget({
-        add: (file) => aui.composer().addAttachment(file),
+        add: (file) => {
+          // The uploads flag also blocks audio clips sent straight to the model.
+          if (!accountFileUploadsEnabled) return;
+          return aui.composer().addAttachment(file);
+        },
         attached: () =>
           aui
             .composer()
@@ -5955,7 +5969,7 @@ const Composer: FC<{
             ),
       }),
     // Per chat: the old chat's unregister discards its unfinished clip.
-    [aui, composerIdentity],
+    [aui, composerIdentity, accountFileUploadsEnabled],
   );
   const sendAfterDictation = useCallback(() => {
     sendAfterDictationRef.current = true;
@@ -6731,7 +6745,7 @@ const Composer: FC<{
           onClose={() => setYoutubeLink(null)}
         />
       ) : null}
-      {isTauri ? (
+      {isTauri || !accountFileUploadsEnabled ? (
         <div className="aui-composer-attachment-dropzone unsloth-composer-surface relative z-10">
           <HolidayComposerFrost snowBand />
           {composerContent}
@@ -7325,6 +7339,7 @@ const ComposerToolsMenu: FC<{
   const {
     webSearchEnabled: accountWebSearchEnabled,
     codeToolsEnabled: accountCodeToolsEnabled,
+    fileUploadsEnabled: accountFileUploadsEnabled,
   } = useAccountCapabilities();
   const searchDisabled =
     modelLoaded && !(supportsTools || supportsBuiltinWebSearch);
@@ -7390,7 +7405,7 @@ const ComposerToolsMenu: FC<{
       if (!isSurfaceInForeground(COMPOSER_INPUT_SELECTOR)) return;
       pickAttachment();
     },
-    { enabled: chatActive && composerCanAddAttachments },
+    { enabled: chatActive && composerCanAddAttachments && accountFileUploadsEnabled },
   );
   // Exports are storage-backed; temporary chats intentionally never write there.
   const messageCount = useAuiState(({ thread }) => thread.messages.length);
@@ -7787,7 +7802,7 @@ const ComposerToolsMenu: FC<{
     ...plusMenuNodes,
     addFiles: (
         <DropdownMenuItem
-          disabled={!composerCanAddAttachments}
+          disabled={!composerCanAddAttachments || !accountFileUploadsEnabled}
           onSelect={() => pickAttachment()}
         >
           <HugeiconsIcon icon={Attachment01Icon} strokeWidth={2} />
@@ -7797,7 +7812,7 @@ const ComposerToolsMenu: FC<{
     ),
     library: (
         <DropdownMenuItem
-          disabled={!composerCanAddAttachments}
+          disabled={!composerCanAddAttachments || !accountFileUploadsEnabled}
           onSelect={() => { libraryPickerRequested.current = true; }}
         >
           <HugeiconsIcon icon={LibrariesIcon} strokeWidth={2} />

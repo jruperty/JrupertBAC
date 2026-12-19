@@ -911,10 +911,11 @@ export function SharedComposer({
   const setToolsEnabled = useChatRuntimeStore((s) => s.setToolsEnabled);
   const codeToolsEnabled = useChatRuntimeStore(codeToolsOn);
   const setCodeToolsEnabled = useChatRuntimeStore((s) => s.setCodeToolsEnabled);
-  // Owner-set Search/Tools flags: gray the pills out when the account may not use them.
+  // Owner-set Search/Tools/Uploads flags: gray the pills out when the account may not use them.
   const {
     webSearchEnabled: accountWebSearchEnabled,
     codeToolsEnabled: accountCodeToolsEnabled,
+    fileUploadsEnabled: accountFileUploadsEnabled,
   } = useAccountCapabilities();
   const createImageEnabled = useCreateImageStore((s) => s.enabled);
   const mcpEnabledForChat = useChatRuntimeStore((s) => s.mcpEnabledForChat);
@@ -1376,24 +1377,27 @@ export function SharedComposer({
     (event: ClipboardEvent<HTMLTextAreaElement>) => {
       const plainPaste = plainPasteStillCounts(plainPasteAtRef.current, performance.now());
       plainPasteAtRef.current = 0;
-      pasteClipboardFiles(
-        event,
-        (pasted) =>
-          trackAttaching(async () => {
-            // Classify first so a pasted audio-only 3GP is not rejected by extension.
-            const files = await classifiedAttachmentFiles(pasted);
-            // Let addFiles report audio and image size errors.
-            const supported = files.some(
-              (file) => isAudioAttachmentFile(file) || isChatImageFile(file),
-            );
-            if (!supported) throw new Error("Unsupported compare attachment");
-            await addFilesUntracked(files);
-          }),
-        () =>
-          toast.error(translate("chatComposer.toast.pasteFilesFailed"), {
-            description: translate("chatCompare.pasteUnsupportedDescription"),
-          }),
-      );
+      // The uploads flag blocks pasted attachments; plain text paste still works.
+      if (accountFileUploadsEnabled) {
+        pasteClipboardFiles(
+          event,
+          (pasted) =>
+            trackAttaching(async () => {
+              // Classify first so a pasted audio-only 3GP is not rejected by extension.
+              const files = await classifiedAttachmentFiles(pasted);
+              // Let addFiles report audio and image size errors.
+              const supported = files.some(
+                (file) => isAudioAttachmentFile(file) || isChatImageFile(file),
+              );
+              if (!supported) throw new Error("Unsupported compare attachment");
+              await addFilesUntracked(files);
+            }),
+          () =>
+            toast.error(translate("chatComposer.toast.pasteFilesFailed"), {
+              description: translate("chatCompare.pasteUnsupportedDescription"),
+            }),
+        );
+      }
       if (event.defaultPrevented || !richTextPaste || plainPaste) return;
       const markdown = richPasteMarkdown(event.clipboardData);
       if (markdown === null) return;
@@ -1404,7 +1408,7 @@ export function SharedComposer({
         requestAnimationFrame(() => input.setSelectionRange(caret, caret));
       });
     },
-    [trackAttaching, addFilesUntracked, richTextPaste, setCurrentText],
+    [trackAttaching, addFilesUntracked, richTextPaste, setCurrentText, accountFileUploadsEnabled],
   );
 
   const removePendingImage = useCallback((id: string) => {
@@ -2523,7 +2527,7 @@ export function SharedComposer({
       if (!isSurfaceInForeground(COMPOSER_INPUT_SELECTOR)) return;
       fileInputRef.current?.click();
     },
-    { enabled: chatActive },
+    { enabled: chatActive && accountFileUploadsEnabled },
   );
   const [plusOpen, setPlusOpen] = useState(false);
   const plusRef = useRef<HTMLButtonElement>(null);
@@ -2803,7 +2807,7 @@ export function SharedComposer({
   const contextualRows: Record<string, { after: PlusMenuItemId; on: boolean; node: ReactNode }> = {
     uploadAudio: {
       after: "addFiles",
-      on: !!activeModel?.hasAudioInput,
+      on: !!activeModel?.hasAudioInput && accountFileUploadsEnabled,
       node: (
                   <DropdownMenuItem
                     onSelect={() => audioInputRef.current?.click()}
@@ -2817,7 +2821,10 @@ export function SharedComposer({
   const panelNodes: Partial<Record<PlusMenuItemId, ReactNode>> = {
     ...plusMenuNodes,
     addFiles: (
-                <DropdownMenuItem onSelect={() => fileInputRef.current?.click()}>
+                <DropdownMenuItem
+                  disabled={!accountFileUploadsEnabled}
+                  onSelect={() => fileInputRef.current?.click()}
+                >
                   <HugeiconsIcon icon={Attachment01Icon} strokeWidth={2} />
                   <PlusItemText label={t("settings.chat.menu.addFiles")} />
                   {attachShortcut ? <kbd className="plus-item-kbd">{attachShortcut}</kbd> : null}
@@ -2952,7 +2959,7 @@ export function SharedComposer({
         onDragOver={(e) => {
           if (isTauri || isPortaledDrop(e)) return;
           e.preventDefault();
-          setDragging(true);
+          if (accountFileUploadsEnabled) setDragging(true);
         }}
         onDragLeave={() => setDragging(false)}
         onDrop={(e) => {
@@ -2961,6 +2968,8 @@ export function SharedComposer({
           if (isTauri || isPortaledDrop(e)) return;
           e.preventDefault();
           setDragging(false);
+          // The uploads flag blocks dropped attachments; the drop is still swallowed.
+          if (!accountFileUploadsEnabled) return;
           void addFiles(e.dataTransfer.files);
         }}
       >

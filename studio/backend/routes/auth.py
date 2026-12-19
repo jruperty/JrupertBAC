@@ -422,7 +422,7 @@ async def authenticated_account(current_subject: str = Depends(get_current_subje
     # Display policy for the session's own UI; the server enforces the same flags elsewhere.
     from auth import storage
     try:
-        can_load_models, sandbox_enabled, web_search_enabled, code_tools_enabled = (
+        can_load_models, sandbox_enabled, web_search_enabled, code_tools_enabled, file_uploads_enabled = (
             storage.account_permissions(account.account_id)
         )
         disabled_tools = sorted(storage.account_disabled_tools(account.account_id))
@@ -430,6 +430,7 @@ async def authenticated_account(current_subject: str = Depends(get_current_subje
     except Exception:  # noqa: BLE001 - an unreadable store reports both off, like the gates
         can_load_models = sandbox_enabled = False
         web_search_enabled = code_tools_enabled = False
+        file_uploads_enabled = False
         disabled_tools = []
         disabled_sections = []
     return {
@@ -441,6 +442,7 @@ async def authenticated_account(current_subject: str = Depends(get_current_subje
         "sandbox_enabled": sandbox_enabled,
         "web_search_enabled": web_search_enabled,
         "code_tools_enabled": code_tools_enabled,
+        "file_uploads_enabled": file_uploads_enabled,
         "disabled_tools": disabled_tools,
         "disabled_sections": disabled_sections,
     }

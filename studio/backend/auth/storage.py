@@ -419,6 +419,8 @@ _ACCOUNT_COLUMNS = (
     # The chat's Search and Tools pills; both default on.
     ("web_search_enabled", "INTEGER NOT NULL DEFAULT 1"),
     ("code_tools_enabled", "INTEGER NOT NULL DEFAULT 1"),
+    # Composer file uploads / attachments; defaults on.
+    ("file_uploads_enabled", "INTEGER NOT NULL DEFAULT 1"),
     # JSON list of Studio tool names the owner turned off for this account; NULL = none.
     ("disabled_tools", "TEXT"),
     # JSON list of sidebar/menu section ids the owner hid from this account; NULL = none.
@@ -901,6 +903,9 @@ def _public_account(row) -> dict:
         "code_tools_enabled": (
             bool(row["code_tools_enabled"]) if "code_tools_enabled" in row.keys() else True
         ),
+        "file_uploads_enabled": (
+            bool(row["file_uploads_enabled"]) if "file_uploads_enabled" in row.keys() else True
+        ),
         "disabled_tools": (
             (_decode_disabled_tools(row["disabled_tools"]) or [])
             if "disabled_tools" in row.keys()
@@ -1233,26 +1238,27 @@ def account_model_allowlist(account_id: str) -> Optional[tuple[str, ...]]:
     return None if allowlist is None else tuple(allowlist)
 
 
-def account_permissions(account_id: str) -> tuple[bool, bool, bool, bool]:
-    """``(can_load_models, sandbox_enabled, web_search_enabled, code_tools_enabled)``. The
-    owner is never restricted; an unreadable store raises, so capability checks can fail
-    closed instead of silently granting."""
+def account_permissions(account_id: str) -> tuple[bool, bool, bool, bool, bool]:
+    """``(can_load_models, sandbox_enabled, web_search_enabled, code_tools_enabled,
+    file_uploads_enabled)``. The owner is never restricted; an unreadable store raises, so
+    capability checks can fail closed instead of silently granting."""
     conn = get_connection()
     try:
         row = conn.execute(
             "SELECT role, can_load_models, sandbox_enabled, web_search_enabled, "
-            "code_tools_enabled FROM auth_user WHERE account_id = ?",
+            "code_tools_enabled, file_uploads_enabled FROM auth_user WHERE account_id = ?",
             (account_id,),
         ).fetchone()
     finally:
         conn.close()
     if row is None or row["role"] == "owner":
-        return True, True, True, True
+        return True, True, True, True, True
     return (
         bool(row["can_load_models"]),
         bool(row["sandbox_enabled"]),
         bool(row["web_search_enabled"]),
         bool(row["code_tools_enabled"]),
+        bool(row["file_uploads_enabled"]),
     )
 
 
@@ -1262,6 +1268,7 @@ def set_account_permissions(
     sandbox_enabled: bool,
     web_search_enabled: bool = True,
     code_tools_enabled: bool = True,
+    file_uploads_enabled: bool = True,
 ) -> dict:
     from auth.policy import account_mutation
 
@@ -1273,12 +1280,14 @@ def set_account_permissions(
                 _managed_account(conn, account_id)
                 conn.execute(
                     "UPDATE auth_user SET can_load_models = ?, sandbox_enabled = ?, "
-                    "web_search_enabled = ?, code_tools_enabled = ? WHERE account_id = ?",
+                    "web_search_enabled = ?, code_tools_enabled = ?, file_uploads_enabled = ? "
+                    "WHERE account_id = ?",
                     (
                         int(can_load_models),
                         int(sandbox_enabled),
                         int(web_search_enabled),
                         int(code_tools_enabled),
+                        int(file_uploads_enabled),
                         account_id,
                     ),
                 )

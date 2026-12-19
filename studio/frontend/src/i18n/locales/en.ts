@@ -1544,6 +1544,9 @@ export const en = {
       permissionsCodeTools: "Tools",
       permissionsCodeToolsHint:
         "Lets the model use code tools (Python, Terminal, edit files, view images) in chat.",
+      allowFileUploads: "Allow file uploads",
+      allowFileUploadsHint:
+        "When off, this account cannot attach files, audio, or library items in chat.",
       permissionsToolsTitle: "Chat tools",
       permissionsToolsHint:
         "Turn off individual tools this account's model can call. Python and Terminal are controlled above.",

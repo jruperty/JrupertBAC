@@ -15,6 +15,7 @@ export type AccountCapabilities = {
   sandboxEnabled: boolean;
   webSearchEnabled: boolean;
   codeToolsEnabled: boolean;
+  fileUploadsEnabled: boolean;
   disabledSections: string[];
 };
 
@@ -23,6 +24,7 @@ const ALLOWED: AccountCapabilities = {
   sandboxEnabled: true,
   webSearchEnabled: true,
   codeToolsEnabled: true,
+  fileUploadsEnabled: true,
   disabledSections: [],
 };
 
@@ -58,6 +60,7 @@ function refresh(): Promise<void> {
             sandboxEnabled: data.sandbox_enabled !== false,
             webSearchEnabled: data.web_search_enabled !== false,
             codeToolsEnabled: data.code_tools_enabled !== false,
+            fileUploadsEnabled: data.file_uploads_enabled !== false,
             disabledSections: Array.isArray(data.disabled_sections)
               ? data.disabled_sections
               : [],

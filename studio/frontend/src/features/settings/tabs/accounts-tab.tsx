@@ -150,6 +150,7 @@ function OwnerAccountsTab() {
   const [permSandbox, setPermSandbox] = useState(true);
   const [permSearch, setPermSearch] = useState(true);
   const [permCodeTools, setPermCodeTools] = useState(true);
+  const [permFileUploads, setPermFileUploads] = useState(true);
   const [permTools, setPermTools] = useState<string[]>([]);
   const [permSections, setPermSections] = useState<string[]>([]);
   const [renaming, setRenaming] = useState<StudioAccount | null>(null);
@@ -612,6 +613,7 @@ function OwnerAccountsTab() {
                               setPermTools(account.disabled_tools ?? []);
                               setPermSearch(account.web_search_enabled !== false);
                               setPermCodeTools(account.code_tools_enabled !== false);
+                              setPermFileUploads(account.file_uploads_enabled !== false);
                               setPermSections(account.disabled_sections ?? []);
                               setPermissions(account);
                             }}
@@ -1004,6 +1006,7 @@ function OwnerAccountsTab() {
                   permSandbox,
                   permSearch,
                   permCodeTools,
+                  permFileUploads,
                   permTools,
                   permSections,
                 );
@@ -1074,6 +1077,22 @@ function OwnerAccountsTab() {
                   checked={permCodeTools}
                   disabled={busy}
                   onCheckedChange={setPermCodeTools}
+                />
+              </div>
+              <div className="flex items-center justify-between gap-4">
+                <div className="min-w-0 space-y-0.5">
+                  <p className="text-xs font-medium">
+                    {t("settings.accounts.allowFileUploads")}
+                  </p>
+                  <p className="text-xs text-muted-foreground">
+                    {t("settings.accounts.allowFileUploadsHint")}
+                  </p>
+                </div>
+                <Switch
+                  aria-label={t("settings.accounts.allowFileUploads")}
+                  checked={permFileUploads}
+                  disabled={busy}
+                  onCheckedChange={setPermFileUploads}
                 />
               </div>
             </div>

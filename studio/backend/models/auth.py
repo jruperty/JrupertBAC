@@ -193,6 +193,10 @@ class AccountPermissionsRequest(BaseModel):
         True,
         description = "False blocks the chat's code tools (Tools pill) for this account",
     )
+    file_uploads_enabled: bool = Field(
+        True,
+        description = "False blocks file uploads and attachments for this account",
+    )
     disabled_tools: Optional[list[str]] = Field(
         None,
         description = "Replacement list of Studio tool names to turn off; null leaves the list",
@@ -217,6 +221,7 @@ class AccountResponse(BaseModel):
     sandbox_enabled: bool = True
     web_search_enabled: bool = True
     code_tools_enabled: bool = True
+    file_uploads_enabled: bool = True
     disabled_tools: list[str] = Field(default_factory = list)
     disabled_sections: list[str] = Field(default_factory = list)
     display_name: Optional[str] = None

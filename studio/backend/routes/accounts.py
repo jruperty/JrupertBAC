@@ -278,6 +278,7 @@ def set_account_permissions(account_id: str, payload: AccountPermissionsRequest)
             payload.sandbox_enabled,
             payload.web_search_enabled,
             payload.code_tools_enabled,
+            payload.file_uploads_enabled,
         )
         if payload.disabled_tools is not None:
             from core.inference.tools import ALL_TOOLS

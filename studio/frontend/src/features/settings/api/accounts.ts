@@ -21,6 +21,7 @@ export interface StudioAccount {
   sandbox_enabled?: boolean;
   web_search_enabled?: boolean;
   code_tools_enabled?: boolean;
+  file_uploads_enabled?: boolean;
   disabled_tools?: string[];
   disabled_sections?: string[];
   display_name?: string | null;
@@ -128,6 +129,7 @@ export async function setAccountPermissions(
   sandboxEnabled: boolean,
   webSearchEnabled: boolean,
   codeToolsEnabled: boolean,
+  fileUploadsEnabled: boolean,
   disabledTools?: string[],
   disabledSections?: string[],
 ): Promise<void> {
@@ -139,6 +141,7 @@ export async function setAccountPermissions(
       sandbox_enabled: sandboxEnabled,
       web_search_enabled: webSearchEnabled,
       code_tools_enabled: codeToolsEnabled,
+      file_uploads_enabled: fileUploadsEnabled,
       ...(disabledTools === undefined ? {} : { disabled_tools: disabledTools }),
       ...(disabledSections === undefined
         ? {}

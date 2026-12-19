@@ -70,7 +70,7 @@ class TestMigration:
         storage._auth_schema_ready.clear()
         assert {"account_id", "can_load_models", "sandbox_enabled"} <= columns
         assert tuple(row[1:]) == (1, 1)
-        assert storage.account_permissions(account_id) == (True, True, True, True)
+        assert storage.account_permissions(account_id) == (True, True, True, True, True)
 
 
 class TestStorage:
@@ -84,13 +84,13 @@ class TestStorage:
     def test_permissions_default_on(self, auth_db):
         from auth import storage
 
-        assert storage.account_permissions("acct-bob") == (True, True, True, True)
+        assert storage.account_permissions("acct-bob") == (True, True, True, True, True)
 
     def test_owner_is_never_restricted(self, auth_db):
         from auth import storage
 
         storage.set_account_permissions("acct-bob", False, False)
-        assert storage.account_permissions("owner") == (True, True, True, True)
+        assert storage.account_permissions("owner") == (True, True, True, True, True)
 
     def test_set_permissions_roundtrip(self, auth_db):
         from auth import storage
@@ -98,7 +98,19 @@ class TestStorage:
         result = storage.set_account_permissions("acct-bob", False, True)
         assert result["can_load_models"] is False
         assert result["sandbox_enabled"] is True
-        assert storage.account_permissions("acct-bob") == (False, True, True, True)
+        assert storage.account_permissions("acct-bob") == (False, True, True, True, True)
+
+    def test_file_uploads_flag_roundtrip(self, auth_db):
+        from auth import storage
+
+        result = storage.set_account_permissions(
+            "acct-bob", True, True, True, True, False,
+        )
+        assert result["file_uploads_enabled"] is False
+        assert storage.account_permissions("acct-bob") == (True, True, True, True, False)
+        # Re-enabling restores the default.
+        storage.set_account_permissions("acct-bob", True, True, True, True, True)
+        assert storage.account_permissions("acct-bob") == (True, True, True, True, True)
 
     def test_public_account_exposes_flags(self, auth_db):
         from auth import storage
@@ -382,7 +394,7 @@ class TestDisabledTools:
         from auth import storage
         from state.tool_policy import account_disabled_tool_names
 
-        assert storage.account_permissions("acct-bob")[2:] == (True, True)
+        assert storage.account_permissions("acct-bob")[2:4] == (True, True)
         assert account_disabled_tool_names() == frozenset()
 
     def test_request_tools_hide_disabled(self, auth_db, bob_context, monkeypatch):
