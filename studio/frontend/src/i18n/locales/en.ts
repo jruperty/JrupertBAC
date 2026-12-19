@@ -7234,7 +7234,7 @@ export const en = {
       "This instance is reachable on the network and still uses its default password, so it shuts down in {time}. Setting a password here keeps it running.",
   },
   routes: {
-    chat: "Chat",
+    chat: "CIA",
     api: "API & Deploy",
     dataRecipes: "Data Recipes",
     login: "Login",
