@@ -317,6 +317,13 @@ async def get_export_logs(
     """
     try:
         backend = get_export_backend()
+        if job_is_foreign(backend):
+            # Another account's job: its log lines stay hidden, like /status's sanitized readout.
+            return {
+                "entries": [],
+                "cursor": backend.get_run_start_seq(),
+                "active": bool(backend.is_export_active()),
+            }
         # First poll starts at the run-start snapshot, not the whole ring buffer.
         if since is None:
             cursor = backend.get_run_start_seq()

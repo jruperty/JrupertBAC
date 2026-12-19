@@ -331,3 +331,31 @@ def test_capability_cache_does_not_answer_one_key_with_anothers_catalog(monkeypa
     finally:
         providers_route._model_capability_cache.clear()
     assert fetched == ["sk-alice", "sk-bob"]
+
+
+def _export_app(app):
+    from routes import export
+    app.include_router(export.router, prefix = "/api/export")
+
+
+def test_export_logs_hide_a_foreign_jobs_lines(monkeypatch):
+    """The JSON log fallback must not replay another account's export lines, like /status."""
+    from core import export as core_export
+
+    class _ForeignBackend:
+        _result_account = AccountContext("b" * 32, "bob")
+
+        def is_export_active(self):
+            return False
+
+        def get_run_start_seq(self):
+            return 0
+
+        def get_logs_since(self, _cursor):
+            return [{"seq": 1, "stream": "stdout", "line": "owner-only line", "ts": 0.0}], 1
+
+    monkeypatch.setattr(core_export, "get_export_backend", lambda: _ForeignBackend())
+    with _client(ALICE, _export_app) as client:
+        body = client.get("/api/export/logs").json()
+    assert body["entries"] == []
+    assert body["active"] is False
