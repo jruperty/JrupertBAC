@@ -42,3 +42,4 @@ export {
   useIsAccountOwner,
   useLoginMode,
 } from "./account-session";
+export { useAccountCapabilities } from "./account-capabilities";

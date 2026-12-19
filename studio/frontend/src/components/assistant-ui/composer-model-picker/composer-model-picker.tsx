@@ -27,7 +27,7 @@ import {
 import { ShortcutKbd } from "@/components/ui/shortcut-kbd";
 import { usePlatformStore } from "@/config/env";
 import { audioPickSearch } from "@/features/audio/route-search";
-import { useIsAccountOwner } from "@/features/auth";
+import { useAccountCapabilities, useIsAccountOwner } from "@/features/auth";
 import {
   type CachedGgufRepo,
   type CachedModelRepo,
@@ -3548,8 +3548,10 @@ export function ComposerModelPicker({
   const chosenExternal =
     !pane && Boolean(checkpoint && isExternalModelId(checkpoint));
   const chosenEjectable = chosenLoaded || chosenExternal;
-  // A Compare pane ejects nothing, and the API page only once its load has settled.
-  const canEject = !pane || pane.loaded === true;
+  // A Compare pane ejects nothing, the API page only once its load has settled, and an account
+  // without model-loading rights cannot eject a shared owner model either (the server refuses).
+  const { canLoadModels } = useAccountCapabilities();
+  const canEject = (!pane || pane.loaded === true) && canLoadModels;
   const eject = (row: Row) => {
     source?.eject(ejectTargetId(row, chosen?.id, servedId));
   };
@@ -6383,7 +6385,7 @@ export function ComposerModelPicker({
                   />
                 ))}
               </div>
-              {(!pane || pane.loaded) &&
+              {canEject &&
               (chosenEjectable || loadedModels.length > 0) &&
               !pending &&
               !modelLoading ? (

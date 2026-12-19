@@ -6,6 +6,7 @@ import { DropdownMenu as DropdownMenuPrimitive } from "radix-ui";
 import type { ComponentType } from "react";
 import { useEffect, useId, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 import { useFullAccessAllowed } from "@/features/auth/account-session";
+import { useAccountCapabilities } from "@/features/auth";
 import { useSettingsDialogStore } from "@/features/settings";
 import { type TranslationKey, useT } from "@/i18n";
 
@@ -180,7 +181,10 @@ function SandboxLevelMenuPicker({ onOsSandboxMissing }: { onOsSandboxMissing?: (
   const setSandboxSetupOpen = useSandboxSetupDialogStore((s) => s.setOpen);
   const { permissionMode } = useAccountPermissionMode();
   const capability = useSandboxCapability(sandboxLevel === "high");
-  const { checked, disabled } = sandboxSwitchState(sandboxLevel, permissionMode, capability);
+  const { sandboxEnabled } = useAccountCapabilities();
+  const { checked, disabled: modeDisabled } = sandboxSwitchState(sandboxLevel, permissionMode, capability);
+  // An account whose owner disabled sandbox tools sees the sandbox locked off, like full access.
+  const disabled = modeDisabled || !sandboxEnabled;
   const active = disabled ? "off" : checked ? "high" : "low";
   const options = SANDBOX_LEVEL_OPTIONS.filter((option) => disabled || option.value !== "off");
   const activeOption = SANDBOX_LEVEL_OPTIONS.find((option) => option.value === active)!;
@@ -255,7 +259,7 @@ function SandboxLevelMenuPicker({ onOsSandboxMissing }: { onOsSandboxMissing?: (
           className="-ml-0.5 size-[calc(13px*var(--ui-space-scale,1))] text-foreground"
         />
         <span id={descriptionId} className="sr-only">
-          {t(activeOption.descriptionKey)}
+          {t(!sandboxEnabled ? "settings.sandbox.levelOffAccount" : activeOption.descriptionKey)}
         </span>
       </DropdownMenuPrimitive.SubTrigger>
       <DropdownMenuSubContent
