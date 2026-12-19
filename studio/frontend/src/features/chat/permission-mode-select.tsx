@@ -590,6 +590,7 @@ export function PermissionModeDropdown({
             variant="picker"
             size="sm"
             className={cn("gap-1.5", triggerClassName)}
+            disabled={!sandboxEnabled}
             aria-label={label}
           >
             <ActiveIcon className="size-3.5 shrink-0" strokeWidth={2} />
@@ -649,6 +650,7 @@ export function PermissionModeComposerPill({
       <DropdownMenuTrigger asChild={true}>
         <button
           type="button"
+          disabled={!sandboxEnabled}
           className="composer-pill-btn composer-pill-permissions"
           data-pill-label={label}
           aria-label={label}
