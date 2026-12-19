@@ -527,7 +527,7 @@ export const CUSTOM_PROVIDER_PRESETS = [
   },
   {
     providerType: REMOTE_UNSLOTH_PROVIDER_TYPE,
-    displayName: "Remote Unsloth",
+    displayName: "Remote JrupertBAC",
     baseUrlPlaceholder: "https://studio.example.com/v1",
     modelIdsPlaceholder: "unsloth/Qwen3.5-9B-GGUF",
   },

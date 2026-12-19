@@ -115,7 +115,7 @@ export const OPTIMIZER_OPTIONS: ReadonlyArray<{
   { value: "adamw_torch", label: "AdamW (PyTorch)" },
   { value: "adamw_torch_fused", label: "AdamW (PyTorch Fused)" },
   { value: "adamw_torch_8bit", label: "AdamW 8-bit (torchao)" },
-  { value: "adamw_4bit_unsloth", label: "AdamW 4-bit (Unsloth)" },
+  { value: "adamw_4bit_unsloth", label: "AdamW 4-bit (JrupertBAC)" },
   { value: "lion_8bit", label: "Lion 8-bit" },
   { value: "paged_lion_8bit", label: "Paged Lion 8-bit" },
   { value: "ademamix_8bit", label: "AdEMAMix 8-bit" },

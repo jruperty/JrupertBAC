@@ -180,7 +180,7 @@ export function OpenAICodexConnect({
       title="ChatGPT subscription"
       description={
         connected
-          ? "Connected securely on this Unsloth installation."
+          ? "Connected securely on this JrupertBAC installation."
           : authStatus === "reauthorization_required"
             ? "Your saved authorization is no longer valid. Reconnect to continue."
             : "Authorize in your system browser. Tokens never enter browser storage."

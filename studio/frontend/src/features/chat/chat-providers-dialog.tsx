@@ -334,7 +334,7 @@ const EMPTY_CATALOG_HINTS: Record<string, { title: string; description: string }
 const SYSTEM_ONE_EMPTY_CATALOG_HINT = {
   title: "No decision models found on this server.",
   description:
-    "Type the model name in the box below. For another Unsloth server, type default.",
+    "Type the model name in the box below. For another JrupertBAC server, type default.",
 };
 
 function emptyCatalogHint(providerType: string): {
@@ -2428,7 +2428,7 @@ export function ChatProvidersSettings({
                 id="provider-extra-headers"
                 value={extraHeadersDraft}
                 onChange={(event) => setExtraHeadersDraft(event.target.value)}
-                placeholder={"X-Title: Unsloth\nX-Session-Id: {{CHAT_SESSION_ID}}"}
+                placeholder={"X-Title: JrupertBAC\nX-Session-Id: {{CHAT_SESSION_ID}}"}
                 aria-describedby="provider-extra-headers-help"
                 className="min-h-20 font-mono text-xs md:text-xs"
               />
@@ -2448,7 +2448,7 @@ export function ChatProvidersSettings({
                   id="provider-auto-reload-models-help"
                   className="text-xs text-muted-foreground"
                 >
-                  Refresh once on connect and after a disconnect while Unsloth is open.
+                  Refresh once on connect and after a disconnect while JrupertBAC is open.
                   New model IDs are enabled automatically. Saved in this browser.
                 </p>
               </div>
@@ -2915,7 +2915,7 @@ export function ChatProvidersSettings({
                     </Label>
                     <p className="text-xs leading-snug text-muted-foreground">
                       {decisionsOnly
-                        ? "Up to the version, such as /v1. Unsloth adds /systemone."
+                        ? "Up to the version, such as /v1. JrupertBAC adds /systemone."
                         : "OpenAI-compatible endpoint."}
                     </p>
                   </div>
@@ -3445,7 +3445,7 @@ export function ChatProvidersSettings({
           {runsStudioToolsLocally ? (
             <p className="-mb-1 px-1 pt-1.5 text-xs leading-snug text-muted-foreground">
               {providerType === REMOTE_UNSLOTH_PROVIDER_TYPE
-                ? "Search, Tools and MCP run on the remote Unsloth when it allows them, otherwise on this machine."
+                ? "Search, Tools and MCP run on the remote JrupertBAC when it allows them, otherwise on this machine."
                 : "Search, Tools and MCP run on this machine and send results to the provider."}{" "}
               Risky calls still ask first.
             </p>

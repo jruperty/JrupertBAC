@@ -239,7 +239,7 @@ function LanUrlPanel({ status }: { status: LanAccessStatus | null }) {
         </span>
       )}
       <span className="text-xs text-muted-foreground leading-snug">
-        Can't connect from another device? Allow Unsloth through this computer's
+        Can't connect from another device? Allow JrupertBAC through this computer's
         firewall, and check both devices are on the same network (guest Wi-Fi
         often keeps devices apart).
       </span>
@@ -445,7 +445,7 @@ export function LanAccessSection() {
     >
       <SettingsRow
         label="Local network"
-        description="Use Unsloth and its APIs from devices on your Wi-Fi or wired network."
+        description="Use JrupertBAC and its APIs from devices on your Wi-Fi or wired network."
       >
         <div className="flex shrink-0 items-center gap-2">
           {status?.state === "online" ? (
@@ -682,7 +682,7 @@ export function LanAccessSection() {
       </SettingsRow>
       <SettingsRow
         label="Start automatically"
-        description="Put Unsloth on the network each time it starts. Stopping now won’t turn this off."
+        description="Put JrupertBAC on the network each time it starts. Stopping now won’t turn this off."
       >
         <Switch
           checked={status?.autoStart ?? false}

@@ -12,7 +12,7 @@ export function CorsOriginsLink() {
   return (
     <SettingsRow
       label="Browser access (CORS)"
-      description="Let a web page on another address, such as one running on localhost, call Unsloth from the browser. Allow its address in Remote & LAN."
+      description="Let a web page on another address, such as one running on localhost, call JrupertBAC from the browser. Allow its address in Remote & LAN."
     >
       <button
         type="button"

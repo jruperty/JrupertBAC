@@ -30,6 +30,7 @@ import { authFetch } from "@/features/auth";
 import { ContractArrowsIcon, ExpandArrowsIcon } from "@/lib/expand-icons";
 import { downloadBlobStreaming, isDownloadCancelled } from "@/lib/native-files";
 import { cn } from "@/lib/utils";
+import { EditorLogo } from "./editor-logo";
 import { readFrames, readSocketFrames } from "./frame-stream";
 
 const editors = {
@@ -559,6 +560,7 @@ export function EditorPreviewPanel({ onClose, threadId }: { onClose?: () => void
               <SelectContent align="start">
                 {Object.entries(editors).map(([id, label]) => (
                   <SelectItem key={id} value={id}>
+                    <EditorLogo editor={id} />
                     {label}
                   </SelectItem>
                 ))}
@@ -725,7 +727,7 @@ export function EditorPreviewPanel({ onClose, threadId }: { onClose?: () => void
                           ? "Waiting for a viewport frame from the editor."
                           : "Use an editor in this chat to open its live viewport."
                       : pairedSession
-                        ? `Paste the pairing code into the Unsloth adapter in ${editorName}.`
+                        ? `Paste the pairing code into the JrupertBAC adapter in ${editorName}.`
                         : `Install the adapter in ${editorName}, then start the preview to get a pairing code.`}
                   </p>
                   {localPairing ? (

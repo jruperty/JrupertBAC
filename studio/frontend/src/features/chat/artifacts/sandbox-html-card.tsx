@@ -86,7 +86,7 @@ function failureMessage(reason: Failure, name: string, panelAvailable: boolean):
   if (reason === "missing") return `${name} is no longer available.`;
   if (reason === "too-large") {
     return panelAvailable
-      ? "This page is too large for your browser. Open it in the Unsloth Browser instead."
+      ? "This page is too large for your browser. Open it in the JrupertBAC Browser instead."
       : "This page is too large for your browser. Download it instead.";
   }
   return `Couldn't open ${name}.`;
@@ -259,7 +259,7 @@ function SandboxHtmlCard({
               {panelAvailable ? (
                 <DropdownMenuItem onSelect={() => void openInPanel("preview")}>
                   <MenuGlyph icon={InternetIcon} />
-                  Unsloth Browser
+                  JrupertBAC Browser
                 </DropdownMenuItem>
               ) : null}
               <DropdownMenuItem onSelect={openDefault}>

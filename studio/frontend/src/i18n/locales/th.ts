@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright 2026-present the Unsloth AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
+// Copyright 2026-present the JrupertBAC AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
 
 import type { DeepPartialMessageTree } from "../types";
 import type { en } from "./en.ts";
@@ -73,7 +73,7 @@ export const th = {
     materialLiquid3d: "Liquid Glass 3D",
     materialMacos: "กระจกระบบ macOS",
     materialMacosNote: "ใช้วัสดุหน้าต่างโปร่งแสงของ macOS จึงมองเห็นเดสก์ท็อปผ่านได้",
-    materialNativeFailed: "Unsloth Desktop เวอร์ชันนี้ใช้วัสดุของ macOS ไม่ได้ อัปเดตแอปเพื่อเปิดใช้งาน",
+    materialNativeFailed: "JrupertBAC Desktop เวอร์ชันนี้ใช้วัสดุของ macOS ไม่ได้ อัปเดตแอปเพื่อเปิดใช้งาน",
     glassTheme: "ธีมกระจก",
     materialStyle: "สไตล์",
     materialMenus: "เมนูกระจก",
@@ -86,18 +86,18 @@ export const th = {
     lensShrink: "ย่อ",
   },
   linkMenu: {
-    openInBrowser: "เปิดในเบราว์เซอร์ Unsloth",
+    openInBrowser: "เปิดในเบราว์เซอร์ JrupertBAC",
     openExternal: "เปิดในเบราว์เซอร์ภายนอก",
     copyLink: "คัดลอกลิงก์",
     saveLinkAs: "บันทึกลิงก์เป็น…",
-    alwaysInBrowser: "เปิดลิงก์ในเบราว์เซอร์ Unsloth เสมอ",
+    alwaysInBrowser: "เปิดลิงก์ในเบราว์เซอร์ JrupertBAC เสมอ",
     linkCopied: "คัดลอกลิงก์แล้ว",
     copyFailed: "ไม่สามารถคัดลอกได้",
     saveFailed: "ไม่สามารถบันทึกไฟล์ได้",
     openFile: "เปิดไฟล์",
     openDefaultApp: "เปิดในแอปเริ่มต้น",
     openWith: "เปิดด้วย",
-    unslothBrowser: "เบราว์เซอร์ Unsloth",
+    unslothBrowser: "เบราว์เซอร์ JrupertBAC",
     newChat: "แชทใหม่",
     browserTab: "แท็บเบราว์เซอร์ใหม่",
     saveAs: "บันทึกเป็น…",
@@ -187,21 +187,21 @@ export const th = {
       siteInvalid: "ป้อนไซต์ เช่น example.com หรือ *.example.com",
     },
     agent: {
-      working: "Unsloth กำลังเข้าชมเว็บในแท็บนี้",
-      waiting: "Unsloth ต้องการคำตอบจากคุณในเบราว์เซอร์สำหรับ {chat}",
+      working: "JrupertBAC กำลังเข้าชมเว็บในแท็บนี้",
+      waiting: "JrupertBAC ต้องการคำตอบจากคุณในเบราว์เซอร์สำหรับ {chat}",
       otherChat: "แชทอื่น",
       show: "แสดง",
       stop: "หยุด",
       allow: "อนุญาต",
       deny: "ปฏิเสธ",
       ask: {
-        open: "อนุญาตให้ Unsloth เปิด {host} หรือไม่",
-        signIn: "อนุญาตให้ Unsloth ลงชื่อเข้าใช้ใน {host} หรือไม่",
-        submit: "อนุญาตให้ Unsloth ส่งแบบฟอร์มนี้ใน {host} หรือไม่",
-        click: "อนุญาตให้ Unsloth คลิก “{name}” ใน {host} หรือไม่",
-        history: "อนุญาตให้ Unsloth อ่านประวัติการเข้าชมของคุณหรือไม่",
-        script: "อนุญาตให้ Unsloth เรียกใช้สคริปต์นี้ใน {host} หรือไม่",
-        pointer: "อนุญาตให้ Unsloth คลิกส่วนที่ไม่มีป้ายกำกับของ {host} เช่น แคนวาส หรือไม่",
+        open: "อนุญาตให้ JrupertBAC เปิด {host} หรือไม่",
+        signIn: "อนุญาตให้ JrupertBAC ลงชื่อเข้าใช้ใน {host} หรือไม่",
+        submit: "อนุญาตให้ JrupertBAC ส่งแบบฟอร์มนี้ใน {host} หรือไม่",
+        click: "อนุญาตให้ JrupertBAC คลิก “{name}” ใน {host} หรือไม่",
+        history: "อนุญาตให้ JrupertBAC อ่านประวัติการเข้าชมของคุณหรือไม่",
+        script: "อนุญาตให้ JrupertBAC เรียกใช้สคริปต์นี้ใน {host} หรือไม่",
+        pointer: "อนุญาตให้ JrupertBAC คลิกส่วนที่ไม่มีป้ายกำกับของ {host} เช่น แคนวาส หรือไม่",
       },
       step: {
         open: "กำลังเปิด {detail}",
@@ -305,7 +305,7 @@ export const th = {
     openLinksSettingDescription:
       "ตำแหน่งที่จะเปิดลิงก์ในแชท: เบราว์เซอร์เริ่มต้นของคุณ หรือแท็บในเบราว์เซอร์ข้างการสนทนา ลิงก์ไปยังที่อยู่ภายในเครื่องจะเปิดในเบราว์เซอร์เริ่มต้นเสมอ",
     linkDestinationDefault: "เบราว์เซอร์เริ่มต้น",
-    linkDestinationPanel: "เบราว์เซอร์ Unsloth",
+    linkDestinationPanel: "เบราว์เซอร์ JrupertBAC",
     openFilesSetting: "เปิดไฟล์ในเบราว์เซอร์",
     openFilesSettingDescription:
       "เอกสารที่คุณแนบ เช่น PDF, ไฟล์ Office, HTML และข้อความ จะเปิดในแท็บเบราว์เซอร์ข้างการสนทนาแทนหน้าต่างแสดงตัวอย่าง",
@@ -356,7 +356,7 @@ export const th = {
     importBookmarksDoneMany: "นำเข้าบุ๊กมาร์ก {count} รายการแล้ว",
     importBookmarksNone: "ไม่มีบุ๊กมาร์กใหม่ในไฟล์นั้น",
     importBookmarksPartial:
-      "นำเข้า {count} รายการแล้ว แต่อีก {leftOut} รายการเพิ่มไม่ได้ เนื่องจาก Unsloth เก็บบุ๊กมาร์กได้สูงสุด {max} รายการ",
+      "นำเข้า {count} รายการแล้ว แต่อีก {leftOut} รายการเพิ่มไม่ได้ เนื่องจาก JrupertBAC เก็บบุ๊กมาร์กได้สูงสุด {max} รายการ",
     importBookmarksFailed:
       "ไม่สามารถอ่านไฟล์นั้นได้ เลือกไฟล์ HTML บุ๊กมาร์กที่ส่งออกจากเบราว์เซอร์",
     downloadsTitle: "การดาวน์โหลด",
@@ -402,7 +402,7 @@ export const th = {
     importHistoryDoneOne: "นำเข้าการเข้าชม {count} รายการแล้ว",
     importHistoryDoneMany: "นำเข้าการเข้าชม {count} รายการแล้ว",
     importHistoryNone: "ไม่มีการเข้าชมใหม่ในไฟล์นี้",
-    importHistoryPartial: "นำเข้า {count} รายการ แต่การเข้าชมที่เก่ากว่า {leftOut} รายการถูกข้าม เพราะเกินช่วงเวลาหรือจำนวนที่ Unsloth เก็บไว้",
+    importHistoryPartial: "นำเข้า {count} รายการ แต่การเข้าชมที่เก่ากว่า {leftOut} รายการถูกข้าม เพราะเกินช่วงเวลาหรือจำนวนที่ JrupertBAC เก็บไว้",
     importHistoryFailed: "อ่านไฟล์นี้ไม่ได้ เลือกไฟล์ History.json ที่ส่งออกจาก Safari หรือ Google Takeout",
     downloadSiteAllow: "อนุญาตเสมอ",
     downloadSiteAllowAll: "อนุญาตโปรแกรมด้วย",
@@ -449,7 +449,7 @@ export const th = {
     annotationScreenshotsNever: "ไม่แนบเลย",
     clearDataSetting: "ล้างข้อมูลการเข้าชม",
     clearDataSettingDescription:
-      "ล้างประวัติการเข้าชม ประวัติการดาวน์โหลด และหน้าที่แคชไว้ หน้าเว็บจะเก็บคุกกี้และข้อมูลไซต์ไว้จนกว่าจะโหลด Unsloth ซ้ำเท่านั้น",
+      "ล้างประวัติการเข้าชม ประวัติการดาวน์โหลด และหน้าที่แคชไว้ หน้าเว็บจะเก็บคุกกี้และข้อมูลไซต์ไว้จนกว่าจะโหลด JrupertBAC ซ้ำเท่านั้น",
     manage: "จัดการ",
     fullView: {
       enter: "เข้าสู่มุมมองเต็ม",
@@ -544,7 +544,7 @@ export const th = {
       openFailed: "ไม่สามารถเปิด {name} ได้",
       wrap: "ตัดบรรทัด",
       reactNeedsNode:
-        "ตัวอย่าง React ต้องใช้ Node.js 20.19 ขึ้นไป ติดตั้งหากยังไม่มี แล้วเรียกใช้การตั้งค่า Unsloth อีกครั้ง",
+        "ตัวอย่าง React ต้องใช้ Node.js 20.19 ขึ้นไป ติดตั้งหากยังไม่มี แล้วเรียกใช้การตั้งค่า JrupertBAC อีกครั้ง",
       reactFailed: "ไม่สามารถเตรียมตัวอย่างนี้ได้ เรียกใช้อีกครั้งเพื่อลองใหม่",
     },
     video: {
@@ -649,7 +649,7 @@ export const th = {
         "{host} ขอให้ผู้เข้าชมพิสูจน์ว่าเป็นมนุษย์ ซึ่งมุมมองในแอปไม่สามารถทำได้ที่นี่ เปิดในเบราว์เซอร์ของคุณแทน",
       botCheckDescriptionWeb:
         "{host} ขอให้ผู้เข้าชมพิสูจน์ว่าเป็นมนุษย์ ซึ่งมุมมองในแอปไม่สามารถทำได้ที่นี่ เปิดในเบราว์เซอร์ของคุณ หรือใน {app} ซึ่งเปิดหน้านี้ได้",
-      desktopApp: "Unsloth Desktop",
+      desktopApp: "JrupertBAC Desktop",
       resubmit:
         "หน้านี้มาจากแบบฟอร์ม การโหลดอีกครั้งจะส่งแบบฟอร์มซ้ำ ซึ่งอาจทำให้การดำเนินการเดิมเกิดขึ้นซ้ำ",
       upload: "การอัปโหลดไฟล์ใช้ไม่ได้ในมุมมองนี้ เปิดหน้าในเบราว์เซอร์ของระบบเพื่อส่งไฟล์",
@@ -668,7 +668,7 @@ export const th = {
         "บันทึก {name} แล้ว แต่ไม่สามารถทำเครื่องหมายว่าดาวน์โหลดจากอินเทอร์เน็ตได้ ระบบของคุณจึงจะไม่เตือนก่อนเปิดไฟล์",
       blocked: "ที่อยู่นี้เปิดในแผงเบราว์เซอร์ไม่ได้ แผงนี้เปิดได้เฉพาะเว็บไซต์สาธารณะเท่านั้น",
       blockedLocal: "ที่อยู่ภายในเครื่องนี้เปิดที่นี่ไม่ได้ พิมพ์ในแถบที่อยู่เพื่อเปิด",
-      studioAddress: "นี่คือที่อยู่ของ Unsloth เอง จึงเปิดในแผงเบราว์เซอร์ไม่ได้",
+      studioAddress: "นี่คือที่อยู่ของ JrupertBAC เอง จึงเปิดในแผงเบราว์เซอร์ไม่ได้",
       clearDataSettingDescription:
         "ล้างประวัติการเข้าชม ประวัติการดาวน์โหลด หน้าที่แคชไว้ รวมถึงคุกกี้และข้อมูลไซต์ที่หน้าเว็บเก็บไว้ ซึ่งจะทำให้คุณออกจากระบบของไซต์ต่างๆ",
       clearDataDescription:
@@ -703,15 +703,15 @@ export const th = {
       anyApp: "การใช้คอมพิวเตอร์",
       anyAppDescription: "อนุญาตให้โมเดลเห็นหน้าจอและควบคุม<b>เมาส์กับคีย์บอร์ด</b> แชตจะถามก่อนเริ่ม ก่อนใช้แอปใหม่ และก่อนทำสิ่งที่มีความเสี่ยง ภาพหน้าจอจะถูกส่งไปยังโมเดลที่คุณแชตด้วย",
       browser: "เบราว์เซอร์",
-      desktopOnlyDescription: "การใช้คอมพิวเตอร์ทำงานในแอป Unsloth บนเดสก์ท็อป เปิดการตั้งค่านี้ในแอปเพื่อเปิดใช้งาน",
-      browserDescription: "อนุญาตให้โมเดลเปิดหน้าเว็บในแผงเบราว์เซอร์ของ Unsloth อ่านเนื้อหา รวมถึงคลิกและพิมพ์แทนคุณ",
+      desktopOnlyDescription: "การใช้คอมพิวเตอร์ทำงานในแอป JrupertBAC บนเดสก์ท็อป เปิดการตั้งค่านี้ในแอปเพื่อเปิดใช้งาน",
+      browserDescription: "อนุญาตให้โมเดลเปิดหน้าเว็บในแผงเบราว์เซอร์ของ JrupertBAC อ่านเนื้อหา รวมถึงคลิกและพิมพ์แทนคุณ",
       screen: "ดูหน้าจอ",
       screenDescription: "macOS จะขอสิทธิ์นี้ใน \"Screen & System Audio Recording\"",
       input: "ใช้เมาส์และคีย์บอร์ด",
       inputDescription: "macOS จะขอสิทธิ์นี้ใน \"การช่วยการเข้าถึง\"",
       allowed: "อนุญาตแล้ว",
       allow: "อนุญาต",
-      restartNote: "หลังจากอนุญาตทั้งสองรายการในการตั้งค่าระบบแล้ว ให้รีสตาร์ต Unsloth",
+      restartNote: "หลังจากอนุญาตทั้งสองรายการในการตั้งค่าระบบแล้ว ให้รีสตาร์ต JrupertBAC",
       coordinates: "วิธีที่โมเดลชี้ตำแหน่ง",
       coordinatesDescription: "อัตโนมัติจะเลือกตามตระกูลโมเดล เปลี่ยนได้หากคลิกผิดตำแหน่ง",
       coordinatesAuto: "อัตโนมัติ",
@@ -740,7 +740,7 @@ export const th = {
     },
   },
   managedEngines: {
-    strataFullInstall: "Strata ต้องใช้ Unsloth แบบติดตั้งเต็มรูปแบบ",
+    strataFullInstall: "Strata ต้องใช้ JrupertBAC แบบติดตั้งเต็มรูปแบบ",
     useLlamaCpp: "ใช้ llama.cpp",
     gpu: "GPU",
     gpuHelp: "เลือก GPU ที่จะใช้",
@@ -782,7 +782,7 @@ export const th = {
     strataParallelHelp: "จำนวนคำขอที่ Strata ตอบพร้อมกัน อัตโนมัติจะปรับให้เหมาะกับ GPU บางโมเดลตอบทีละคำขอ",
     default: "ค่าเริ่มต้น",
     installRequired: "ต้องติดตั้ง",
-    ownerRequired: "ขอให้เจ้าของ Unsloth ติดตั้งเอนจินนี้",
+    ownerRequired: "ขอให้เจ้าของ JrupertBAC ติดตั้งเอนจินนี้",
     cancelInstall: "ยกเลิกการติดตั้ง",
     installed: "ติดตั้ง {version} แล้ว",
     repair: "ซ่อมแซม",
@@ -796,9 +796,9 @@ export const th = {
     confirm: "ติดตั้ง {engine} {version} หรือไม่ อาจต้องดาวน์โหลดหลาย GB",
     confirmSized: "ติดตั้ง {engine} {version} หรือไม่ ต้องดาวน์โหลดประมาณ {size}",
     wslSetup:
-      "บน Windows {engine} จะทำงานในสภาพแวดล้อม WSL2 ส่วนตัวที่ Unsloth ตั้งค่าไว้ จะมีคำขอสิทธิ์ผู้ดูแลระบบหนึ่งครั้งและอาจต้องรีสตาร์ท",
+      "บน Windows {engine} จะทำงานในสภาพแวดล้อม WSL2 ส่วนตัวที่ JrupertBAC ตั้งค่าไว้ จะมีคำขอสิทธิ์ผู้ดูแลระบบหนึ่งครั้งและอาจต้องรีสตาร์ท",
     wslReady:
-      "บน Windows {engine} จะทำงานภายในสภาพแวดล้อม WSL2 ส่วนตัวของ Unsloth",
+      "บน Windows {engine} จะทำงานภายในสภาพแวดล้อม WSL2 ส่วนตัวของ JrupertBAC",
     wslRestart: "รีสตาร์ท Windows เพื่อเปิดใช้ WSL2 ให้เสร็จสิ้น แล้วคลิกติดตั้งอีกครั้ง",
     background: "ติดตั้งในเบื้องหลัง",
     failed: "ติดตั้งเอนจินไม่สำเร็จ ลองอีกครั้งหรือใช้เอนจินเริ่มต้น",
@@ -818,9 +818,9 @@ export const th = {
     copied: "คัดลอกคำสั่งแล้ว",
     copyFailed: "ไม่สามารถคัดลอกคำสั่งได้",
     copiedRunIt:
-      "คัดลอกคำสั่งแล้ว เรียกใช้คำสั่งในเทอร์มินัลบนคอมพิวเตอร์ที่รัน Unsloth แล้วเปลี่ยนเป็นระดับสูง",
-    ownerOnly: "เฉพาะเจ้าของเท่านั้นที่ติดตั้งได้ จากคอมพิวเตอร์ที่รัน Unsloth",
-    running: "กำลังตั้งค่า อนุมัติคำขอรหัสผ่านหรือสิทธิ์ผู้ดูแลระบบบนคอมพิวเตอร์ที่รัน Unsloth…",
+      "คัดลอกคำสั่งแล้ว เรียกใช้คำสั่งในเทอร์มินัลบนคอมพิวเตอร์ที่รัน JrupertBAC แล้วเปลี่ยนเป็นระดับสูง",
+    ownerOnly: "เฉพาะเจ้าของเท่านั้นที่ติดตั้งได้ จากคอมพิวเตอร์ที่รัน JrupertBAC",
+    running: "กำลังตั้งค่า อนุมัติคำขอรหัสผ่านหรือสิทธิ์ผู้ดูแลระบบบนคอมพิวเตอร์ที่รัน JrupertBAC…",
     succeeded: "แซนด์บ็อกซ์ของ OS พร้อมแล้ว เปิดแซนด์บ็อกซ์ระดับสูงแล้ว",
     stillUnavailable: "การตั้งค่าเสร็จสิ้นแล้ว แต่แซนด์บ็อกซ์ของ OS ยังไม่ผ่านการตรวจสอบ",
     declined: "คำขอรหัสผ่านหรือสิทธิ์ผู้ดูแลระบบถูกปฏิเสธ",
@@ -1013,7 +1013,7 @@ export const th = {
     hideFromSidebar: "ซ่อนจากแถบด้านข้าง",
     christmasTitle: "สุขสันต์วันหยุด",
     winterTitle: "ให้หิมะตก",
-    christmasDescription: "Unsloth แต่งตัวรับเทศกาลแล้ว",
+    christmasDescription: "JrupertBAC แต่งตัวรับเทศกาลแล้ว",
     winterDescription: "ลุคฤดูหนาวสงบ ๆ สำหรับเดือนที่หนาวเย็น",
     globeHint: "คลิกลูกแก้วหิมะเพื่อเขย่า",
     chooseTheme: "เลือกธีมเทศกาล",
@@ -1074,7 +1074,7 @@ export const th = {
   },
   picker: {
     unifiedTightFit: "พอดีแบบเฉียดฉิว",
-    unifiedTightFitHint: "อาจโหลดด้วยบริบทที่สั้นลงหรือทำงานช้าลงบน Mac เครื่องนี้",
+    unifiedTightFitHint: "อาจโหลดด้วยบริบทที่สั้นลงหรือทำงานช้าลงบนคอมพิวเตอร์เครื่องนี้",
     residentToRun: "สำหรับการรัน",
     residentToRunHint: "หน่วยความจำ GPU ที่การตรวจสอบการโหลดต้องใช้ระหว่างทำงาน",
     onDevice: "ในอุปกรณ์",
@@ -1151,7 +1151,7 @@ export const th = {
       troubleshooting: "การแก้ไขปัญหา",
       systemStatus: "สถานะระบบ",
       sendFeedback: "ส่งความคิดเห็น",
-      about: "เกี่ยวกับ Unsloth",
+      about: "เกี่ยวกับ JrupertBAC",
     },
     find: {
       label: "ค้นหาในหน้า",
@@ -1172,7 +1172,7 @@ export const th = {
     alpha: "อัลฟ่า",
     beta: "เบต้า",
     brand: "unsloth",
-    product: "Unsloth",
+    product: "JrupertBAC",
     accountMenu: "เมนูบัญชีของ {name}",
     updateAvailable: "มีอัปเดตใหม่",
     resize: {
@@ -1181,7 +1181,7 @@ export const th = {
       drag: "ลากเพื่อปรับขนาด",
     },
     aria: {
-      home: "หน้าแรกของ Unsloth",
+      home: "หน้าแรกของ JrupertBAC",
       closeSidebar: "ปิดแถบด้านข้าง",
       openSidebar: "เปิดแถบด้านข้าง",
       resizeSidebar: "ปรับขนาดหรือยุบแถบด้านข้าง",
@@ -1553,7 +1553,7 @@ export const th = {
       signInNameSave: "บันทึกชื่อ",
       title: "บัญชี",
       description:
-        "สร้างบัญชี Unsloth ส่วนตัว ผู้ใช้ใหม่จะลงชื่อเข้าใช้ด้วยรหัสตั้งค่าแบบใช้ครั้งเดียวและเลือกรหัสผ่านเอง",
+        "สร้างบัญชี JrupertBAC ส่วนตัว ผู้ใช้ใหม่จะลงชื่อเข้าใช้ด้วยรหัสตั้งค่าแบบใช้ครั้งเดียวและเลือกรหัสผ่านเอง",
       username: "ชื่อผู้ใช้",
       create: "สร้างบัญชี",
       createDescription: "แชร์รหัสตั้งค่าเพื่อให้ผู้ใช้เลือกรหัสผ่านของตนเองได้",
@@ -1611,7 +1611,7 @@ export const th = {
     title: "การตั้งค่า",
     dialog: {
       title: "การตั้งค่า",
-      description: "จัดการการตั้งค่า Unsloth ของคุณ",
+      description: "จัดการการตั้งค่า JrupertBAC ของคุณ",
       closeAriaLabel: "ปิดการตั้งค่า",
       searchPlaceholder: "ค้นหาการตั้งค่า…",
       searchNoResults: "ไม่พบการตั้งค่า",
@@ -1728,7 +1728,7 @@ export const th = {
       showGeneratedMedia: "สื่อที่สร้างขึ้น",
       showGeneratedMediaDescription:
         "รูปภาพ วิดีโอ และเสียงจากหน้ารูปภาพ วิดีโอ และเสียง",
-      showFineTunesDescription: "โมเดลที่คุณเทรนหรือส่งออกใน Unsloth",
+      showFineTunesDescription: "โมเดลที่คุณเทรนหรือส่งออกใน JrupertBAC",
       deletingSection: "การลบ",
       confirmDelete: "ยืนยันก่อนลบ",
       confirmDeleteDescription: "ถามก่อนลบไฟล์และโฟลเดอร์ออกจากคลัง",
@@ -1753,14 +1753,14 @@ export const th = {
       storageError: "ไม่สามารถอ่านพื้นที่จัดเก็บของคลังได้",
       locationsSection: "ไฟล์บนดิสก์",
       locationsDescription:
-        "ตำแหน่งที่ Unsloth เก็บไฟล์แต่ละประเภท โฟลเดอร์ในคลังเป็นป้ายกำกับภายใน Unsloth ไม่ใช่โฟลเดอร์บนดิสก์ โมเดลที่ปรับแต่งแล้วและการส่งออกจะอยู่ที่เดิม เนื่องจากการเทรนและแชทอ้างอิงถึงไฟล์เหล่านี้ด้วยพาธ",
+        "ตำแหน่งที่ JrupertBAC เก็บไฟล์แต่ละประเภท โฟลเดอร์ในคลังเป็นป้ายกำกับภายใน JrupertBAC ไม่ใช่โฟลเดอร์บนดิสก์ โมเดลที่ปรับแต่งแล้วและการส่งออกจะอยู่ที่เดิม เนื่องจากการเทรนและแชทอ้างอิงถึงไฟล์เหล่านี้ด้วยพาธ",
       locationUploads: "ไฟล์ที่อัปโหลดไปยังคลัง",
       locationExports: "การส่งออก",
       revealFailed: "ไม่สามารถเปิดตัวจัดการไฟล์ได้",
       locationReset: "รีเซ็ต",
       locationMoveTitle: "ย้าย {name} ไปยังโฟลเดอร์ใหม่",
       locationMoveDescription:
-        "เลือกโฟลเดอร์ใดก็ได้ หากโฟลเดอร์นั้นมีไฟล์อยู่แล้ว Unsloth จะสร้างโฟลเดอร์ของตัวเองไว้ข้างใน ทุกอย่างที่อยู่ที่นี่จะถูกย้ายไปด้วย",
+        "เลือกโฟลเดอร์ใดก็ได้ หากโฟลเดอร์นั้นมีไฟล์อยู่แล้ว JrupertBAC จะสร้างโฟลเดอร์ของตัวเองไว้ข้างใน ทุกอย่างที่อยู่ที่นี่จะถูกย้ายไปด้วย",
       locationMoveAction: "ย้ายมาที่นี่",
       locationMoving: "กำลังย้าย {name}…",
       locationMoved: "ย้าย {name} แล้ว",
@@ -1790,10 +1790,10 @@ export const th = {
     },
     importExport: {
       title: "นำเข้าและส่งออก",
-      description: "นำเข้าแชทและโปรเจกต์จากแอปอื่นมายัง Unsloth และส่งออกของคุณไปใช้ที่ไหนก็ได้",
+      description: "นำเข้าแชทและโปรเจกต์จากแอปอื่นมายัง JrupertBAC และส่งออกของคุณไปใช้ที่ไหนก็ได้",
       syncSection: "ซิงค์อัตโนมัติ",
       keepInSync: "ซิงค์เนื้อหาที่นำเข้า",
-      syncOn: "ตรวจสอบแอปต้นทางทุก {minutes} นาทีและเมื่อเปิด Unsloth",
+      syncOn: "ตรวจสอบแอปต้นทางทุก {minutes} นาทีและเมื่อเปิด JrupertBAC",
       syncPaused: "หยุดซิงค์ชั่วคราวแล้ว ระบบบันทึกรายการเนื้อหาที่เลือกไว้แล้ว",
       syncSaveFailed: "เปลี่ยนการตั้งค่าซิงค์อัตโนมัติไม่ได้",
       contentToSync: "เนื้อหาที่จะซิงค์",
@@ -1813,7 +1813,7 @@ export const th = {
       chatCountOne: "1 แชท",
       nothingFound: "ไม่พบการสนทนาจาก {source}",
       saveSelection: "บันทึก",
-      unslothRow: "Unsloth ที่ติดตั้งไว้อีกชุด",
+      unslothRow: "JrupertBAC ที่ติดตั้งไว้อีกชุด",
       otherApps: "แอปอื่น",
       selectTitle: "เลือกรายการที่จะนำเข้า",
       selectDescription:
@@ -1821,24 +1821,24 @@ export const th = {
       toolsSetup: "เครื่องมือและการตั้งค่า",
       mcpServersShort: "เซิร์ฟเวอร์ MCP",
       instructions: "คำสั่ง",
-      instructionsDetail: "เพิ่ม {path} ไปยังหน่วยความจำของ Unsloth",
-      instructionsAlready: "อยู่ในหน่วยความจำของ Unsloth แล้ว",
+      instructionsDetail: "เพิ่ม {path} ไปยังหน่วยความจำของ JrupertBAC",
+      instructionsAlready: "อยู่ในหน่วยความจำของ JrupertBAC แล้ว",
       instructionsInfo:
-        "ระบบจะเพิ่มคำสั่งไปยังหน่วยความจำของคุณใน การตั้งค่า > การปรับให้เป็นส่วนตัว ซึ่ง Unsloth จะอ่านในทุกแชท คุณแก้ไขหรือนำคำสั่งออกได้จากที่นั่น",
+        "ระบบจะเพิ่มคำสั่งไปยังหน่วยความจำของคุณใน การตั้งค่า > การปรับให้เป็นส่วนตัว ซึ่ง JrupertBAC จะอ่านในทุกแชท คุณแก้ไขหรือนำคำสั่งออกได้จากที่นั่น",
       mcpServers: "เซิร์ฟเวอร์ MCP ({count})",
       mcpServersInfo:
-        "ระบบจะเพิ่มเซิร์ฟเวอร์ในรายการเซิร์ฟเวอร์ MCP ของ Unsloth โดยปิดใช้งานไว้ แต่ละเซิร์ฟเวอร์จะทำงานเมื่อคุณเปิดใช้งาน",
+        "ระบบจะเพิ่มเซิร์ฟเวอร์ในรายการเซิร์ฟเวอร์ MCP ของ JrupertBAC โดยปิดใช้งานไว้ แต่ละเซิร์ฟเวอร์จะทำงานเมื่อคุณเปิดใช้งาน",
       mcpAlready: "เพิ่มแล้ว",
       projects: "โปรเจกต์ ({count})",
       projectsDetail: "ใช้โฟลเดอร์โปรเจกต์ที่มีอยู่",
       projectsInfo:
-        "โฟลเดอร์แต่ละโฟลเดอร์ที่คุณใช้แชทจะกลายเป็นโปรเจกต์ใน Unsloth โปรเจกต์ที่ไม่ได้เลือกจะไม่ถูกซิงค์อัตโนมัติด้วย",
+        "โฟลเดอร์แต่ละโฟลเดอร์ที่คุณใช้แชทจะกลายเป็นโปรเจกต์ใน JrupertBAC โปรเจกต์ที่ไม่ได้เลือกจะไม่ถูกซิงค์อัตโนมัติด้วย",
       chatSessions: "เซสชันแชท ({count})",
       chatSessionsDetail: "การสนทนาในโปรเจกต์ที่คุณเลือก",
       chatSessionsRecents: "ระบบจะเพิ่มแชทล่าสุดใน “ล่าสุด”",
       chatSessionsInfo:
         "รวมข้อความ การเรียกใช้เครื่องมือพร้อมผลลัพธ์ และรูปภาพที่วางไว้ เมื่อนำเข้าอีกครั้ง ระบบจะเพิ่มเฉพาะเนื้อหาใหม่",
-      importToUnsloth: "นำเข้าไปยัง Unsloth",
+      importToUnsloth: "นำเข้าไปยัง JrupertBAC",
       setupImported: "นำเข้าการตั้งค่าจาก {source} แล้ว",
       addedInstructions: "เพิ่มคำสั่งไปยังหน่วยความจำแล้ว",
       addedMcpServer: "เพิ่มเซิร์ฟเวอร์ MCP 1 ตัวโดยปิดใช้งานไว้",
@@ -1865,7 +1865,7 @@ export const th = {
       exportChoose: "เลือกสิ่งที่จะส่งออก",
       exportChooseDescription: "เลือกโปรเจกต์ แชทที่เก็บถาวร ช่วงเวลา และรูปแบบ",
       exportTitle: "เลือกรายการที่จะส่งออก",
-      exportDescription: "เลือกสิ่งที่จะรวมอยู่ในการดาวน์โหลด ข้อมูลใน Unsloth จะไม่เปลี่ยนแปลง",
+      exportDescription: "เลือกสิ่งที่จะรวมอยู่ในการดาวน์โหลด ข้อมูลใน JrupertBAC จะไม่เปลี่ยนแปลง",
       exportProjectsDetail: "โปรเจกต์และแชทนอกโปรเจกต์",
       exportArchived: "แชทที่เก็บถาวร ({count})",
       exportArchivedDetail: "รวมแชทที่คุณเก็บถาวร",
@@ -1977,7 +1977,7 @@ export const th = {
         },
         logOut: {
           label: "ออกจากระบบ",
-          description: "ออกจากระบบ Unsloth",
+          description: "ออกจากระบบ JrupertBAC",
         },
         approveToolRequest: {
           label: "อนุมัติคำขอ",
@@ -2202,14 +2202,14 @@ export const th = {
       osIsolation: "แซนด์บ็อกซ์ของ OS ({backend})",
       softwareSafeguards: "มาตรการป้องกันระดับซอฟต์แวร์",
       noReason:
-        "ยังไม่มีแซนด์บ็อกซ์ของ OS ที่ใช้งานได้ที่นี่ Unsloth จึงตรวจสอบการเรียกใช้แต่ละครั้งแทน",
+        "ยังไม่มีแซนด์บ็อกซ์ของ OS ที่ใช้งานได้ที่นี่ JrupertBAC จึงตรวจสอบการเรียกใช้แต่ละครั้งแทน",
       runsInCmd:
         "ทำงานใน cmd.exe เนื่องจาก Git Bash ไม่สามารถเริ่มทำงานในแซนด์บ็อกซ์ Windows ได้",
       loadError: "โหลดสถานะแซนด์บ็อกซ์ไม่สำเร็จ",
       saveError: "บันทึกการตั้งค่าแซนด์บ็อกซ์ไม่สำเร็จ",
       prepareError: "เตรียม PC เครื่องนี้ไม่สำเร็จ",
       unsupported:
-        "เซิร์ฟเวอร์ Unsloth นี้ยังไม่รายงานสถานะแซนด์บ็อกซ์ อัปเดต Unsloth เพื่อจัดการได้ที่นี่",
+        "เซิร์ฟเวอร์ JrupertBAC นี้ยังไม่รายงานสถานะแซนด์บ็อกซ์ อัปเดต JrupertBAC เพื่อจัดการได้ที่นี่",
       windowsSection: "แซนด์บ็อกซ์ Windows (รุ่นทดลอง)",
       windowsDescription:
         "แซนด์บ็อกซ์ MXC ของ Microsoft ใช้คอนเทนเนอร์ที่มีอยู่ใน Windows หรือใช้ทางเลือกสำรองบน Windows เวอร์ชันที่ไม่มีคอนเทนเนอร์ดังกล่าว",
@@ -2222,11 +2222,11 @@ export const th = {
         "สำหรับ Windows เวอร์ชันที่ไม่มีคอนเทนเนอร์ในตัว เมื่อใช้แล้ว Python และเทอร์มินัลจะเปลี่ยนแปลงไฟล์ได้เฉพาะในโฟลเดอร์ของแชทเท่านั้น",
       optInNotNeeded: "ไม่จำเป็นบน PC เครื่องนี้ เนื่องจากคอนเทนเนอร์ในตัวใช้งานได้",
       disclosure:
-        "แซนด์บ็อกซ์สำรองต้องมีขั้นตอนของผู้ดูแลระบบหนึ่งครั้ง คือ “เตรียม PC เครื่องนี้” ซึ่งต้องทำซ้ำหลังการรีสตาร์ททุกครั้ง ขณะที่เครื่องมือทำงาน Unsloth จะให้สิทธิ์เข้าถึงโฟลเดอร์ที่จำเป็นแก่เครื่องมือชั่วคราว MXC ยังเป็นรุ่นทดลอง ไม่ใช่ขอบเขตความปลอดภัย",
+        "แซนด์บ็อกซ์สำรองต้องมีขั้นตอนของผู้ดูแลระบบหนึ่งครั้ง คือ “เตรียม PC เครื่องนี้” ซึ่งต้องทำซ้ำหลังการรีสตาร์ททุกครั้ง ขณะที่เครื่องมือทำงาน JrupertBAC จะให้สิทธิ์เข้าถึงโฟลเดอร์ที่จำเป็นแก่เครื่องมือชั่วคราว MXC ยังเป็นรุ่นทดลอง ไม่ใช่ขอบเขตความปลอดภัย",
       lockedDacl: "ตั้งค่าโดย UNSLOTH_MXC_ALLOW_DACL_FALLBACK",
       grantsLabel: "เริ่มเครื่องมือได้เร็วขึ้น",
       grantsDescription:
-        "คงสิทธิ์อ่านอย่างเดียวในโฟลเดอร์รันไทม์ของ Unsloth เองไว้ระหว่างการเรียกใช้ เมื่อปิด การเรียกใช้แต่ละครั้งจะเริ่มช้าลงสองสามวินาที",
+        "คงสิทธิ์อ่านอย่างเดียวในโฟลเดอร์รันไทม์ของ JrupertBAC เองไว้ระหว่างการเรียกใช้ เมื่อปิด การเรียกใช้แต่ละครั้งจะเริ่มช้าลงสองสามวินาที",
       lockedGrants: "ตั้งค่าโดย UNSLOTH_MXC_PERSISTENT_READ_GRANTS",
       memoryLabel: "ขีดจำกัดหน่วยความจำ",
       memoryDescription:
@@ -2249,7 +2249,7 @@ export const th = {
       prepDeclined: "คำขอสิทธิ์ผู้ดูแลระบบถูกปฏิเสธ",
       prepFailed: "การเตรียมล้มเหลว",
       setupLabel: "แซนด์บ็อกซ์ของระบบปฏิบัติการ",
-      setupCommandHint: "เรียกใช้คำสั่งนี้บนคอมพิวเตอร์ที่รัน Unsloth:",
+      setupCommandHint: "เรียกใช้คำสั่งนี้บนคอมพิวเตอร์ที่รัน JrupertBAC:",
       macosBuiltIn: "macOS มีแซนด์บ็อกซ์ในตัว จึงไม่ต้องติดตั้งอะไรเพิ่ม",
       setupKeywords:
         "ติดตั้ง ตั้งค่า แซนด์บ็อกซ์ install setup bubblewrap bwrap seatbelt mxc sudo pkexec apparmor uac",
@@ -2279,12 +2279,12 @@ export const th = {
       levelHigh: "สูง",
       levelLow: "ต่ำ",
       levelHighShort: "เพิ่มการแยกระดับระบบปฏิบัติการให้ Python และ Terminal",
-      editorMcpWarning: "{name} MCP เรียกใช้โค้ดด้วยสิทธิ์ของแอป นอกแซนด์บ็อกซ์ของ Unsloth แม้จะตั้งระดับแซนด์บ็อกซ์เป็นสูง โค้ดนี้อาจเข้าถึงไฟล์นอกโปรเจกต์ของคุณได้",
+      editorMcpWarning: "{name} MCP เรียกใช้โค้ดด้วยสิทธิ์ของแอป นอกแซนด์บ็อกซ์ของ JrupertBAC แม้จะตั้งระดับแซนด์บ็อกซ์เป็นสูง โค้ดนี้อาจเข้าถึงไฟล์นอกโปรเจกต์ของคุณได้",
       levelLowShort: "ระดับซอฟต์แวร์เท่านั้น โค้ดที่มีความเสี่ยงจะถามก่อน",
       levelFullAccessNote:
         "การเข้าถึงแบบเต็มจะปิดแซนด์บ็อกซ์ การตั้งค่านี้จะมีผลอีกครั้งเมื่อคุณเลือกระดับอื่น",
       learnMore: "ดูข้อมูลเพิ่มเติม",
-      managedNote: "เจ้าของเซิร์ฟเวอร์ Unsloth นี้เป็นผู้ตั้งค่าแซนด์บ็อกซ์ของระบบปฏิบัติการ",
+      managedNote: "เจ้าของเซิร์ฟเวอร์ JrupertBAC นี้เป็นผู้ตั้งค่าแซนด์บ็อกซ์ของระบบปฏิบัติการ",
       trustedFoldersTitle: "โฟลเดอร์ที่เชื่อถือได้",
       trustedFoldersLabel: "เรียกใช้โดยไม่ต้องถาม",
       trustedFoldersDescription: "Python และเทอร์มินัลสามารถอ่านและเรียกใช้ไฟล์ในโฟลเดอร์เหล่านี้ได้โดยไม่ต้องขออนุมัติ เฉพาะในแชตของคุณเองเท่านั้น การเขียนลงในโฟลเดอร์ยังคงต้องถาม หนึ่งโฟลเดอร์ต่อบรรทัด",
@@ -2296,7 +2296,7 @@ export const th = {
       trustedFoldersInvalidPathError: "ไม่สามารถเพิ่มโฟลเดอร์ที่พาธมีอักขระขึ้นบรรทัดใหม่หรือช่องว่างนำหน้าหรือต่อท้ายได้",
     },
     debugging: {
-      description: "อ่านบันทึกของ Unsloth ได้โดยไม่ต้องออกจากแอป",
+      description: "อ่านบันทึกของ JrupertBAC ได้โดยไม่ต้องออกจากแอป",
       logSection: "ไฟล์บันทึก",
       source: "ไฟล์บันทึก",
       sourceHint:
@@ -2341,9 +2341,9 @@ export const th = {
       openLogsFolderFailed: "ไม่สามารถเปิดโฟลเดอร์บันทึกได้",
       exportFailed: "ไม่สามารถดาวน์โหลดบันทึกได้",
       exportTooOld:
-        "แบ็กเอนด์ Unsloth ที่ทำงานอยู่เก่าเกินกว่าจะส่งออกบันทึกได้ อัปเดตแบ็กเอนด์นั้นแล้วรีสตาร์ท",
+        "แบ็กเอนด์ JrupertBAC ที่ทำงานอยู่เก่าเกินกว่าจะส่งออกบันทึกได้ อัปเดตแบ็กเอนด์นั้นแล้วรีสตาร์ท",
       exportForbidden:
-        "การดาวน์โหลดบันทึกทั้งหมดต้องใช้เซสชัน Unsloth ที่ลงชื่อเข้าใช้แล้ว คีย์ API อย่างเดียวไม่เพียงพอ",
+        "การดาวน์โหลดบันทึกทั้งหมดต้องใช้เซสชัน JrupertBAC ที่ลงชื่อเข้าใช้แล้ว คีย์ API อย่างเดียวไม่เพียงพอ",
       keywords:
         "ดีบัก บันทึก ข้อผิดพลาด แครช แก้ปัญหา วินิจฉัย ล้มเหลว debug debugging log logs error errors crash traceback stack trace troubleshoot diagnostics failed",
     },
@@ -2354,15 +2354,15 @@ export const th = {
       dictation: {
         audioUploadTitle: "ป้อนตามคำบอกด้วยไฟล์บันทึกเสียง",
         audioUploadDescription:
-          "เบราว์เซอร์ของคุณต้องใช้การเชื่อมต่อที่ปลอดภัย (HTTPS) เพื่ออัดเสียงใน Unsloth โดยตรง สำหรับการเชื่อมต่อ HTTP นี้ ให้ใช้แอปอัดเสียงในโทรศัพท์หรือเลือกไฟล์บันทึกเสียงที่บันทึกไว้แทน เซิร์ฟเวอร์ Unsloth ของคุณจะถอดเสียงและเพิ่มข้อความลงในข้อความของคุณ",
+          "เบราว์เซอร์ของคุณต้องใช้การเชื่อมต่อที่ปลอดภัย (HTTPS) เพื่ออัดเสียงใน JrupertBAC โดยตรง สำหรับการเชื่อมต่อ HTTP นี้ ให้ใช้แอปอัดเสียงในโทรศัพท์หรือเลือกไฟล์บันทึกเสียงที่บันทึกไว้แทน เซิร์ฟเวอร์ JrupertBAC ของคุณจะถอดเสียงและเพิ่มข้อความลงในข้อความของคุณ",
         audioUploadChooseFile: "เลือกไฟล์บันทึกเสียง",
         audioUploadRecord: "อัดเสียง",
         audioUploadIphoneHint:
           "บน iPhone ให้บันทึกไฟล์เสียงจากแอปบันทึกเสียงหรือแอปอัดเสียงอื่น แล้วเลือกไฟล์นั้นที่นี่",
         audioUploadServerModelNote:
-          "ไฟล์บันทึกเสียงนี้ใช้โมเดลภายในเครื่องที่แสดงด้านบนบนเซิร์ฟเวอร์ Unsloth แม้ว่าการป้อนตามคำบอกปกติจะใช้เอนจินอื่น",
+          "ไฟล์บันทึกเสียงนี้ใช้โมเดลภายในเครื่องที่แสดงด้านบนบนเซิร์ฟเวอร์ JrupertBAC แม้ว่าการป้อนตามคำบอกปกติจะใช้เอนจินอื่น",
         audioUploadAutomatic: "อัตโนมัติ",
-        audioUploadModelReady: "พร้อมใช้งานบนเซิร์ฟเวอร์ Unsloth นี้",
+        audioUploadModelReady: "พร้อมใช้งานบนเซิร์ฟเวอร์ JrupertBAC นี้",
         audioUploadRetryTitle: "ไม่สามารถถอดเสียง {file} ได้",
         audioUploadRetry: "ลองถอดเสียงอีกครั้ง",
         audioUploadChooseModel: "เลือกโมเดลรู้จำเสียงพูดภายในเครื่องในการตั้งค่าเสียงพูด",
@@ -2461,7 +2461,7 @@ export const th = {
         microphoneGrantDescription: "อนุญาตการเข้าถึงไมโครโฟนเพื่อแสดงชื่ออุปกรณ์",
         allowMicrophone: "อนุญาตไมโครโฟน",
         micAccessBlocked:
-          "การเข้าถึงไมโครโฟนถูกบล็อก อนุญาตการเข้าถึงไมโครโฟนสำหรับหน้า Unsloth นี้ แล้วลองอีกครั้ง",
+          "การเข้าถึงไมโครโฟนถูกบล็อก อนุญาตการเข้าถึงไมโครโฟนสำหรับหน้า JrupertBAC นี้ แล้วลองอีกครั้ง",
         micAccessBlockedDesktop:
           "การเข้าถึงไมโครโฟนถูกบล็อก ลองอีกครั้งแล้วเลือกอนุญาต หรือเปิดใช้ไมโครโฟนในการตั้งค่าความเป็นส่วนตัวของระบบ",
         micAccessUnsupported: "เบราว์เซอร์หรือบริบทนี้ไม่รองรับการเข้าถึงไมโครโฟน",
@@ -2534,7 +2534,7 @@ export const th = {
         engineStudioDescription:
           "พูดด้วยโมเดลที่โหลดไว้ในเสียง › แปลงข้อความเป็นเสียงพูด",
         engineSystem: "เสียงของระบบ",
-        engineStudio: "โมเดล Unsloth",
+        engineStudio: "โมเดล JrupertBAC",
         engineCustom: "เอนด์พอยต์แบบกำหนดเอง",
         engineCustomDescription:
           "เซิร์ฟเวอร์ TTS ที่เข้ากันได้กับ OpenAI จากการเชื่อมต่อของคุณ (เช่น Kokoro)",
@@ -2571,7 +2571,7 @@ export const th = {
     },
     general: {
       title: "ทั่วไป",
-      description: "การตั้งค่าส่วนกลางของ Unsloth",
+      description: "การตั้งค่าส่วนกลางของ JrupertBAC",
       account: "บัญชี",
       huggingFaceToken: "โทเค็น Hugging Face",
       huggingFaceTokenDescription: "ใช้สำหรับโหลดโมเดลที่จำกัดสิทธิ์และพุชอาร์ติแฟกต์",
@@ -2581,7 +2581,7 @@ export const th = {
       checkingToken: "กำลังตรวจสอบโทเค็น...",
       tokenValidated: "ตรวจสอบโทเค็นแล้ว",
       password: "รหัสผ่าน",
-      passwordDescription: "เปลี่ยนรหัสผ่านของบัญชี Unsloth นี้",
+      passwordDescription: "เปลี่ยนรหัสผ่านของบัญชี JrupertBAC นี้",
       passwordDialog: {
         trigger: "เปลี่ยนรหัสผ่าน",
         title: "เปลี่ยนรหัสผ่าน",
@@ -2589,7 +2589,7 @@ export const th = {
         setTrigger: "ตั้งรหัสผ่านระยะไกล",
         setTitle: "ตั้งรหัสผ่านระยะไกล",
         setDescription:
-          "ตั้งรหัสผ่านที่เบราว์เซอร์ระยะไกลใช้ลงชื่อเข้าใช้ในชื่อ unsloth (อย่างน้อย {minLength} อักขระ) แอป Unsloth Desktop จะยังลงชื่อเข้าใช้โดยอัตโนมัติต่อไป",
+          "ตั้งรหัสผ่านที่เบราว์เซอร์ระยะไกลใช้ลงชื่อเข้าใช้ในชื่อ unsloth (อย่างน้อย {minLength} อักขระ) แอป JrupertBAC Desktop จะยังลงชื่อเข้าใช้โดยอัตโนมัติต่อไป",
         setSubmit: "ตั้งรหัสผ่าน",
         setting: "กำลังตั้งค่า...",
         setDone: "ตั้งรหัสผ่านแล้ว",
@@ -2612,7 +2612,7 @@ export const th = {
       mlWarmup: {
         sectionTitle: "ประสิทธิภาพเมื่อเริ่มต้น",
         description: "เตรียมฟีเจอร์ที่เลือกไว้ล่วงหน้าเพื่อให้ใช้งานครั้งแรกได้เร็วขึ้น ทุกตัวเลือกปิดเป็นค่าเริ่มต้น การเปิดใช้อาจโหลดไลบรารีที่ใช้ร่วมกันและเพิ่มการใช้ RAM ขณะไม่ได้ใช้งาน",
-        restartRequired: "การเปลี่ยนแปลงจะมีผลหลังจากเริ่ม Unsloth ใหม่",
+        restartRequired: "การเปลี่ยนแปลงจะมีผลหลังจากเริ่ม JrupertBAC ใหม่",
         hardwareLabel: "การตรวจหาฮาร์ดแวร์",
         hardwareDescription: "ตรวจหา GPU และเตรียม PyTorch",
         textLabel: "โมเดลข้อความ",
@@ -2697,26 +2697,32 @@ export const th = {
           "แคช บริบท สลับ ทำต่อ รูปภาพ วิดีโอ kv cache context swap resume image video",
         apiOnly: "ยกเลิกการโหลดเฉพาะโมเดลที่โหลดโดย API",
         apiOnlyDescription:
-          "การยกเลิกการโหลดเมื่อไม่ได้ใช้งานจะเก็บโมเดลที่คุณโหลดจาก Unsloth ไว้ในหน่วยความจำ และคืนหน่วยความจำเฉพาะโมเดลที่คำขอ API โหลด",
+          "การยกเลิกการโหลดเมื่อไม่ได้ใช้งานจะเก็บโมเดลที่คุณโหลดจาก JrupertBAC ไว้ในหน่วยความจำ และคืนหน่วยความจำเฉพาะโมเดลที่คำขอ API โหลด",
       },
       modelAliases: {
         sectionTitle: "ชื่อแทนโมเดล (OpenAI API)",
         description: "ชื่อสั้นที่ไคลเอ็นต์ API ใช้แทนชื่อเต็มของโมเดลได้",
-        namePlaceholder: "fast-chat",
+        namePlaceholder: "ชื่อแทน เช่น qwen",
         nameAriaLabel: "ชื่อแทน",
         modelAriaLabel: "โมเดลที่ชื่อแทนชี้ไป",
-        modelPlaceholder: "unsloth/Qwen3-4B-GGUF:Q4_K_M",
+        modelPlaceholder: "เลือกโมเดลหรือวาง ID",
         removeAriaLabel: "นำชื่อแทนออก",
+        loadingModels: "กำลังโหลดโมเดล…",
+        noModels: "ยังไม่มีโมเดลที่ดาวน์โหลด",
+        loadedModels: "โหลดแล้ว",
         add: "เพิ่มชื่อแทน",
         loadError: "โหลดชื่อแทนโมเดลไม่สำเร็จ",
         saveError: "บันทึกชื่อแทนโมเดลไม่สำเร็จ",
         contextLength: "ความยาวบริบท",
+        contextLengthHint: "จำนวนโทเค็นที่โมเดลเก็บได้ อัตโนมัติจะใช้การตั้งค่าการรันที่คุณบันทึกไว้สำหรับโมเดลนี้ถ้ามี ไม่เช่นนั้น JrupertBAC จะปรับบริบทให้พอดีกับหน่วยความจำของคุณ",
         kvCacheType: "ประเภท KV cache",
+        kvCacheTypeHint: "ความละเอียดในการเก็บแคชความสนใจ q8_0 หรือ q4_0 เก็บบริบทได้มากขึ้นโดยเสียคุณภาพเล็กน้อย อัตโนมัติจะใช้การตั้งค่าที่คุณบันทึกไว้สำหรับโมเดลนี้ถ้ามี ไม่เช่นนั้น JrupertBAC จะเลือกค่าเริ่มต้น",
         speculativeDecoding: "การถอดรหัสแบบคาดการณ์",
-        savedSetting: "การตั้งค่าที่บันทึกไว้",
+        speculativeDecodingHint: "ร่างโทเค็นล่วงหน้าเพื่อให้สร้างข้อความเร็วขึ้น อัตโนมัติจะใช้การตั้งค่าที่คุณบันทึกไว้สำหรับโมเดลนี้ถ้ามี ไม่เช่นนั้น JrupertBAC จะเลือกค่าเริ่มต้น",
+        savedSetting: "อัตโนมัติ",
         loadSettings: "การตั้งค่าการโหลด",
-        loadSettingsHint:
-          "ใช้ได้กับโมเดล GGUF เท่านั้น ช่องที่เว้นว่างจะใช้การตั้งค่าที่บันทึกไว้ของโมเดล",
+        fillFromSaved: "เติมจากการตั้งค่าที่บันทึกไว้",
+        fillFromSavedLabel: "คัดลอกบริบท แคช KV และการถอดรหัสแบบคาดเดา",
       },
       previewSharing: {
         sectionTitle: "การแชร์ตัวอย่าง",
@@ -2774,7 +2780,7 @@ export const th = {
         fahrenheit: "อุณหภูมิเป็นฟาเรนไฮต์",
         fahrenheitDescription: "แสดงอุณหภูมิ CPU และ GPU เป็น °F แทน °C",
         time: "เวลา",
-        timeDescription: "รูปแบบนาฬิกาและเขตเวลาสำหรับทุกเวลาที่แสดงใน Unsloth",
+        timeDescription: "รูปแบบนาฬิกาและเขตเวลาสำหรับทุกเวลาที่แสดงใน JrupertBAC",
         timeZoneSystem: "ค่าเริ่มต้นของระบบ",
         timeZoneSearch: "ค้นหาเขตเวลา",
         timeZoneNoResults: "ไม่มีเขตเวลาที่ตรงกัน",
@@ -2798,16 +2804,16 @@ export const th = {
       },
       startup: {
         sectionTitle: "การเริ่มต้น",
-        launchAtLogin: "เรียกใช้ Unsloth เมื่อลงชื่อเข้าใช้",
+        launchAtLogin: "เรียกใช้ JrupertBAC เมื่อลงชื่อเข้าใช้",
         launchAtLoginDescription:
-          "เริ่ม Unsloth ในเบื้องหลังเมื่อคุณลงชื่อเข้าใช้ โดยจะอยู่ในแถบเมนูหรือถาดระบบจนกว่าคุณจะเปิด",
+          "เริ่ม JrupertBAC ในเบื้องหลังเมื่อคุณลงชื่อเข้าใช้ โดยจะอยู่ในแถบเมนูหรือถาดระบบจนกว่าคุณจะเปิด",
         closeToTray: "ปิดไปที่ถาดระบบ",
         closeToTrayDescription:
-          "ให้ Unsloth และเซิร์ฟเวอร์ทำงานต่อในเบื้องหลังเมื่อคุณปิดหน้าต่างหลัก",
+          "ให้ JrupertBAC และเซิร์ฟเวอร์ทำงานต่อในเบื้องหลังเมื่อคุณปิดหน้าต่างหลัก",
         closeToTraySaveError: "อัปเดตการตั้งค่าปิดไปที่ถาดระบบไม่สำเร็จ",
         menuBarIcon: "แสดงในแถบเมนู",
         menuBarIconDescription:
-          "แสดงไอคอน Unsloth ในแถบเมนูของ macOS เมื่อซ่อนไว้ Unsloth จะอยู่ใน Dock แทน รวมถึงเมื่อเริ่มทำงานตอนลงชื่อเข้าใช้",
+          "แสดงไอคอน JrupertBAC ในแถบเมนูของ macOS เมื่อซ่อนไว้ JrupertBAC จะอยู่ใน Dock แทน รวมถึงเมื่อเริ่มทำงานตอนลงชื่อเข้าใช้",
         menuBarIconSaveError: "อัปเดตการตั้งค่าไอคอนแถบเมนูไม่สำเร็จ",
         loadError: "โหลดการตั้งค่าเปิดเมื่อลงชื่อเข้าใช้ไม่สำเร็จ",
         saveError: "อัปเดตการตั้งค่าเปิดเมื่อลงชื่อเข้าใช้ไม่สำเร็จ",
@@ -2826,7 +2832,7 @@ export const th = {
         sectionTitle: "พลังงาน",
         keepAwake: "ไม่ให้คอมพิวเตอร์เข้าสู่โหมดสลีป",
         keepAwakeDescription:
-          "ป้องกันไม่ให้คอมพิวเตอร์นี้เข้าสู่โหมดสลีปเองขณะที่ Unsloth ทำงานอยู่ จอภาพยังคงปิดได้",
+          "ป้องกันไม่ให้คอมพิวเตอร์นี้เข้าสู่โหมดสลีปเองขณะที่ JrupertBAC ทำงานอยู่ จอภาพยังคงปิดได้",
         keepAwakeKeywords: "สลีป พักเครื่อง ไฮเบอร์เนต สแตนด์บาย พลังงาน sleep caffeinate",
         loadError: "โหลดการตั้งค่าไม่ให้คอมพิวเตอร์เข้าสู่โหมดสลีปไม่สำเร็จ",
         saveError: "อัปเดตการตั้งค่าไม่ให้คอมพิวเตอร์เข้าสู่โหมดสลีปไม่สำเร็จ",
@@ -2836,10 +2842,10 @@ export const th = {
         sourceDescription:
           "ตำแหน่งที่ฮับโมเดลใช้ค้นหาและดาวน์โหลด เลือก ModelScope หาก Hugging Face ถูกบล็อกหรือช้าในเครือข่ายของคุณ",
         sourceFallback:
-          "ไม่สามารถเริ่ม ModelScope ได้ จึงใช้ Hugging Face อยู่ ตรวจสอบบันทึกของ Unsloth",
+          "ไม่สามารถเริ่ม ModelScope ได้ จึงใช้ Hugging Face อยู่ ตรวจสอบบันทึกของ JrupertBAC",
         autoSourceTitle: "เปลี่ยนแหล่งที่มาของโมเดลเป็น ModelScope แล้ว",
         autoSourceDescription:
-          "Hugging Face มักช้าหรือถูกบล็อกในภูมิภาคของคุณ Unsloth จึงดาวน์โหลดโมเดลจาก ModelScope แทน",
+          "Hugging Face มักช้าหรือถูกบล็อกในภูมิภาคของคุณ JrupertBAC จึงดาวน์โหลดโมเดลจาก ModelScope แทน",
         autoSourceAction: "เปิดการตั้งค่าแหล่งที่มาของโมเดล",
         sectionTitle: "ฮับโมเดล",
         endpoint: "เอนด์พอยต์ Hugging Face",
@@ -2961,7 +2967,7 @@ export const th = {
         menuSubtitle: "ขับเคลื่อนการค้นหาไฟล์",
         device: "อุปกรณ์สำหรับเอ็มเบดดิง",
         deviceDescription:
-          "ตำแหน่งที่โมเดลเอ็มเบดดิงทำงาน สำหรับทุกโมเดล GPU จัดทำดัชนีชุดเอกสารขนาดใหญ่ได้เร็วกว่า แต่จะใช้ VRAM บางส่วนค้างไว้จนกว่า Unsloth จะรีสตาร์ท",
+          "ตำแหน่งที่โมเดลเอ็มเบดดิงทำงาน สำหรับทุกโมเดล GPU จัดทำดัชนีชุดเอกสารขนาดใหญ่ได้เร็วกว่า แต่จะใช้ VRAM บางส่วนค้างไว้จนกว่า JrupertBAC จะรีสตาร์ท",
         deviceAuto: "อัตโนมัติ",
         deviceCpu: "CPU",
         deviceGpu: "GPU",
@@ -3024,19 +3030,19 @@ export const th = {
         action: "รีเซ็ตการตั้งค่า",
         confirmTitle: "รีเซ็ตการตั้งค่าภายในเครื่องทั้งหมดหรือไม่",
         confirmDescription:
-          "ล้างการตั้งค่าที่เก็บไว้ภายในเครื่องเท่านั้นและโหลด Unsloth ใหม่ แชท การเข้าถึง API และการตั้งค่าที่เก็บในฐานข้อมูลจะยังคงอยู่",
+          "ล้างการตั้งค่าที่เก็บไว้ภายในเครื่องเท่านั้นและโหลด JrupertBAC ใหม่ แชท การเข้าถึง API และการตั้งค่าที่เก็บในฐานข้อมูลจะยังคงอยู่",
         confirmAction: "รีเซ็ตและโหลดใหม่",
       },
     },
     profile: {
       title: "บัญชี",
-      description: "ลักษณะที่โปรไฟล์ของคุณแสดงใน Unsloth",
+      description: "ลักษณะที่โปรไฟล์ของคุณแสดงใน JrupertBAC",
       changePicture: "เปลี่ยนรูปโปรไฟล์",
       uploadPhoto: "อัปโหลดรูปภาพ",
       removePhoto: "นำออก",
       pictureOptions: "ตัวเลือกรูปโปรไฟล์",
       displayName: "ชื่อที่แสดง",
-      nickname: "ต้องการให้ Unsloth เรียกคุณว่าอะไร",
+      nickname: "ต้องการให้ JrupertBAC เรียกคุณว่าอะไร",
       nicknamePlaceholder: "ชื่อเล่น",
       nicknameSaved: "บันทึกชื่อที่ต้องการแล้ว",
       avatarShape: "รูปร่างอวาตาร์",
@@ -3067,12 +3073,12 @@ export const th = {
       stats: {
         title: "สถิติของคุณ",
         subtitle:
-          "ทุกอย่างด้านล่างนับจากประวัติของคุณเอง ไม่มีการเก็บหรือส่งข้อมูลใดไปยัง Unsloth",
+          "ทุกอย่างด้านล่างนับจากประวัติของคุณเอง ไม่มีการเก็บหรือส่งข้อมูลใดไปยัง JrupertBAC",
         retry: "ลองอีกครั้ง",
         exportCsv: "ส่งออก CSV",
         exportError: "ไม่สามารถส่งออกการใช้โทเค็นของคุณได้",
         privacyNote:
-          "สถิติคำนวณจากแชท การใช้ API และประวัติการเทรนภายในเครื่องที่การติดตั้ง Unsloth ของคุณเก็บไว้ พรอมต์ คำตอบ และคีย์ของ API จะไม่ถูกจัดเก็บเพื่อทำสถิติ ไม่มีการส่งข้อมูลใดไปยัง Unsloth หรือบุคคลที่สาม",
+          "สถิติคำนวณจากแชท การใช้ API และประวัติการเทรนภายในเครื่องที่การติดตั้ง JrupertBAC ของคุณเก็บไว้ พรอมต์ คำตอบ และคีย์ของ API จะไม่ถูกจัดเก็บเพื่อทำสถิติ ไม่มีการส่งข้อมูลใดไปยัง JrupertBAC หรือบุคคลที่สาม",
         emptyChats:
           "ยังไม่มีการใช้แชทหรือ API เริ่มการสนทนาหรือส่งคำขอ API ภายในเครื่องที่ยืนยันตัวตนแล้ว สถิติของคุณจะแสดงที่นี่",
         lifetimeTokens: "โทเค็นทั้งหมดตลอดการใช้งาน",
@@ -3104,7 +3110,7 @@ export const th = {
         tokensIn: "โทเค็นที่ส่ง",
         tokensOut: "โทเค็นที่สร้าง",
         totalTokens: "โทเค็นทั้งหมด",
-        studioChatTokens: "โทเค็นแชท Unsloth",
+        studioChatTokens: "โทเค็นแชท JrupertBAC",
         apiTokens: "โทเค็น API",
         cachedTokens: "โทเค็นที่แคชไว้",
         cachedValue: "{tokens} ({percent}% ของอินพุต)",
@@ -3139,7 +3145,7 @@ export const th = {
         description: "แสดงแถวเทศกาลในแถบด้านข้างในฤดูกาลนี้",
       },
       title: "ลักษณะที่ปรากฏ",
-      description: "ลักษณะของ Unsloth บนอุปกรณ์นี้",
+      description: "ลักษณะของ JrupertBAC บนอุปกรณ์นี้",
       themeFile: {
         title: "ไฟล์ธีม",
         importLabel: "นำเข้าธีม",
@@ -3167,7 +3173,7 @@ export const th = {
         undone: "คืนค่ารูปลักษณ์ก่อนหน้าแล้ว",
         undoneWithoutBackground: "คืนค่าหน้าตาเดิมแล้ว แต่ไม่สามารถคืนภาพพื้นหลังได้",
         fileTooLarge: "ไฟล์นี้ใหญ่เกินไปสำหรับการเป็นธีม",
-        fileInvalid: "ไฟล์นี้ไม่ใช่ธีม Unsloth ที่ถูกต้อง",
+        fileInvalid: "ไฟล์นี้ไม่ใช่ธีม JrupertBAC ที่ถูกต้อง",
         copyCode: "คัดลอกหรือส่งออกธีมที่กำหนดเอง",
         copyAction: "คัดลอก",
         copyNeedsFile: "ฟอนต์และรูปพื้นหลังจะรวมได้เฉพาะในไฟล์ที่ส่งออกเท่านั้น",
@@ -3175,10 +3181,10 @@ export const th = {
         copied: "คัดลอกธีมแล้ว วางในนำเข้าธีมเพื่อเรียกคืน",
         copyFailed: "ไม่สามารถคัดลอกธีมได้",
         importCode: "นำเข้าธีม",
-        pasteDescription: "วางธีมที่คัดลอกจาก Unsloth หรือเลือกไฟล์ธีม",
+        pasteDescription: "วางธีมที่คัดลอกจาก JrupertBAC หรือเลือกไฟล์ธีม",
         pastePlaceholder: "unsloth-theme-v1:{...}",
         pasteContinue: "ดำเนินการต่อ",
-        codeInvalid: "นี่ไม่ใช่ธีมที่คัดลอกจาก Unsloth",
+        codeInvalid: "นี่ไม่ใช่ธีมที่คัดลอกจาก JrupertBAC",
         change: {
           palette: "ธีมสี",
           colors: "สีและคอนทราสต์",
@@ -3191,7 +3197,7 @@ export const th = {
           background: "รูปพื้นหลัง",
         },
         warning: {
-          newerVersion: "สร้างด้วย Unsloth เวอร์ชันที่ใหม่กว่า การตั้งค่าที่เวอร์ชันนี้ไม่รู้จักถูกข้ามไป",
+          newerVersion: "สร้างด้วย JrupertBAC เวอร์ชันที่ใหม่กว่า การตั้งค่าที่เวอร์ชันนี้ไม่รู้จักถูกข้ามไป",
           unknownPalette: "ไม่รู้จักธีมสี “{palette}” จะใช้มาตรฐานแทน",
           unknown: "ข้ามการตั้งค่าที่ไม่รู้จัก: {path}",
           invalid: "แทนที่ค่าที่ไม่ถูกต้อง: {path}",
@@ -3203,26 +3209,26 @@ export const th = {
         sectionTitle: "การเรนเดอร์",
         label: "การเรนเดอร์ด้วย GPU",
         description:
-          "วาด Unsloth ด้วยการ์ดกราฟิกของคุณ อัตโนมัติจะใช้เมื่อทราบว่าทำงานได้ การเปลี่ยนแปลงจะมีผลหลังรีสตาร์ท Unsloth",
+          "วาด JrupertBAC ด้วยการ์ดกราฟิกของคุณ อัตโนมัติจะใช้เมื่อทราบว่าทำงานได้ การเปลี่ยนแปลงจะมีผลหลังรีสตาร์ท JrupertBAC",
         auto: "อัตโนมัติ",
         on: "เปิด",
         off: "ปิด",
         oldWebkitWarning:
-          "WebKitGTK {version} บน Wayland: การเรนเดอร์ด้วย GPU อาจแครชตอนเปิดบน NVIDIA ที่ใช้การปรับสเกลแบบเศษส่วน (WebKit bug 280210) หากเกิดขึ้น Unsloth จะกลับไปใช้การเรนเดอร์ด้วย CPU เอง บน WebKitGTK 2.50.4 ไม่พบว่าเร็วขึ้นจากการวัด (8 fps ทั้งสองแบบ) จึงไม่แนะนำให้เปิดที่นี่",
+          "WebKitGTK {version} บน Wayland: การเรนเดอร์ด้วย GPU อาจแครชตอนเปิดบน NVIDIA ที่ใช้การปรับสเกลแบบเศษส่วน (WebKit bug 280210) หากเกิดขึ้น JrupertBAC จะกลับไปใช้การเรนเดอร์ด้วย CPU เอง บน WebKitGTK 2.50.4 ไม่พบว่าเร็วขึ้นจากการวัด (8 fps ทั้งสองแบบ) จึงไม่แนะนำให้เปิดที่นี่",
         oldDriverWarning:
-          "ไดรเวอร์ NVIDIA {version} บน X11: Unsloth จะปิดการเรนเดอร์ด้วย GPU ไว้จนกว่าไดรเวอร์จะเป็นเวอร์ชัน 590 ขึ้นไป ไดรเวอร์รุ่นเก่ารั่วไหล file descriptor ทุกเฟรม และหน้าต่างจะหยุดวาดภายในไม่กี่นาที",
+          "ไดรเวอร์ NVIDIA {version} บน X11: JrupertBAC จะปิดการเรนเดอร์ด้วย GPU ไว้จนกว่าไดรเวอร์จะเป็นเวอร์ชัน 590 ขึ้นไป ไดรเวอร์รุ่นเก่ารั่วไหล file descriptor ทุกเฟรม และหน้าต่างจะหยุดวาดภายในไม่กี่นาที",
         fallbackNote:
-          "การเรนเดอร์ด้วย GPU แครชตอนเปิดบนระบบนี้ Unsloth จึงใช้การเรนเดอร์ด้วย CPU",
+          "การเรนเดอร์ด้วย GPU แครชตอนเปิดบนระบบนี้ JrupertBAC จึงใช้การเรนเดอร์ด้วย CPU",
         tryAgain: "ลองใช้ GPU อีกครั้ง",
         envOverride:
           "กำหนดโดยตัวแปรสภาพแวดล้อม {name} การตั้งค่านี้จะไม่มีผลจนกว่าจะนำตัวแปรนั้นออก",
         macNote:
           "macOS เรนเดอร์ด้วย GPU เสมอ WebKit ไม่มีตัวเลือกที่รองรับสำหรับปิดการทำงานนี้",
-        restartPending: "รีสตาร์ท Unsloth เพื่อใช้การเปลี่ยนแปลง",
+        restartPending: "รีสตาร์ท JrupertBAC เพื่อใช้การเปลี่ยนแปลง",
         restartNow: "รีสตาร์ทเดี๋ยวนี้",
         loadError: "ไม่สามารถโหลดการตั้งค่าการเรนเดอร์ด้วย GPU ได้",
         saveError: "ไม่สามารถบันทึกการตั้งค่าการเรนเดอร์ด้วย GPU ได้",
-        restartError: "ไม่สามารถรีสตาร์ท Unsloth ได้",
+        restartError: "ไม่สามารถรีสตาร์ท JrupertBAC ได้",
       },
       theme: {
         title: "รูปแบบการแสดงผล",
@@ -3234,7 +3240,7 @@ export const th = {
       },
       palette: {
         label: "ธีม",
-        description: "สีที่ใช้ทั่วทั้ง Unsloth ทั้งในโหมดสว่างและโหมดมืด",
+        description: "สีที่ใช้ทั่วทั้ง JrupertBAC ทั้งในโหมดสว่างและโหมดมืด",
         standard: "มาตรฐาน",
         moreThemes: "ธีมเพิ่มเติม",
         christmas: "สุขสันต์วันหยุด",
@@ -3327,7 +3333,7 @@ export const th = {
         },
         uiFontSize: {
           label: "ขนาดฟอนต์ส่วนติดต่อผู้ใช้",
-          description: "ปรับขนาดพื้นฐานที่ใช้สำหรับส่วนติดต่อผู้ใช้ของ Unsloth",
+          description: "ปรับขนาดพื้นฐานที่ใช้สำหรับส่วนติดต่อผู้ใช้ของ JrupertBAC",
         },
         codeFontSize: {
           label: "ขนาดฟอนต์โค้ด",
@@ -3359,7 +3365,7 @@ export const th = {
       language: {
         title: "ภาษา",
         label: "ภาษาที่แสดง",
-        description: "ภาษาที่ Unsloth ใช้",
+        description: "ภาษาที่ JrupertBAC ใช้",
         autoDetect: "ตรวจหาอัตโนมัติ",
         search: "ค้นหาภาษา",
         noResults: "ไม่มีภาษาที่ตรงกัน",
@@ -3390,7 +3396,7 @@ export const th = {
     },
     resources: {
       title: "ระบบและเอนจิน",
-      description: "ตรวจสอบฮาร์ดแวร์และพื้นที่จัดเก็บของเซิร์ฟเวอร์ Unsloth นี้",
+      description: "ตรวจสอบฮาร์ดแวร์และพื้นที่จัดเก็บของเซิร์ฟเวอร์ JrupertBAC นี้",
       liveUpdates: "อัปเดตแบบสด",
       floatingWindow: "หน้าต่างลอย",
       monitorPage: "หน้ามอนิเตอร์",
@@ -3402,7 +3408,7 @@ export const th = {
       monitorWindowUnit: "นาที",
       showFloatingWindow: "แสดงหน้าต่างลอย",
       showFloatingWindowDescription:
-        "แสดงการใช้ CPU, RAM และ GPU บนหน้าจอเหนือ Unsloth",
+        "แสดงการใช้ CPU, RAM และ GPU บนหน้าจอเหนือ JrupertBAC",
       liveMonitor: {
         title: "ตัวตรวจสอบแบบสด",
         apiTitle: "ตัวตรวจสอบ API",
@@ -3416,15 +3422,15 @@ export const th = {
         refreshRate: "อัตราการรีเฟรช",
         refreshRateDescription: "ความถี่ที่มอนิเตอร์แบบลอยอ่านการใช้หน่วยความจำและ GPU ขณะเปิดอยู่",
         refreshEvery: "ทุก {seconds} วินาที",
-        unsloth: "Unsloth",
+        unsloth: "JrupertBAC",
         otherApps: "แอปอื่น",
         otherInUse: "การใช้งานอื่น",
         freeLabel: "ว่าง",
-        unslothApp: "แอป Unsloth",
-        unslothShare: "แสดงส่วนของ Unsloth",
-        unslothShareDescription: "แบ่งหน่วยความจำเป็นส่วนที่ Unsloth ใช้ ส่วนที่แอปอื่นใช้ และส่วนที่ว่าง",
+        unslothApp: "แอป JrupertBAC",
+        unslothShare: "แสดงส่วนของ JrupertBAC",
+        unslothShareDescription: "แบ่งหน่วยความจำเป็นส่วนที่ JrupertBAC ใช้ ส่วนที่แอปอื่นใช้ และส่วนที่ว่าง",
         modelBreakdown: "แยกตามโมเดล",
-        modelBreakdownDescription: "แบ่งส่วนของ Unsloth ในแถบหน่วยความจำออกเป็นแต่ละโมเดลที่โหลดและส่วนที่เหลือของแอป",
+        modelBreakdownDescription: "แบ่งส่วนของ JrupertBAC ในแถบหน่วยความจำออกเป็นแต่ละโมเดลที่โหลดและส่วนที่เหลือของแอป",
         autoOpen: "เปิดตัวตรวจสอบแบบลอยโดยอัตโนมัติ",
         autoOpenDescription: "เปิดแผงขนาดเล็กเมื่อมีทราฟฟิก API เข้ามา",
         cpu: "CPU",
@@ -3528,7 +3534,7 @@ export const th = {
           description: "ใช้บิลด์ llama-server ของคุณเอง",
           hint: "เลือกโฟลเดอร์ llama.cpp ที่มี llama-server หรือบิลด์ที่มีไฟล์นี้อยู่ใน build/bin รันไทม์แบบกำหนดเองจะใช้สำหรับแชท GGUF เอ็มเบดดิง และโมเดลเสียงพูดที่รองรับ ตัวแปรสภาพแวดล้อมยังคงมีลำดับความสำคัญสูงกว่า",
           automatic: "อัตโนมัติ (ที่มาพร้อมแอป)",
-          bundled: "ใช้รันไทม์ llama.cpp ที่ Unsloth ติดตั้งไว้",
+          bundled: "ใช้รันไทม์ llama.cpp ที่ JrupertBAC ติดตั้งไว้",
           active: "llama-server แบบกำหนดเองของคุณจะถูกใช้ในการโหลดโมเดลครั้งถัดไป",
           environmentManaged: "จัดการโดยตัวแปรสภาพแวดล้อม {variable}",
           missingBinary:
@@ -3553,7 +3559,7 @@ export const th = {
         unsupported: {
           notInstalled: "ไม่พบการติดตั้ง llama.cpp ที่มีการจัดการ จึงไม่มีแบ็กเอนด์ให้เปลี่ยน",
           localLink:
-            "llama.cpp เป็นไดเรกทอรีภายในเครื่องที่คุณลิงก์ไว้เอง Unsloth จึงจะไม่แทนที่",
+            "llama.cpp เป็นไดเรกทอรีภายในเครื่องที่คุณลิงก์ไว้เอง JrupertBAC จึงจะไม่แทนที่",
           sourceBuild: "llama.cpp นี้บิลด์จากซอร์สโค้ด จึงเปลี่ยนแบ็กเอนด์จากที่นี่ไม่ได้",
           customPath:
             "เลือกโฟลเดอร์ llama.cpp แบบกำหนดเองไว้ บิลด์ของโฟลเดอร์นั้นเป็นตัวกำหนดแบ็กเอนด์การประมวลผล",
@@ -3587,12 +3593,12 @@ export const th = {
         multiModelDescriptionAlways:
           "การโหลดโมเดลจะไม่ยกเลิกการโหลดโมเดลอื่นเลย โมเดลที่พื้นที่ไม่พอจะไม่ถูกโหลด การยกเลิกการโหลดอัตโนมัติเมื่อไม่ได้ใช้งานและการเทรนยังคงคืนหน่วยความจำได้",
         multiModelHint:
-          "ครอบคลุมโมเดลแชท เสียงพูด รูปภาพ และวิดีโอ โมเดลแชทแต่ละตัวที่โหลดอยู่จะตอบคำขอที่ระบุชื่อโมเดลนั้น เมื่อมีหลาย GPU Unsloth จะพยายามวางโมเดลใหม่บน GPU ที่ไม่มีโมเดลอื่นใช้ “เมื่อพื้นที่พอ” จะเหลือพื้นที่ว่างไว้ประมาณ 1 GB โมเดลที่โหลดเคียงข้างโมเดลอื่นจะได้หน่วยความจำที่เหลือจากโมเดลเหล่านั้น จึงอาจเริ่มด้วยบริบทที่สั้นกว่า “เมื่อพื้นที่พอ” และ “เสมอ” จะไม่ยกเลิกการโหลดโมเดลบน GPU อื่น",
+          "ครอบคลุมโมเดลแชท เสียงพูด รูปภาพ และวิดีโอ โมเดลแชทแต่ละตัวที่โหลดอยู่จะตอบคำขอที่ระบุชื่อโมเดลนั้น เมื่อมีหลาย GPU JrupertBAC จะพยายามวางโมเดลใหม่บน GPU ที่ไม่มีโมเดลอื่นใช้ “เมื่อพื้นที่พอ” จะเหลือพื้นที่ว่างไว้ประมาณ 1 GB โมเดลที่โหลดเคียงข้างโมเดลอื่นจะได้หน่วยความจำที่เหลือจากโมเดลเหล่านั้น จึงอาจเริ่มด้วยบริบทที่สั้นกว่า “เมื่อพื้นที่พอ” และ “เสมอ” จะไม่ยกเลิกการโหลดโมเดลบน GPU อื่น",
         allowOversizedLoad: "อนุญาตการโหลดโมเดลที่มีขนาดเกิน",
         allowOversizedLoadDescription:
           "โหลดโมเดลรูปภาพและวิดีโอแม้การตรวจสอบหน่วยความจำจะระบุว่าพื้นที่ไม่พอ",
         allowOversizedLoadHint:
-          "มีผลเมื่อ CPU และ GPU ใช้หน่วยความจำร่วมกัน (Apple Silicon, GPU ในตัว) Unsloth จะปฏิเสธการโหลดเมื่อค่าประมาณน้ำหนักโมเดลมากกว่าหน่วยความจำที่เหลือหลังจองพื้นที่ไว้สำหรับระบบปฏิบัติการ เมื่อเปิดตัวเลือกนี้ จะพยายามโหลดต่อไป ค่าประมาณอาจผิดได้ทั้งสองทาง การโหลดที่มีขนาดเกินอาจล้มเหลว ใช้หน่วยความจำจนหมด ทำให้คอมพิวเตอร์สลับหน่วยความจำอย่างหนักหรือหยุดตอบสนอง หรือทำให้ Unsloth หยุดทำงาน ปิดเป็นค่าเริ่มต้น",
+          "มีผลเมื่อ CPU และ GPU ใช้หน่วยความจำร่วมกัน (Apple Silicon, GPU ในตัว) JrupertBAC จะปฏิเสธการโหลดเมื่อค่าประมาณน้ำหนักโมเดลมากกว่าหน่วยความจำที่เหลือหลังจองพื้นที่ไว้สำหรับระบบปฏิบัติการ เมื่อเปิดตัวเลือกนี้ จะพยายามโหลดต่อไป ค่าประมาณอาจผิดได้ทั้งสองทาง การโหลดที่มีขนาดเกินอาจล้มเหลว ใช้หน่วยความจำจนหมด ทำให้คอมพิวเตอร์สลับหน่วยความจำอย่างหนักหรือหยุดตอบสนอง หรือทำให้ JrupertBAC หยุดทำงาน ปิดเป็นค่าเริ่มต้น",
         mediaIdleUnloadDescription:
           "คืน VRAM โดยยกเลิกการโหลดโมเดลรูปภาพและวิดีโอหลังจากไม่มีการใช้งานตามจำนวนวินาทีนี้ 0 คือโหลดค้างไว้ ขั้นต่ำ 60",
         mlockVetoed:
@@ -3659,7 +3665,7 @@ export const th = {
         caches: {
           label: "ไฟล์แคช",
           description: "แคช {size} ซึ่ง {reclaimable} ล้างได้ทันที",
-          hint: "ไฟล์แพ็กเกจที่ดาวน์โหลด เคอร์เนลที่คอมไพล์แล้ว และแคชการรับส่งข้อมูลที่ Unsloth สร้างใหม่ได้เมื่อต้องการ โมเดลที่ดาวน์โหลด โปรเจกต์ แชท การตั้งค่า และโทเค็น Hugging Face ของคุณจะไม่ถูกล้างที่นี่",
+          hint: "ไฟล์แพ็กเกจที่ดาวน์โหลด เคอร์เนลที่คอมไพล์แล้ว และแคชการรับส่งข้อมูลที่ JrupertBAC สร้างใหม่ได้เมื่อต้องการ โมเดลที่ดาวน์โหลด โปรเจกต์ แชท การตั้งค่า และโทเค็น Hugging Face ของคุณจะไม่ถูกล้างที่นี่",
           keywords:
             "แคช ล้าง ลบ พื้นที่ว่าง ดิสก์ ชั่วคราว cache caches purge prune clear clean free space disk uv pip npm bun triton inductor cuda numba matplotlib vllm compiled xet temporary",
           measuring: "กำลังวัดขนาดแคช...",
@@ -3681,7 +3687,7 @@ export const th = {
           confirmDescription: "การดำเนินการนี้จะคืนพื้นที่ประมาณ {size}",
           confirmOneTitle: "ล้าง {name} หรือไม่",
           safety:
-            "Unsloth จะสร้างแคชใหม่ในครั้งถัดไปที่ต้องใช้ โมเดลที่ดาวน์โหลด โปรเจกต์ แชท การตั้งค่า และโทเค็น Hugging Face ของคุณจะไม่ได้รับผลกระทบ",
+            "JrupertBAC จะสร้างแคชใหม่ในครั้งถัดไปที่ต้องใช้ โมเดลที่ดาวน์โหลด โปรเจกต์ แชท การตั้งค่า และโทเค็น Hugging Face ของคุณจะไม่ได้รับผลกระทบ",
           hubCost:
             "นี่คือแคชโมเดล การล้างแคชนี้จะทำให้ต้องดาวน์โหลดโมเดลเหล่านั้นอีกครั้งในครั้งถัดไปที่คุณใช้",
           datasetsCost:
@@ -3704,7 +3710,7 @@ export const th = {
             numba: "แคชการคอมไพล์ Numba",
             matplotlib: "แคชฟอนต์ Matplotlib",
             vllm: "แคช vLLM",
-            unslothCompiled: "โมดูลที่คอมไพล์แล้วของ Unsloth",
+            unslothCompiled: "โมดูลที่คอมไพล์แล้วของ JrupertBAC",
             hfXet: "แคชการรับส่งข้อมูล Hugging Face",
             hfAssets: "แคชแอสเซ็ต Hugging Face",
             hfDatasets: "แคชชุดข้อมูล Hugging Face",
@@ -3743,7 +3749,7 @@ export const th = {
       vscodeNote:
         "VS Code เป็นข้อยกเว้น คำสั่งนี้จะเพิ่มโมเดลที่ให้บริการลงในรายการโมเดลของ Copilot Chat ใน VS Code (chatLanguageModels.json)",
       intro:
-        "เชื่อมต่อ Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode และเอเจนต์อื่นๆ เข้ากับโมเดลที่ Unsloth ให้บริการภายในเครื่องแบบออฟไลน์ทั้งหมด โดยรันเซิร์ฟเวอร์ที่เข้ากันได้กับ OpenAI และไม่แตะต้องไฟล์การกำหนดค่าของเอเจนต์ของคุณ",
+        "เชื่อมต่อ Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode และเอเจนต์อื่นๆ เข้ากับโมเดลที่ JrupertBAC ให้บริการภายในเครื่องแบบออฟไลน์ทั้งหมด โดยรันเซิร์ฟเวอร์ที่เข้ากันได้กับ OpenAI และไม่แตะต้องไฟล์การกำหนดค่าของเอเจนต์ของคุณ",
       readDocs: "อ่านเอกสาร",
       copy: "คัดลอก",
       copied: "คัดลอกแล้ว",
@@ -3768,16 +3774,16 @@ export const th = {
       agentDocs: "เปิดเอกสารการตั้งค่า {agent}",
       copyGeneratedCommand: "คัดลอกคำสั่งที่สร้างขึ้น",
       automaticSettingsNote:
-        "Unsloth จะใช้การตั้งค่าที่แนะนำของโมเดลโดยอัตโนมัติ หากคุณไม่ได้ตั้งแฟล็กใดไว้",
+        "JrupertBAC จะใช้การตั้งค่าที่แนะนำของโมเดลโดยอัตโนมัติ หากคุณไม่ได้ตั้งแฟล็กใดไว้",
       configurationNote: "คุณยังปรับการกำหนดค่าใดก็ได้ ดูด้านล่างหรือ",
       configurationDocs: "เอกสาร",
       configurationFlagsSuffix: "สำหรับแฟล็ก",
       modelNote:
-        "Claude Code และ Codex ต้องใช้โมเดล GGUF ที่ให้บริการโดย llama-server หรือโมเดล MLX เอเจนต์อื่นใช้โมเดลที่ทำงานด้วย transformers ได้ด้วย นำ --model ออกเพื่อใช้โมเดลที่โหลดอยู่ใน Unsloth แล้ว",
+        "Claude Code และ Codex ต้องใช้โมเดล GGUF ที่ให้บริการโดย llama-server หรือโมเดล MLX เอเจนต์อื่นใช้โมเดลที่ทำงานด้วย transformers ได้ด้วย นำ --model ออกเพื่อใช้โมเดลที่โหลดอยู่ใน JrupertBAC แล้ว",
       subagent: {
         title: "ใช้โมเดลภายในเครื่องเป็นเอเจนต์ย่อย",
         description:
-          "ให้ {agent} ใช้โมเดลปัจจุบันต่อไป และมอบหมายงานที่เลือกให้โมเดล Unsloth ภายในเครื่องนี้",
+          "ให้ {agent} ใช้โมเดลปัจจุบันต่อไป และมอบหมายงานที่เลือกให้โมเดล JrupertBAC ภายในเครื่องนี้",
         setupCommand: "คำสั่งตั้งค่า",
         copySetupCommand: "คัดลอกคำสั่งตั้งค่าเอเจนต์ย่อย",
         usagePrompt: "จากนั้นใน {agent} ให้พิมพ์:",
@@ -3788,7 +3794,7 @@ export const th = {
       quickstart: {
         title: "สร้างคำสั่ง",
         description:
-          "เปิดเอเจนต์กับโมเดลที่โหลดอยู่ใน Unsloth ขณะนี้ โหลดโมเดลก่อน แล้วเปลี่ยน claude เป็นเอเจนต์ที่รองรับตัวใดก็ได้ด้านล่าง",
+          "เปิดเอเจนต์กับโมเดลที่โหลดอยู่ใน JrupertBAC ขณะนี้ โหลดโมเดลก่อน แล้วเปลี่ยน claude เป็นเอเจนต์ที่รองรับตัวใดก็ได้ด้านล่าง",
         noneDetected: "ไม่พบ CLI ของเอเจนต์ที่รองรับใน PATH ของคุณ",
         installed: "ติดตั้งแล้ว",
       },
@@ -3807,19 +3813,19 @@ export const th = {
       options: {
         title: "ตัวเลือกทั่วไป",
         description:
-          "ระบบจะแยกวิเคราะห์แฟล็กของ Unsloth ก่อน ส่วนแฟล็กที่ไม่รู้จักจะส่งต่อไปยังเอเจนต์โดยตรง",
+          "ระบบจะแยกวิเคราะห์แฟล็กของ JrupertBAC ก่อน ส่วนแฟล็กที่ไม่รู้จักจะส่งต่อไปยังเอเจนต์โดยตรง",
         model:
-          "เลือกโมเดล หากไม่ระบุ --model คำสั่ง unsloth start จะใช้โมเดลที่โหลดอยู่ใน Unsloth ขณะนั้น และจะแสดงข้อผิดพลาดหากไม่มีโมเดลที่โหลดอยู่",
+          "เลือกโมเดล หากไม่ระบุ --model คำสั่ง unsloth start จะใช้โมเดลที่โหลดอยู่ใน JrupertBAC ขณะนั้น และจะแสดงข้อผิดพลาดหากไม่มีโมเดลที่โหลดอยู่",
         contextLength: "ตั้งค่าหน้าต่างบริบทที่ต้องการ (ชื่อแทน: --max-seq-length)",
         ggufVariant: "เลือกรูปแบบการควอนไทซ์ GGUF",
         loadIn4bit: "เปิด/ปิดการโหลดแบบ 4 บิตสำหรับโมเดล Hugging Face",
         tensorParallel: "เปิด/ปิด tensor parallel ข้าม GPU หลายตัว",
         serve: "เปิดใช้หรือปิดใช้เซิร์ฟเวอร์ภายในเครื่องอัตโนมัติ",
         launch: "เปิดเอเจนต์ หรือแสดงเฉพาะคำสั่งและสภาพแวดล้อม",
-        persist: "เก็บพื้นที่จัดเก็บของเอเจนต์ที่ Unsloth จัดการไว้ระหว่างการรันแต่ละครั้ง",
+        persist: "เก็บพื้นที่จัดเก็บของเอเจนต์ที่ JrupertBAC จัดการไว้ระหว่างการรันแต่ละครั้ง",
         asSubagent:
-          "ให้เอเจนต์หลักใช้โมเดลปัจจุบันต่อไป และลงทะเบียน Unsloth เป็นเอเจนต์ย่อยภายในเครื่อง (Claude Code, Codex, OpenCode และ Pi)",
-        apiKey: "ระบุคีย์ API ของ Unsloth (หรือตั้งค่า UNSLOTH_API_KEY)",
+          "ให้เอเจนต์หลักใช้โมเดลปัจจุบันต่อไป และลงทะเบียน JrupertBAC เป็นเอเจนต์ย่อยภายในเครื่อง (Claude Code, Codex, OpenCode และ Pi)",
+        apiKey: "ระบุคีย์ API ของ JrupertBAC (หรือตั้งค่า UNSLOTH_API_KEY)",
         reasoning:
           "ใช้การให้เหตุผลในแชท: on, off หรือ auto โดย auto จะเป็นไปตามเทมเพลตแชทของโมเดล ซึ่งโดยปกติหมายถึง on",
         reasoningEffort:
@@ -3827,14 +3833,14 @@ export const th = {
         yolo: "ข้ามการขออนุมัติ ใช้เฉพาะในสภาพแวดล้อมที่เชื่อถือได้เท่านั้น",
       },
       remote: {
-        title: "เชื่อมต่อกับ Unsloth ระยะไกล",
+        title: "เชื่อมต่อกับ JrupertBAC ระยะไกล",
         description:
-          "ชี้ unsloth start ไปยังอินสแตนซ์ Unsloth ที่ทำงานอยู่ที่อื่น โดยตั้งค่าเหล่านี้ก่อนเปิด (หรือส่ง --api-key โดยตรง):",
+          "ชี้ unsloth start ไปยังอินสแตนซ์ JrupertBAC ที่ทำงานอยู่ที่อื่น โดยตั้งค่าเหล่านี้ก่อนเปิด (หรือส่ง --api-key โดยตรง):",
       },
       passthrough: {
         title: "การส่งอาร์กิวเมนต์ให้เอเจนต์",
         description:
-          "อาร์กิวเมนต์ที่อยู่หลังแฟล็กของ Unsloth จะส่งต่อไปยังเอเจนต์เอง คำสั่งดั้งเดิมอย่าง resume จึงยังใช้งานได้:",
+          "อาร์กิวเมนต์ที่อยู่หลังแฟล็กของ JrupertBAC จะส่งต่อไปยังเอเจนต์เอง คำสั่งดั้งเดิมอย่าง resume จึงยังใช้งานได้:",
       },
       dryRun: {
         title: "ดูตัวอย่างโดยไม่เปิด",
@@ -3956,9 +3962,9 @@ export const th = {
         "เลื่อน เลื่อนอัตโนมัติ ติดตาม ด้านล่าง กระโดด สตรีม กำลังสร้าง ล็อก ค้าง อัตโนมัติ กำหนดเอง scroll autoscroll auto-scroll follow bottom streaming auto manual",
       replyNotification: "แจ้งเตือนเมื่อตอบกลับเสร็จ",
       replyNotificationDescription:
-        "แสดงการแจ้งเตือนของระบบเมื่อการตอบกลับเสร็จสิ้นขณะที่ Unsloth ถูกย่อหรือทำงานอยู่เบื้องหลัง",
+        "แสดงการแจ้งเตือนของระบบเมื่อการตอบกลับเสร็จสิ้นขณะที่ JrupertBAC ถูกย่อหรือทำงานอยู่เบื้องหลัง",
       replyNotificationBlocked:
-        "การแจ้งเตือนถูกบล็อก อนุญาตการแจ้งเตือนสำหรับ Unsloth ในการตั้งค่าเบราว์เซอร์หรือระบบ แล้วลองอีกครั้ง",
+        "การแจ้งเตือนถูกบล็อก อนุญาตการแจ้งเตือนสำหรับ JrupertBAC ในการตั้งค่าเบราว์เซอร์หรือระบบ แล้วลองอีกครั้ง",
       replyNotificationKeywords:
         "แจ้งเตือน การแจ้งเตือน เตือน เสร็จ เสร็จสิ้น พร้อม การตอบกลับ ตอบกลับ เบื้องหลัง ย่อ เดสก์ท็อป เสียง notify notification alert done reply background desktop sound",
       showLinkPreviews: "ตัวอย่างลิงก์",
@@ -4025,7 +4031,7 @@ export const th = {
       toolResultLimitDescription:
         "จำนวนอักขระของผลลัพธ์จากเครื่องมือ Python, Terminal หรือ MCP หนึ่งรายการที่โมเดลอ่าน ค่าเริ่มต้นคือ {count}",
       toolResultLimitHint:
-        "ผลลัพธ์ Python และ Terminal ที่ยาวกว่านี้จะบันทึกลงไฟล์ที่โมเดลอ่านเป็นส่วนๆ ได้ ขีดจำกัดที่สูงขึ้นมีผลกับโมเดลที่ทำงานใน Unsloth และหน้าต่างบริบทขนาดเล็กจะยังได้รับน้อยกว่า โมเดล API จะใช้ค่าเริ่มต้นเว้นแต่คุณจะลดลง",
+        "ผลลัพธ์ Python และ Terminal ที่ยาวกว่านี้จะบันทึกลงไฟล์ที่โมเดลอ่านเป็นส่วนๆ ได้ ขีดจำกัดที่สูงขึ้นมีผลกับโมเดลที่ทำงานใน JrupertBAC และหน้าต่างบริบทขนาดเล็กจะยังได้รับน้อยกว่า โมเดล API จะใช้ค่าเริ่มต้นเว้นแต่คุณจะลดลง",
       toolResultLimitDefault: "{count} (ค่าเริ่มต้น)",
       toolResultLimitLocked: "ตั้งค่าโดย UNSLOTH_TOOL_RESULT_MAX_CHARS",
       toolResultLimitLoadError: "โหลดความยาวผลลัพธ์ของเครื่องมือไม่สำเร็จ",
@@ -4150,19 +4156,19 @@ export const th = {
       importFailed: "นำเข้าไม่สำเร็จ",
       importFromSource: "นำเข้าจาก {source}",
       importFromSourceDescription:
-        "คัดลอกการสนทนาจาก {source} มายัง Unsloth โดยจัดกลุ่มตามโปรเจกต์ที่การสนทนานั้นอยู่",
+        "คัดลอกการสนทนาจาก {source} มายัง JrupertBAC โดยจัดกลุ่มตามโปรเจกต์ที่การสนทนานั้นอยู่",
       importingAction: "กำลังนำเข้า...",
       importedSourceOneChat: "นำเข้าการสนทนา 1 รายการจาก {source} แล้ว",
       importedSourceChatCount: "นำเข้าการสนทนา {count} รายการจาก {source} แล้ว",
       sourceUpdated: "เพิ่มข้อความใหม่ {count} ข้อความจาก {source} แล้ว",
       sourceUpToDate: "การสนทนาจาก {source} เป็นปัจจุบันอยู่แล้ว",
       importedSourcePartial: "ไม่สามารถนำเข้าการสนทนาบางรายการจาก {source} ได้",
-      importFromUnsloth: "นำเข้าจาก Unsloth อีกชุดหนึ่ง",
+      importFromUnsloth: "นำเข้าจาก JrupertBAC อีกชุดหนึ่ง",
       importFromUnslothDescription:
-        "รวมแชตและโปรเจกต์จาก Unsloth ที่ติดตั้งไว้อีกชุดหนึ่ง เช่น ชุดที่เก่ากว่าหรือสำเนาจากคอมพิวเตอร์เครื่องอื่น",
+        "รวมแชตและโปรเจกต์จาก JrupertBAC ที่ติดตั้งไว้อีกชุดหนึ่ง เช่น ชุดที่เก่ากว่าหรือสำเนาจากคอมพิวเตอร์เครื่องอื่น",
       importFromUnslothDialogDescription:
         "แชตและโปรเจกต์จะถูกคัดลอกเข้ามาไว้ร่วมกับของคุณ การนำเข้าโฟลเดอร์เดิมอีกครั้งจะเพิ่มเฉพาะสิ่งที่ใหม่เท่านั้น",
-      importFromUnslothFolder: "โฟลเดอร์ Unsloth",
+      importFromUnslothFolder: "โฟลเดอร์ JrupertBAC",
       importFromUnslothFolderHint:
         "โฟลเดอร์ที่มี studio.db โดยปกติคือ .unsloth/studio ในโฟลเดอร์หลักของการติดตั้งอีกชุดหนึ่ง",
       importFromUnslothFound: "พบในคอมพิวเตอร์เครื่องนี้",
@@ -4366,12 +4372,12 @@ export const th = {
       description: "จัดการผู้ให้บริการและการเชื่อมต่อภายนอก",
     },
     remoteLan: {
-      toolsPaused: "เครื่องมือและแอปที่เชื่อมต่อของ Unsloth หยุดทำงานชั่วคราวสำหรับลิงก์เข้าถึงระยะไกลนี้",
+      toolsPaused: "เครื่องมือและแอปที่เชื่อมต่อของ JrupertBAC หยุดทำงานชั่วคราวสำหรับลิงก์เข้าถึงระยะไกลนี้",
       imagePaused: "สร้างภาพก็หยุดทำงานชั่วคราวเช่นกัน",
       allowToolCalls: "อนุญาตให้เรียกใช้เครื่องมือ",
       title: "ระยะไกลและ LAN",
       description:
-        "เข้าถึง Unsloth เครื่องนี้จากอุปกรณ์อื่นของคุณผ่านเครือข่ายภายในหรือ URL สาธารณะชั่วคราว",
+        "เข้าถึง JrupertBAC เครื่องนี้จากอุปกรณ์อื่นของคุณผ่านเครือข่ายภายในหรือ URL สาธารณะชั่วคราว",
     },
     apiKeys: {
       requestUsage: {
@@ -4383,7 +4389,7 @@ export const th = {
         description: "ระยะเวลาที่การเชื่อมต่อนี้รอโทเค็นแรกได้ ขีดจำกัดจากการตั้งค่าจะใช้ขีดจำกัดการรอของทั้งแอปจากการตั้งค่า",
       },
       title: "API",
-      description: "เข้าถึง Unsloth ผ่าน API ที่เข้ากันได้กับ OpenAI และ Anthropic",
+      description: "เข้าถึง JrupertBAC ผ่าน API ที่เข้ากันได้กับ OpenAI และ Anthropic",
       readDocs: "อ่านเอกสาร API",
       noAccess: "ยังไม่มีสิทธิ์เข้าถึง API",
       accessTokens: "โทเค็นการเข้าถึง",
@@ -4404,7 +4410,7 @@ export const th = {
       expiresInDaysHint: "หมดอายุใน {n} วัน",
       accessFull: "สิทธิ์เต็ม",
       accessInference: "อนุมานเท่านั้น",
-      accessFullHint: "ใช้ Unsloth API ได้ทั้งหมด รวมถึงการโหลด ดาวน์โหลด และลบโมเดล",
+      accessFullHint: "ใช้ JrupertBAC API ได้ทั้งหมด รวมถึงการโหลด ดาวน์โหลด และลบโมเดล",
       accessInferenceHint: "แชตกับโมเดลที่โหลดไว้และแสดงรายการได้ แต่โหลด ยกเลิกการโหลด หรือดาวน์โหลดโมเดล และเปลี่ยนการตั้งค่าไม่ได้",
       accessInferenceBadge: "อนุมาน",
       accessError: "ไม่สามารถเปลี่ยนสิทธิ์ของคีย์นี้ได้",
@@ -4430,7 +4436,7 @@ export const th = {
       osWindows: "Windows",
       secureHttps: "HTTPS ที่ปลอดภัย",
       secureHttpsHint:
-        "พอร์ต 0.0.0.0 ยังเข้าถึงได้จากทุกที่ เพื่อความปลอดภัยสูงสุด ให้เปิด Unsloth ด้วย --secure เพื่อเปิดเผยเฉพาะลิงก์ HTTPS นี้",
+        "พอร์ต 0.0.0.0 ยังเข้าถึงได้จากทุกที่ เพื่อความปลอดภัยสูงสุด ให้เปิด JrupertBAC ด้วย --secure เพื่อเปิดเผยเฉพาะลิงก์ HTTPS นี้",
       copyTunnelUrl: "คัดลอก URL ของทันเนล",
       copySnippet: "คัดลอกโค้ดตัวอย่าง",
       copy: "คัดลอก",
@@ -4572,34 +4578,34 @@ export const th = {
       mcp: {
         title: "การเข้าถึงของเอเจนต์ (MCP)",
         description:
-          "ให้เอเจนต์เขียนโค้ด เช่น Claude Code และ Codex ใช้ Unsloth ผ่าน MCP",
+          "ให้เอเจนต์เขียนโค้ด เช่น Claude Code และ Codex ใช้ JrupertBAC ผ่าน MCP",
         enable: "อนุญาตการเชื่อมต่อจากเอเจนต์",
-        enableDescription: "ให้บริการ /mcp/ แก่คำขอที่มีคีย์ API ของ Unsloth",
+        enableDescription: "ให้บริการ /mcp/ แก่คำขอที่มีคีย์ API ของ JrupertBAC",
         lockedByEnv: "ตั้งค่าโดย {name}",
         loadError: "ไม่สามารถโหลดการตั้งค่าการเข้าถึงของเอเจนต์ได้",
         saveError: "ไม่สามารถบันทึกการตั้งค่าการเข้าถึงของเอเจนต์ได้",
         agent: "เอเจนต์",
-        exportKeyHint: "ตั้งค่า {name} เป็นคีย์ API ของ Unsloth ก่อนเริ่มเอเจนต์",
+        exportKeyHint: "ตั้งค่า {name} เป็นคีย์ API ของ JrupertBAC ก่อนเริ่มเอเจนต์",
         configFileHint: "เพิ่มส่วนนี้ลงใน {path}",
         keywords:
           "เอเจนต์ เครื่องมือ โปรโตคอล mcp model context protocol agents claude codex tools",
       },
     },
     mcp: {
-      title: "Unsloth MCP",
-      keyHint: "เอเจนต์ลงชื่อเข้าใช้ด้วยคีย์ API ของ Unsloth",
+      title: "JrupertBAC MCP",
+      keyHint: "เอเจนต์ลงชื่อเข้าใช้ด้วยคีย์ API ของ JrupertBAC",
       createKey: "สร้างคีย์ API",
       tools: {
         title: "เครื่องมือ",
         count: "เปิดอยู่ {on} จาก {total}",
         choose: "เลือกเครื่องมือ",
-        dialogTitle: "เครื่องมือ Unsloth MCP",
+        dialogTitle: "เครื่องมือ JrupertBAC MCP",
         allTools: "เครื่องมือทั้งหมด",
         selectAll: "เลือกทั้งหมด",
         selectNone: "ไม่เลือกเลย",
         description:
           "เครื่องมือทุกตัวที่เปิดไว้จะเพิ่มสิ่งที่เอเจนต์ต้องอ่านก่อนเริ่มงาน จึงควรปิดตัวที่ไม่ได้ใช้ เอเจนต์จะไม่เห็นเครื่องมือที่ปิดอยู่ และการเรียกใช้จะถูกปฏิเสธ เอเจนต์ที่เชื่อมต่ออยู่แล้วจะเห็นการเปลี่ยนแปลงเมื่อเชื่อมต่อใหม่",
-        saveError: "บันทึกการตั้งค่าเครื่องมือ Unsloth MCP ไม่สำเร็จ",
+        saveError: "บันทึกการตั้งค่าเครื่องมือ JrupertBAC MCP ไม่สำเร็จ",
         chatNote: "แชทจะไม่ได้รับ {tools}",
         groups: {
           models: "โมเดล",
@@ -4671,7 +4677,7 @@ export const th = {
     about: {
       title: "เกี่ยวกับ",
       description: "เอกสาร บันทึกประจำรุ่น ความคิดเห็น และข้อมูลบิลด์",
-      studioVersion: "เวอร์ชัน Unsloth",
+      studioVersion: "เวอร์ชัน JrupertBAC",
       packageVersion: "เวอร์ชันแพ็กเกจ",
       backendVersion: "เวอร์ชันแบ็กเอนด์",
       desktopAppVersionUnavailable: "ไม่พร้อมใช้งาน",
@@ -4684,7 +4690,7 @@ export const th = {
       engines: {
         title: "เอนจิน",
         description:
-          "รันไทม์ที่ Unsloth ใช้เรียกใช้โมเดล การอัปเดตจะติดตั้งอยู่เบื้องหลังโดยไม่ต้องรีสตาร์ท",
+          "รันไทม์ที่ JrupertBAC ใช้เรียกใช้โมเดล การอัปเดตจะติดตั้งอยู่เบื้องหลังโดยไม่ต้องรีสตาร์ท",
         updatesLabel: "การอัปเดตเอนจิน",
         notInstalled: "ยังไม่ได้ติดตั้ง",
         available: "มีเวอร์ชัน {version} แล้ว",
@@ -4692,7 +4698,7 @@ export const th = {
         updatesAvailable: "มีการอัปเดต",
         checking: "กำลังตรวจหาการอัปเดต...",
         checkFailed: "ไม่สามารถตรวจหาการอัปเดตได้ โปรดลองอีกครั้งในภายหลัง",
-        unsupported: "เอนจินของการติดตั้งนี้ได้รับการจัดการจากภายนอก Unsloth",
+        unsupported: "เอนจินของการติดตั้งนี้ได้รับการจัดการจากภายนอก JrupertBAC",
         checkForUpdates: "ตรวจหาการอัปเดต",
         update: "อัปเดต",
         updating: "กำลังอัปเดต...",
@@ -4714,26 +4720,26 @@ export const th = {
       reportIssue: "รายงานปัญหา",
       license: {
         sectionTitle: "สัญญาอนุญาต",
-        studioLabel: "Unsloth",
+        studioLabel: "JrupertBAC",
         studioLicense: "AGPL-3.0",
         studioDescription: "โอเพนซอร์สภายใต้ GNU AGPL v3.0",
-        libraryLabel: "Unsloth Core",
+        libraryLabel: "JrupertBAC Core",
         libraryLicense: "Apache-2.0",
         libraryDescription: "ใช้สัญญาอนุญาต Apache 2.0",
       },
       dangerZone: "โซนอันตราย",
-      shutDownStudio: "ปิด Unsloth",
-      shutDownStudioDescription: "หยุดเซิร์ฟเวอร์ Unsloth และสิ้นสุดเซสชันของคุณ",
+      shutDownStudio: "ปิด JrupertBAC",
+      shutDownStudioDescription: "หยุดเซิร์ฟเวอร์ JrupertBAC และสิ้นสุดเซสชันของคุณ",
       shutDown: "ปิดระบบ",
       update: {
-        title: "อัปเดต Unsloth",
+        title: "อัปเดต JrupertBAC",
         commandText: "ข้อความ {label}",
         copied: "คัดลอกแล้ว",
         copyCommand: "คัดลอกคำสั่ง",
         commandCopied: "คัดลอก {label} แล้ว",
         copyNamedCommand: "คัดลอก {label}",
-        checkingInstall: "กำลังตรวจสอบวิธีติดตั้ง Unsloth...",
-        installIntro: "หากต้องการติดตั้งหรืออัปเดต Unsloth:",
+        checkingInstall: "กำลังตรวจสอบวิธีติดตั้ง JrupertBAC...",
+        installIntro: "หากต้องการติดตั้งหรืออัปเดต JrupertBAC:",
         localUpdateHeading: "อัปเดตแบบภายในเครื่อง",
         installCommandUnix: "คำสั่งติดตั้งสำหรับ macOS/Linux",
         installCommandWindows: "คำสั่งติดตั้งสำหรับ Windows",
@@ -4746,11 +4752,11 @@ export const th = {
           "ตรวจพบการติดตั้งจากซอร์สหรือแพ็กเกจ VCS ให้ติดตั้งใหม่จากพาธภายในเครื่องหรือ URL ของ Git เดิม",
         repoCheckoutFallback:
           "หากคุณยังมีโฟลเดอร์ checkout ของ repo อยู่ ให้เรียกใช้ตัวติดตั้งภายในเครื่องจากโฟลเดอร์นั้น:",
-        restartAfterUpdate: "รีสตาร์ท Unsloth หลังอัปเดต",
+        restartAfterUpdate: "รีสตาร์ท JrupertBAC หลังอัปเดต",
         dockerInstallDetected: "ตรวจพบการติดตั้งด้วย Docker ให้รันคำสั่งเหล่านี้บนโฮสต์ ไม่ใช่ภายในคอนเทนเนอร์",
-        dockerUpdateInPlace: "อัปเดตในที่เดิม โดยแทน <container> ด้วยชื่อหรือ ID ของคอนเทนเนอร์ Unsloth จะรีสตาร์ตเอง และการอัปเดตจะอยู่จนกว่าจะลบคอนเทนเนอร์:",
+        dockerUpdateInPlace: "อัปเดตในที่เดิม โดยแทน <container> ด้วยชื่อหรือ ID ของคอนเทนเนอร์ JrupertBAC จะรีสตาร์ตเอง และการอัปเดตจะอยู่จนกว่าจะลบคอนเทนเนอร์:",
         dockerUpdateCommand: "คำสั่งอัปเดต Docker",
-        dockerPullThenRecreate: "หากต้องการเปลี่ยนไปใช้อิมเมจล่าสุด ให้ pull อิมเมจ จากนั้นลบคอนเทนเนอร์แล้วเริ่มใหม่ด้วยคำสั่ง docker run และ volume เดิม volume จะเก็บข้อมูลของ Unsloth ไว้:",
+        dockerPullThenRecreate: "หากต้องการเปลี่ยนไปใช้อิมเมจล่าสุด ให้ pull อิมเมจ จากนั้นลบคอนเทนเนอร์แล้วเริ่มใหม่ด้วยคำสั่ง docker run และ volume เดิม volume จะเก็บข้อมูลของ JrupertBAC ไว้:",
         dockerPullCommand: "คำสั่ง docker pull",
         desktopReady: "การอัปเดตแอปเดสก์ท็อป",
         desktopReadyDescription: "ตรวจสอบว่ามีแอปเดสก์ท็อปเวอร์ชันใหม่กว่าหรือไม่",
@@ -4760,12 +4766,12 @@ export const th = {
         desktopAvailableDescription:
           "อัปเดตตอนนี้ แล้วแอปเดสก์ท็อปจะรีสตาร์ทเมื่ออัปเดตเสร็จ",
         desktopExternalServer:
-          "เชื่อมต่อกับเซิร์ฟเวอร์ Unsloth บนพอร์ต {port} ที่แอปนี้ไม่ได้เริ่ม เช่น `unsloth studio` ในเทอร์มินัล การอัปเดตจะหยุดเซิร์ฟเวอร์นั้นก่อน",
+          "เชื่อมต่อกับเซิร์ฟเวอร์ JrupertBAC บนพอร์ต {port} ที่แอปนี้ไม่ได้เริ่ม เช่น `unsloth studio` ในเทอร์มินัล การอัปเดตจะหยุดเซิร์ฟเวอร์นั้นก่อน",
         desktopManualInstall: "เปิดหน้ารุ่นเผยแพร่เพื่อติดตั้งแพ็กเกจ Linux ล่าสุด",
         desktopCheckFailed: "ไม่สามารถตรวจหาการอัปเดตได้",
         desktopCheckFailedDescription: "ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
         desktopCurrent: "แอปเดสก์ท็อปเป็นเวอร์ชันล่าสุด",
-        desktopCurrentDescription: "Unsloth จะตรวจหาการอัปเดตโดยอัตโนมัติต่อไป",
+        desktopCurrentDescription: "JrupertBAC จะตรวจหาการอัปเดตโดยอัตโนมัติต่อไป",
         checkForUpdates: "ตรวจหาการอัปเดต",
         checkAgain: "ตรวจสอบอีกครั้ง",
         retryCheck: "ลองอีกครั้ง",
@@ -4774,7 +4780,7 @@ export const th = {
         stopServerAndUpdate: "หยุดเซิร์ฟเวอร์และอัปเดต",
         openReleasePage: "เปิดหน้ารุ่นเผยแพร่",
         unknownInstall:
-          "ไม่สามารถตรวจหาวิธีติดตั้ง Unsloth ได้ สำหรับการติดตั้งด้วยตัวติดตั้งหรือ PyPI ให้ใช้คำสั่งด้านบน",
+          "ไม่สามารถตรวจหาวิธีติดตั้ง JrupertBAC ได้ สำหรับการติดตั้งด้วยตัวติดตั้งหรือ PyPI ให้ใช้คำสั่งด้านบน",
         localCheckout:
           "สำหรับการติดตั้งจากโฟลเดอร์ checkout ภายในเครื่อง ให้เรียกใช้ตัวติดตั้งภายในเครื่องจากโฟลเดอร์นั้น:",
         docs: "เอกสารการติดตั้ง:",
@@ -5278,7 +5284,7 @@ export const th = {
       grpoTemperature: "อุณหภูมิ",
       grpoBeta: "สัมประสิทธิ์ KL (beta)",
       grpoLossType: "ประเภท loss",
-      grpoUnslothDefault: "ค่าเริ่มต้นของ Unsloth",
+      grpoUnslothDefault: "ค่าเริ่มต้นของ JrupertBAC",
       grpoUseVllm: "สร้างด้วย vLLM",
       grpoUseVllmTooltip: "สร้างได้เร็วขึ้นเมื่อติดตั้ง vLLM ไว้ ปิดไว้จะใช้ Hugging Face generate",
       grpoVllmMemory: "สัดส่วนหน่วยความจำ GPU สำหรับ vLLM",
@@ -5383,7 +5389,7 @@ export const th = {
         adamwTorch: "AdamW (PyTorch)",
         adamwTorchFused: "AdamW (PyTorch Fused)",
         adamwTorch8bit: "AdamW 8-bit (torchao)",
-        adamw4bitUnsloth: "AdamW 4-bit (Unsloth)",
+        adamw4bitUnsloth: "AdamW 4-bit (JrupertBAC)",
         lion8bit: "Lion 8-bit",
         pagedLion8bit: "Paged Lion 8-bit",
         ademamix8bit: "AdEMAMix 8-bit",
@@ -5514,7 +5520,7 @@ export const th = {
           "เลือกโมดูล projection อย่างน้อยหนึ่งรายการ เช่น q_proj โดย embed_tokens และ lm_head จะฝึกร่วมกับ LoRA ไม่สามารถฝึกเพียงลำพังได้",
         decisionColumnsMissing:
           "โมเดลการตัดสินใจต้องมีคอลัมน์ state, questions และ gold (หรือ answers) ที่ขาดไป: {columns}",
-        decisionOwnerOnly: "เฉพาะเจ้าของ Unsloth เท่านั้นที่ปรับแต่งโมเดลการตัดสินใจได้",
+        decisionOwnerOnly: "เฉพาะเจ้าของ JrupertBAC เท่านั้นที่ปรับแต่งโมเดลการตัดสินใจได้",
         hfDatasetRequired: "เลือกชุดข้อมูล Hugging Face ก่อน",
         hfDatasetSplitRequired: "เลือกหรือป้อน Split สำหรับเทรนก่อน",
         localDatasetRequired: "เลือกชุดข้อมูลภายในเครื่องก่อน",
@@ -5522,7 +5528,7 @@ export const th = {
       },
       startFailed: "ไม่สามารถเริ่มการเทรนได้",
       startUnconfirmed:
-        "Unsloth ไม่สามารถยืนยันได้ว่าการเทรนเริ่มแล้วหรือไม่ กำลังตรวจสอบสถานะในเบื้องหลัง",
+        "JrupertBAC ไม่สามารถยืนยันได้ว่าการเทรนเริ่มแล้วหรือไม่ กำลังตรวจสอบสถานะในเบื้องหลัง",
       stopFailed: "ไม่สามารถหยุดการเทรนได้",
       trainingStillActiveTitle: "การเทรนยังทำงานอยู่",
       stopBeforeConfig: "หยุดการเทรนก่อน แล้วจึงกลับไปที่การกำหนดค่า",
@@ -5813,7 +5819,7 @@ export const th = {
     noMatch: "ไม่มีสกิลที่ตรงกับ “{query}”",
     clearSearch: "ล้างการค้นหา",
     readOnlyClaude: "อ่านอย่างเดียว: พบใน ~/.claude/skills แก้ไขไฟล์ที่นั่น",
-    readOnlyBundled: "อ่านอย่างเดียว: มาพร้อมกับ Unsloth",
+    readOnlyBundled: "อ่านอย่างเดียว: มาพร้อมกับ JrupertBAC",
     readOnlyLinked: "อ่านอย่างเดียว: รายการนี้เป็นลิงก์ แก้ไขไฟล์ในตำแหน่งที่ไฟล์อยู่จริง",
     characters: "{count} อักขระ",
     unsaved: "มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก",
@@ -5827,7 +5833,7 @@ export const th = {
     sectionClaude: "สกิล Claude",
     sectionClaudeHint: "พบใน ~/.claude/skills อ่านอย่างเดียวที่นี่ ให้แก้ไขไฟล์ที่นั่น",
     sectionBundled: "มาพร้อมแอป",
-    sectionBundledHint: "มาพร้อมกับ Unsloth อ่านอย่างเดียว",
+    sectionBundledHint: "มาพร้อมกับ JrupertBAC อ่านอย่างเดียว",
     linked: "ลิงก์",
     agentOnly: "เฉพาะเอเจนต์",
     agentOnlyHint: "user-invocable: false โมเดลโหลดสกิลนี้ได้ แต่จะไม่แสดงในเมนู @",
@@ -6074,8 +6080,8 @@ export const th = {
       mcpNoServers: "ไม่มีเซิร์ฟเวอร์ MCP ที่เปิดอยู่ เพิ่มได้จาก MCP ในเมนู + ของช่องพิมพ์ข้อความ",
       thinking: "การคิด",
       chatDefault: "ค่าเริ่มต้นของแชท",
-      preferredModel: "โมเดลที่แนะนำ",
-      preferredModelHint: "แนะนำในแชทใหม่เมื่อโหลดโมเดลอื่นอยู่ โมเดลนี้จะไม่ถูกโหลดเองโดยอัตโนมัติ",
+      preferredModel: "โมเดล",
+      preferredModelHint: "ตอบในแชตของผู้ช่วยนี้ และจะโหลดเมื่อแชตต้องใช้",
       useLoadedModel: "ใช้โมเดลที่โหลดอยู่",
       suggestModel: "ทำงานได้ดีที่สุดกับ {model}",
       suggestModelHint: "ผู้ช่วยนี้ทำงานได้ดีกับ {model} เปิดตัวเลือกโมเดลเพื่อสลับ",
@@ -6203,7 +6209,7 @@ export const th = {
       examplesHint: "ตัวอย่างการโต้ตอบที่แสดงน้ำเสียงของตัวละคร เริ่มแต่ละตัวอย่างด้วย <START>",
       promptSection: "แทนที่พรอมต์",
       systemPrompt: "คำสั่ง",
-      systemPromptHint: "แทนที่คำสั่งโรลเพลย์ของ Unsloth สำหรับตัวละครนี้ เขียน {{original}} เพื่อเก็บคำสั่งเดิมไว้และเพิ่มเติม ไม่ใช้ในแชทกลุ่ม",
+      systemPromptHint: "แทนที่คำสั่งโรลเพลย์ของ JrupertBAC สำหรับตัวละครนี้ เขียน {{original}} เพื่อเก็บคำสั่งเดิมไว้และเพิ่มเติม ไม่ใช้ในแชทกลุ่ม",
       postHistory: "คำสั่งท้ายสุด",
       postHistoryHint: "ส่งหลังแชท ก่อนคำตอบแต่ละครั้งของตัวละคร",
       characterNote: "บันทึกตัวละคร",
@@ -6230,7 +6236,7 @@ export const th = {
       discard: "ละทิ้ง",
       keepEditing: "แก้ไขต่อ",
       macrosHint: "{{char}} และ {{user}} จะกลายเป็นชื่อตัวละครและชื่อของคุณ",
-      importedNote: "นำเข้าจากการ์ด {spec} ฟิลด์ที่ Unsloth ไม่ได้แก้ไขจะถูกเก็บไว้สำหรับการส่งออก",
+      importedNote: "นำเข้าจากการ์ด {spec} ฟิลด์ที่ JrupertBAC ไม่ได้แก้ไขจะถูกเก็บไว้สำหรับการส่งออก",
     },
     lorebook: {
       hint: "ข้อเท็จจริงที่จะเข้าไปในพรอมต์ก็ต่อเมื่อคีย์เวิร์ดปรากฏในข้อความล่าสุด",
@@ -6346,7 +6352,7 @@ export const th = {
       viewPrompt: "ดูพรอมต์",
       promptTitle: "สิ่งที่โมเดลได้รับ",
       promptHint: "สิ่งที่ส่งก่อนแชทสำหรับคำตอบถัดไปของ {name} ใต้แต่ละส่วนจะบอกว่าตั้งค่าได้ที่ไหน",
-      sourceBuiltIn: "มีมาใน Unsloth",
+      sourceBuiltIn: "มีมาใน JrupertBAC",
       sourceCard: "การ์ดตัวละคร",
       sourceChat: "แชทนี้",
       lorebookInUse: "ข้อมูลโลกที่ใช้อยู่",
@@ -6371,13 +6377,8 @@ export const th = {
       section: "โมเดล",
       hint: "โมเดลที่ตอบในบทบาทของตัวละครนี้ ในแชตกลุ่ม ตัวละครแต่ละตัวใช้โมเดลของตัวเองได้ บทสนทนาเดียวจึงผสมหลายโมเดลได้",
       chatDefault: "โมเดลของแชต",
-      loaded: "โมเดลที่โหลดแล้ว",
-      connections: "การเชื่อมต่อ",
-      empty: "ยังไม่มีโมเดลแชตที่โหลดไว้และไม่มีการเชื่อมต่อที่เปิดอยู่ โหลดโมเดลจากตัวเลือกโมเดลในแชต แล้วเลือกที่นี่",
-      unavailable: "{model} (ใช้ไม่ได้)",
-      notAvailable: "{model} ยังไม่ได้โหลดหรือการเชื่อมต่อปิดอยู่ ตอนนี้โมเดลของแชตจึงตอบแทน โมเดลนี้จะไม่โหลดเองเด็ดขาด",
       fallbackTitle: "โมเดลของ {name} ใช้ไม่ได้",
-      fallbackBody: "โมเดลของแชตตอบแทนแล้ว โหลด {model} หรือเปิดการเชื่อมต่อของมันเพื่อใช้งาน",
+      fallbackBody: "โมเดลของแชตตอบแทน โหลด {model} ไม่ได้ หรือการเชื่อมต่อของโมเดลนี้ปิดอยู่",
       fallbackTip: "โมเดลของตัวละครนี้ใช้ไม่ได้ โมเดลของแชตจึงตอบแทน",
     },
     voice: {
@@ -6573,15 +6574,15 @@ export const th = {
       projectNone: "ไม่มี",
       model: "โมเดล",
       modelLoaded: "โมเดลใดก็ได้ที่โหลดอยู่",
-      modelNote: "หากโมเดลนี้ไม่ได้โหลดอยู่ขณะที่งานทำงาน Unsloth จะถามก่อน",
+      modelNote: "หากโมเดลนี้ไม่ได้โหลดอยู่ขณะที่งานทำงาน JrupertBAC จะถามก่อน",
       modelNoteAllowed:
-        "โหลดโมเดลนี้เฉพาะขณะที่คุณไม่ได้ใช้ Unsloth แล้วคืนโมเดลเดิมที่คุณใช้อยู่",
+        "โหลดโมเดลนี้เฉพาะขณะที่คุณไม่ได้ใช้ JrupertBAC แล้วคืนโมเดลเดิมที่คุณใช้อยู่",
       modelMissing: "{model} (ไม่อยู่ในอุปกรณ์นี้)",
       modelIncompatible: "{model} (ไม่รองรับผลลัพธ์ข้อความ)",
       modelAdapter: "{model} เป็นอะแดปเตอร์ เลือกโมเดลที่คุณรวมหรือส่งออกไว้",
       allowLoad: "สลับโดยอัตโนมัติเมื่อฉันไม่ได้ใช้งาน",
       allowLoadHint:
-        "เมื่อถึงเวลาของงานนี้และคุณไม่ได้ใช้ Unsloth มา 5 นาที ระบบจะโหลดโมเดลนี้โดยไม่ถาม รันงาน แล้วสลับกลับไปใช้โมเดลเดิมของคุณ หากคุณกำลังใช้ Unsloth หรือกำลังเทรนอยู่ในขณะนั้น การรันจะถูกข้ามและโมเดลของคุณจะไม่ถูกเปลี่ยน หากปิดไว้ Unsloth จะถามก่อนโหลด",
+        "เมื่อถึงเวลาของงานนี้และคุณไม่ได้ใช้ JrupertBAC มา 5 นาที ระบบจะโหลดโมเดลนี้โดยไม่ถาม รันงาน แล้วสลับกลับไปใช้โมเดลเดิมของคุณ หากคุณกำลังใช้ JrupertBAC หรือกำลังเทรนอยู่ในขณะนั้น การรันจะถูกข้ามและโมเดลของคุณจะไม่ถูกเปลี่ยน หากปิดไว้ JrupertBAC จะถามก่อนโหลด",
       reasoning: "ระดับการคิด",
       reasoningDefault: "ค่าเริ่มต้น",
       reasoningLowest: "ต่ำสุด",
@@ -6597,12 +6598,12 @@ export const th = {
       modelNotLoaded: "โมเดลของงานไม่ได้โหลดอยู่ โหลดโมเดลในแชท แล้วรันงานอีกครั้ง",
       modelLoadFailed:
         "ไม่สามารถโหลดโมเดลของงานได้ ตรวจสอบว่าโมเดลยังคงดาวน์โหลดอยู่ใน Model hub",
-      modelBusy: "ข้ามไปเนื่องจากคุณกำลังใช้ Unsloth อยู่ โมเดลของคุณจึงไม่ถูกเปลี่ยน",
+      modelBusy: "ข้ามไปเนื่องจากคุณกำลังใช้ JrupertBAC อยู่ โมเดลของคุณจึงไม่ถูกเปลี่ยน",
       connectionUnavailable:
         "การเชื่อมต่อของงานหายไปหรือถูกปิดอยู่ ตรวจสอบได้ในการเชื่อมต่อ",
       timeout: "โมเดลใช้เวลาตอบนานเกินไป",
       cancelled: "การรันถูกหยุดก่อนที่จะเสร็จ",
-      interrupted: "Unsloth ปิดไปก่อนที่การรันจะเสร็จ",
+      interrupted: "JrupertBAC ปิดไปก่อนที่การรันจะเสร็จ",
       empty: "โมเดลส่งคำตอบว่างกลับมา",
       timeLimit: "การรันถึงเวลาที่จำกัดแล้ว",
       toolsDisabled: "เครื่องมือถูกปิดบนเซิร์ฟเวอร์นี้ จึงรันงานไม่ได้",
@@ -6618,7 +6619,7 @@ export const th = {
       title: "โหลด {model} หรือไม่",
       description:
         "“{title}” ทำงานด้วย {model} ซึ่งยังไม่ได้โหลด การรันจะโหลด {model} จนกว่าจะเสร็จ แล้วคืนโมเดลเดิมที่คุณใช้อยู่",
-      always: "ไม่ต้องถามอีก สลับเฉพาะเมื่อฉันไม่ได้ใช้ Unsloth",
+      always: "ไม่ต้องถามอีก สลับเฉพาะเมื่อฉันไม่ได้ใช้ JrupertBAC",
       notNow: "ไม่ใช่ตอนนี้",
       load: "โหลดและรัน",
     },
@@ -6629,7 +6630,7 @@ export const th = {
       open: "เปิด",
       view: "ดู",
     },
-    notificationBody: "งานตามกำหนดเวลาของคุณเสร็จแล้ว เปิด Unsloth เพื่ออ่านคำตอบ",
+    notificationBody: "งานตามกำหนดเวลาของคุณเสร็จแล้ว เปิด JrupertBAC เพื่ออ่านคำตอบ",
   },
   library: {
     tabs: {
@@ -6778,7 +6779,7 @@ export const th = {
       audioTitle: "ยังไม่มีเสียง",
       audioDescription: "เสียงพูด เพลง และสเต็มที่คุณสร้างในหน้าเสียงจะแสดงที่นี่",
       modelsTitle: "ยังไม่มีโมเดลที่ปรับแต่งแล้ว",
-      modelsDescription: "โมเดลที่คุณเทรนหรือส่งออกใน Unsloth จะแสดงที่นี่",
+      modelsDescription: "โมเดลที่คุณเทรนหรือส่งออกใน JrupertBAC จะแสดงที่นี่",
       createFolder: "สร้างโฟลเดอร์",
       generateImage: "สร้างรูปภาพ",
       generateVideo: "สร้างวิดีโอ",
@@ -7265,7 +7266,7 @@ export const th = {
     signInToChange:
       "ลงชื่อเข้าใช้หนึ่งครั้งด้วยข้อมูลเข้าสู่ระบบที่กำหนดไว้ล่วงหน้าเพื่อเปลี่ยนรหัสผ่าน",
     alreadyUpdated: "อัปเดตรหัสผ่านแล้ว ใช้หน้าจอลงชื่อเข้าใช้",
-    busy: "Unsloth ไม่ว่าง ลองอีกครั้งในอีกสักครู่",
+    busy: "JrupertBAC ไม่ว่าง ลองอีกครั้งในอีกสักครู่",
     updateFailed: "อัปเดตรหัสผ่านไม่สำเร็จ",
     loadFailed: "โหลดไม่สำเร็จ",
     failed: "การยืนยันตัวตนล้มเหลว",
@@ -7349,7 +7350,7 @@ export const th = {
   },
   desktopStartup: {
     checking: "กำลังตรวจสอบ...",
-    installPrompt: "หากต้องการติดตั้ง Unsloth ให้คลิก “เริ่มต้นใช้งาน”",
+    installPrompt: "หากต้องการติดตั้ง JrupertBAC ให้คลิก “เริ่มต้นใช้งาน”",
     getStarted: "เริ่มต้นใช้งาน",
     chatOnly: "แชทเท่านั้น: ติดตั้งขนาดเล็กกว่า ไม่มีการเทรน",
     installLocation: "ตำแหน่งที่ติดตั้ง:",
@@ -7367,7 +7368,7 @@ export const th = {
       preparingDetail: "กำลังตรวจสอบสิ่งที่คอมพิวเตอร์เครื่องนี้ต้องการ",
       downloading: "กำลังดาวน์โหลดคอมโพเนนต์ที่จำเป็น...",
       downloadingDetail: "กำลังสร้างสภาพแวดล้อมภายในเครื่องของคุณ",
-      installing: "กำลังติดตั้ง Unsloth...",
+      installing: "กำลังติดตั้ง JrupertBAC...",
       installingDetail: "กำลังตั้งค่าเครื่องมือ AI ภายในเครื่อง...",
       finishing: "กำลังตั้งค่าให้เสร็จสิ้น...",
       finishingDetail: "กำลังเตรียมทุกอย่างให้พร้อม",
@@ -7392,7 +7393,7 @@ export const th = {
       upgradeFailed: "ไม่สามารถอัปเกรดเป็นการติดตั้งแบบเต็มได้",
       updateFailed: "อัปเดตไม่สำเร็จ",
     },
-    closing: "กำลังปิด Unsloth Desktop...",
+    closing: "กำลังปิด JrupertBAC Desktop...",
     closingDetail: "กำลังปิดแบ็กเอนด์",
     diskFull: "พื้นที่ดิสก์ไม่เพียงพอ",
     setupFailed: "การตั้งค่าพบปัญหา",
@@ -7403,7 +7404,7 @@ export const th = {
       packages: "ต้องติดตั้งแพ็กเกจระบบต่อไปนี้:",
       allow: "อนุญาต",
     },
-    starting: "กำลังเริ่ม Unsloth...",
+    starting: "กำลังเริ่ม JrupertBAC...",
     loadingProjects: "กำลังโหลดโปรเจกต์...",
     loadingModels: "กำลังโหลดโมเดล...",
     nearlyDone: "ใกล้เสร็จแล้ว...",
@@ -7420,7 +7421,7 @@ export const th = {
   },
   desktopUpdate: {
     updatingBackend: "กำลังอัปเดตแบ็กเอนด์...",
-    updatingUnslothAndBackend: "กำลังอัปเดต Unsloth และแบ็กเอนด์...",
+    updatingUnslothAndBackend: "กำลังอัปเดต JrupertBAC และแบ็กเอนด์...",
     downloadingApp: "กำลังดาวน์โหลดการอัปเดตแอป...",
     installing: "กำลังติดตั้งการอัปเดต...",
     failed: "อัปเดตไม่สำเร็จ",
@@ -7435,7 +7436,7 @@ export const th = {
     banner: {
       dismiss: "ปิดการแจ้งเตือนการอัปเดตแอป",
       failedTitle: "อัปเดตแอปไม่สำเร็จ",
-      newVersion: "Unsloth เวอร์ชันใหม่",
+      newVersion: "JrupertBAC เวอร์ชันใหม่",
       backendRecovered: "แบ็กเอนด์กู้คืนแล้ว ข้อมูลการวินิจฉัยยังคงพร้อมใช้งาน",
       linuxManual: "เปิดหน้ารีลีสบน GitHub เพื่อติดตั้งแพ็กเกจ Linux",
       available: "มีการอัปเดตแอปใหม่",
@@ -7491,8 +7492,8 @@ export const th = {
     bundleTitle: "การอัปเดตรันไทม์ {count} รายการ",
     newBackend: "แบ็กเอนด์รันไทม์ใหม่",
     newUpdate: "การอัปเดตรันไทม์ใหม่",
-    hideUpdate: "ซ่อนการอัปเดต {component} จนกว่าจะเปิด Unsloth อีกครั้ง",
-    hideUpdates: "ซ่อนการอัปเดต {components} จนกว่าจะเปิด Unsloth อีกครั้ง",
+    hideUpdate: "ซ่อนการอัปเดต {component} จนกว่าจะเปิด JrupertBAC อีกครั้ง",
+    hideUpdates: "ซ่อนการอัปเดต {components} จนกว่าจะเปิด JrupertBAC อีกครั้ง",
     whatsNew: "มีอะไรใหม่",
     hideWhatsNew: "ซ่อนสิ่งใหม่",
     later: "ภายหลัง",
@@ -7556,7 +7557,7 @@ export const th = {
     },
   },
   onboarding: {
-    dialogTitle: "ตั้งค่า Unsloth",
+    dialogTitle: "ตั้งค่า JrupertBAC",
     close: "ปิด",
     back: "ย้อนกลับ",
     continue: "ดำเนินการต่อ",
@@ -7564,7 +7565,7 @@ export const th = {
     getStarted: "เริ่มต้นใช้งาน",
     progress: "ขั้นตอนที่ {current} จาก {total}",
     welcome: {
-      title: "ยินดีต้อนรับสู่ Unsloth",
+      title: "ยินดีต้อนรับสู่ JrupertBAC",
       titleName: "ยินดีต้อนรับ {name}",
       body: "รันและเทรนโมเดลแบบเปิดได้บนคอมพิวเตอร์ของคุณเอง",
     },
@@ -7641,6 +7642,19 @@ export const th = {
     dropFiles: "วางไฟล์ที่นี่",
     removeAttachment: "นำไฟล์แนบออก",
     removeAudio: "นำเสียงออก",
+    quotes: {
+      toolbar: "การทำงานกับข้อความที่เลือก",
+      addToChat: "เพิ่มในแชท",
+      commentPlaceholder: "เพิ่มความคิดเห็น (ไม่บังคับ)…",
+      remove: "นำคำอ้างอิงออก",
+      removeAll: "นำออกทั้งหมด",
+      viewAll: "ดูทั้งหมด",
+      more: "การทำงานอื่นกับคำอ้างอิง",
+      selectedText: "ข้อความที่เลือก:",
+      editComment: "แก้ไขความคิดเห็น",
+      editQuote: "แก้ไขคำอ้างอิง {index}",
+      userComment: "ความคิดเห็น:",
+    },
     toolsAndAttachments: "เครื่องมือและไฟล์แนบ",
     addConnectors: "เชื่อมต่อแอป",
     addSkill: "สกิลใหม่",
@@ -7888,7 +7902,7 @@ export const th = {
     },
     context: {
       aboveFreeMemory:
-        "หน้าต่างบริบทสูงกว่าค่าประมาณหน่วยความจำว่างของ Unsloth ({count} โทเค็น) โมเดลอาจยังโหลดได้ แต่ macOS อาจต้องบีบอัดหรือสลับแอปอื่นออกจากหน่วยความจำ และการสร้างอาจช้าลง ลดบริบท ปล่อยไว้ที่อัตโนมัติ หรือตั้งค่า KV cache เป็น q8_0",
+        "หน้าต่างบริบทสูงกว่าค่าประมาณหน่วยความจำว่างของ JrupertBAC ({count} โทเค็น) โมเดลอาจยังโหลดได้ แต่ macOS อาจต้องบีบอัดหรือสลับแอปอื่นออกจากหน่วยความจำ และการสร้างอาจช้าลง ลดบริบท ปล่อยไว้ที่อัตโนมัติ หรือตั้งค่า KV cache เป็น q8_0",
       aboveVram: "หน้าต่างบริบทเกินความจุ VRAM โดยประมาณ ({count} โทเค็น) โมเดลอาจใช้ RAM ของระบบ",
     },
     preset: {
@@ -7978,7 +7992,7 @@ export const th = {
       minutes: "{count} นาที",
       autoHeal: "ซ่อมแซมการเรียกใช้เครื่องมืออัตโนมัติ",
       autoHealInfo:
-        "Unsloth จะแก้ไขการเรียกใช้เครื่องมือที่เสียหายโดยอัตโนมัติ เพื่อให้เอาต์พุตการอนุมานไม่เสียหาย",
+        "JrupertBAC จะแก้ไขการเรียกใช้เครื่องมือที่เสียหายโดยอัตโนมัติ เพื่อให้เอาต์พุตการอนุมานไม่เสียหาย",
       nudge: "กระตุ้นการเรียกใช้เครื่องมือ",
       nudgeInfo:
         "เมื่อซ่อมแซมการเรียกใช้เครื่องมือไม่ได้ จะถามโมเดลซ้ำหนึ่งครั้งเพื่อให้เครื่องมือที่ตั้งใจไว้ยังคงทำงาน สำหรับคำขอผ่าน API ยังต้องเลือกเปิดใช้เอง",
@@ -7987,11 +8001,11 @@ export const th = {
         "ข้ามการเรียกใช้เครื่องมือที่เหมือนกับครั้งที่สำเร็จไปแล้วในคำตอบนี้ และแจ้งโมเดลว่าเป็นการเรียกซ้ำ ปิดเพื่อให้การเรียกซ้ำทำงานอีกครั้งได้",
       confirm: "ยืนยันการเรียกใช้เครื่องมือ",
       confirmInfo:
-        "เมื่อเปิด การเรียกใช้เครื่องมือ Unsloth ภายในเครื่องทุกครั้งจะหยุดรอการอนุมัติจากคุณก่อนทำงาน (ระดับ “ขออนุมัติ”) เมื่อปิด การเรียกใช้เครื่องมือจะทำงานในแซนด์บ็อกซ์โดยไม่ถาม (ระดับ “เรียกใช้โดยอัตโนมัติ”) แต่บนคอมพิวเตอร์ที่ไม่มีแซนด์บ็อกซ์ของระบบปฏิบัติการที่ใช้งานได้ การเรียกใช้ Python และ Terminal ที่มีความเสี่ยงจะยังคงถามก่อน เครื่องมือที่โฮสต์โดยผู้ให้บริการไม่ได้ถูกควบคุมที่นี่",
+        "เมื่อเปิด การเรียกใช้เครื่องมือ JrupertBAC ภายในเครื่องทุกครั้งจะหยุดรอการอนุมัติจากคุณก่อนทำงาน (ระดับ “ขออนุมัติ”) เมื่อปิด การเรียกใช้เครื่องมือจะทำงานในแซนด์บ็อกซ์โดยไม่ถาม (ระดับ “เรียกใช้โดยอัตโนมัติ”) แต่บนคอมพิวเตอร์ที่ไม่มีแซนด์บ็อกซ์ของระบบปฏิบัติการที่ใช้งานได้ การเรียกใช้ Python และ Terminal ที่มีความเสี่ยงจะยังคงถามก่อน เครื่องมือที่โฮสต์โดยผู้ให้บริการไม่ได้ถูกควบคุมที่นี่",
       overriddenByFullAccess: "ถูกแทนที่โดยการเข้าถึงแบบเต็ม",
       permissions: "สิทธิ์ของเครื่องมือ",
       permissionsInfo:
-        "เลือกวิธีที่ Unsloth อนุมัติการเรียกใช้เครื่องมือก่อนทำงาน การเข้าถึงแบบเต็มจะปิดการยืนยันและแซนด์บ็อกซ์ของโค้ด",
+        "เลือกวิธีที่ JrupertBAC อนุมัติการเรียกใช้เครื่องมือก่อนทำงาน การเข้าถึงแบบเต็มจะปิดการยืนยันและแซนด์บ็อกซ์ของโค้ด",
       fullAccessNote: "การเรียกใช้เครื่องมือทำงานโดยไม่มีการยืนยันและไม่มีแซนด์บ็อกซ์",
     },
   },
@@ -8105,7 +8119,7 @@ export const th = {
   },
   notifications: {
     replyFinished: "ตอบกลับเสร็จแล้ว",
-    replyFinishedBody: "คำตอบของคุณใน Unsloth พร้อมแล้ว",
+    replyFinishedBody: "คำตอบของคุณใน JrupertBAC พร้อมแล้ว",
     trainingFinished: "การเทรนเสร็จสิ้น",
     trainingFinishedBody: "{model} เสร็จสมบูรณ์แล้ว",
     trainingFailed: "การเทรนล้มเหลว",
@@ -8222,7 +8236,7 @@ export const th = {
       saveFailed: "บันทึกงบ VRAM ไม่สำเร็จ",
       resetFailed: "รีเซ็ตงบ VRAM ไม่สำเร็จ",
       infoShared: "ใช้ร่วมกันทุกโมเดล การเปลี่ยนแปลงมีผลในการโหลดโมเดลครั้งถัดไป ค่าเริ่มต้น {percent}%",
-      infoGpu: "กำหนดปริมาณหน่วยความจำ GPU ที่ Unsloth ใช้ได้ แต่ละเอนจินยังสำรองหน่วยความจำไว้สำหรับรันโมเดล 100% จึงไม่รับประกันว่าโมเดลจะอยู่บน GPU ทั้งหมด",
+      infoGpu: "กำหนดปริมาณหน่วยความจำ GPU ที่ JrupertBAC ใช้ได้ แต่ละเอนจินยังสำรองหน่วยความจำไว้สำหรับรันโมเดล 100% จึงไม่รับประกันว่าโมเดลจะอยู่บน GPU ทั้งหมด",
       imageNote: "ใช้ร่วมกันทุกโมเดล มีผลในการโหลดครั้งถัดไปหรือเมื่อใช้ใหม่ โมเดลรูปภาพจะเผื่อหน่วยความจำไว้เพิ่ม",
       above: "สูงกว่าค่าเริ่มต้น: หน่วยความจำอาจไม่พอ",
       below: "ต่ำกว่าค่าเริ่มต้น: อาจทำงานช้าลง",
@@ -8246,7 +8260,7 @@ export const th = {
       loadingClears: "การโหลดจะล้างการตั้งค่าที่บันทึกไว้สำหรับโมเดลนี้ ปิดโดยไม่โหลดเพื่อเก็บไว้",
       tickRemember: "หากต้องการเก็บการตั้งค่าเหล่านี้ไว้ใช้ครั้งหน้า ให้ทำเครื่องหมาย “จดจำสำหรับโมเดลนี้”",
       requested: "ขอ {value} ไว้ ปรับให้เหมาะกับอุปกรณ์หรือโมเดลนี้แล้ว",
-      summaryFailed: "โหลดสรุปการตั้งค่าจากลิงก์ไม่ได้ โหลด Unsloth ใหม่แล้วเปิดลิงก์อีกครั้งเพื่อตรวจสอบ",
+      summaryFailed: "โหลดสรุปการตั้งค่าจากลิงก์ไม่ได้ โหลด JrupertBAC ใหม่แล้วเปิดลิงก์อีกครั้งเพื่อตรวจสอบ",
       variantUnresolved: "ระบุตัวแปร GGUF ไม่ได้ คุณแก้ไขและแชร์การตั้งค่าเหล่านี้แบบออฟไลน์ได้ เปิดลิงก์อีกครั้งเมื่อเข้าถึงโมเดลบน Hugging Face ได้ก่อนโหลด หากต้องการเก็บการแก้ไข ให้คัดลอกลิงก์ใหม่ด้วยแชร์ก่อน",
       importCancelled: "ยกเลิกการนำเข้าการตั้งค่าการรันแล้ว",
       importCancelledDescription: "ตัวแก้ไขถูกปิดก่อนนำเข้าการตั้งค่า เปิดลิงก์อีกครั้งเพื่อลองใหม่",
@@ -8300,7 +8314,7 @@ export const th = {
       replacedByKeepResident: "ค่านี้จะถูกแทนที่ด้วย mmap+mlock: เก็บโมเดลไว้ในหน่วยความจำ GPU ในการตั้งค่า เป็นตัวกำหนดวิธีเก็บน้ำหนัก",
       removedByNoRamReserve: "ค่านี้จะถูกลบ: ไม่สำรอง RAM ของระบบ ในการตั้งค่า เป็นตัวเลือกนโยบายการโหลด บิลด์ Windows ที่รองรับจะข้ามการแมปเมื่อออฟโหลดไป GPU ทั้งหมด การจัดวางอื่นใช้เส้นทาง mmap ค่าเริ่มต้น",
       label: "Mmap/Mlock",
-      hint: "วิธีอ่านน้ำหนักจากดิสก์ (--load-mode) อัตโนมัติเป็นค่าเริ่มต้นและให้ Unsloth เลือกเอง mmap แมปไฟล์ mlock เก็บโมเดลไว้ใน RAM DirectIO สตรีมไฟล์ และไม่มีคือไม่ขอโหมดพิเศษ หน่วยความจำโมเดลในการตั้งค่าจะแทนที่ค่านี้เมื่อเปิดอยู่",
+      hint: "วิธีอ่านน้ำหนักจากดิสก์ (--load-mode) อัตโนมัติเป็นค่าเริ่มต้นและให้ JrupertBAC เลือกเอง mmap แมปไฟล์ mlock เก็บโมเดลไว้ใน RAM DirectIO สตรีมไฟล์ และไม่มีคือไม่ขอโหมดพิเศษ หน่วยความจำโมเดลในการตั้งค่าจะแทนที่ค่านี้เมื่อเปิดอยู่",
     },
     chatTemplate: {
       label: "เทมเพลตแชท",
@@ -8325,14 +8339,14 @@ export const th = {
       tokens: "{tokens} โทเค็น",
       autoCurrently: "อัตโนมัติ ขณะนี้ {tokens} โทเค็น",
       diffusionNotApplied: "DiffusionGemma ไม่ได้ใช้ค่านี้ แต่กำหนดขนาดบริบทให้พอดีกับหน่วยความจำและกำลังทำงานด้วย {tokens} โทเค็น",
-      aboveUnifiedEstimate: "สูงกว่าค่าประมาณหน่วยความจำว่างของ Unsloth ({tokens} โทเค็น) อาจยังโหลดได้ แต่ macOS อาจต้องบีบอัดหรือสลับแอปอื่นออกจากหน่วยความจำ และการสร้างอาจช้าลง",
+      aboveUnifiedEstimate: "สูงกว่าค่าประมาณหน่วยความจำว่างของ JrupertBAC ({tokens} โทเค็น) อาจยังโหลดได้ แต่ macOS อาจต้องบีบอัดหรือสลับแอปอื่นออกจากหน่วยความจำ และการสร้างอาจช้าลง",
       exceedsVram: "เกินความจุ VRAM โดยประมาณ ({tokens} โทเค็น) โมเดลอาจใช้ RAM ของระบบ",
       npuHint: "บริบทที่ NPU ใช้โหลดโมเดล อัตโนมัติจะปรับให้พอดีกับ RAM ที่ว่างตอนโหลด สูงสุด 65,536 โทเค็นหรือขีดจำกัดของโมเดล",
       npuExceedsEstimate: "หน้าต่างนี้เกินค่าประมาณหน่วยความจำว่างตอนโหลด ({tokens} โทเค็น)",
     },
     gpuMemory: {
       label: "หน่วยความจำ GPU",
-      defaultHint: "Unsloth ปรับโมเดลและบริบทให้พอดีกับ GPU ของคุณ",
+      defaultHint: "JrupertBAC ปรับโมเดลและบริบทให้พอดีกับ GPU ของคุณ",
       manualHint: "กำหนดเลเยอร์บน GPU เอง",
       gpuLayers: "เลเยอร์บน GPU",
       gpuLayersHint: "จำนวนเลเยอร์ที่เก็บไว้บน GPU (--gpu-layers) ส่วนที่เหลือรันบน CPU อัตโนมัติจะแบ่งให้พอดีกับ VRAM",
@@ -8341,7 +8355,7 @@ export const th = {
     },
     gpus: {
       label: "GPU",
-      hint: "Unsloth เลือก GPU โดยอัตโนมัติ การเลือกที่นี่จะจำกัดให้ใช้เฉพาะ GPU เหล่านั้น",
+      hint: "JrupertBAC เลือก GPU โดยอัตโนมัติ การเลือกที่นี่จะจำกัดให้ใช้เฉพาะ GPU เหล่านั้น",
       orderHint: "ลำดับที่นี่คือลำดับที่โมเดลได้รับ GPU",
       keepOne: "ต้องเลือกไว้อย่างน้อยหนึ่งตัว",
       splitPercentHint: "ตัวเลขข้าง GPU แต่ละตัวคือสัดส่วนของทุกเลเยอร์เป็นเปอร์เซ็นต์ (--tensor-split)",
@@ -8357,16 +8371,16 @@ export const th = {
     },
     diskOffload: {
       experts: "Expert บนดิสก์",
-      expertsHint: "สัดส่วนของ expert ใน MoE ที่อ่านจากดิสก์เมื่อจำเป็นแทนการเก็บไว้ในหน่วยความจำ ประหยัดหน่วยความจำแต่ทำให้การสร้างช้าลงมาก 0% คือเก็บ expert ทั้งหมดไว้ในหน่วยความจำ อัตโนมัติให้ Unsloth ตัดสินใจ",
+      expertsHint: "สัดส่วนของ expert ใน MoE ที่อ่านจากดิสก์เมื่อจำเป็นแทนการเก็บไว้ในหน่วยความจำ ประหยัดหน่วยความจำแต่ทำให้การสร้างช้าลงมาก 0% คือเก็บ expert ทั้งหมดไว้ในหน่วยความจำ อัตโนมัติให้ JrupertBAC ตัดสินใจ",
       ple: "PLE บนดิสก์",
-      pleHint: "สัดส่วนของตาราง embedding ต่อเลเยอร์ที่อ่านจากดิสก์แทนการเก็บไว้ในหน่วยความจำ ประหยัดหน่วยความจำโดยแลกกับความเร็วในการสร้างเล็กน้อย 0% คือเก็บทั้งหมดไว้ในหน่วยความจำ อัตโนมัติให้ Unsloth ตัดสินใจ",
+      pleHint: "สัดส่วนของตาราง embedding ต่อเลเยอร์ที่อ่านจากดิสก์แทนการเก็บไว้ในหน่วยความจำ ประหยัดหน่วยความจำโดยแลกกับความเร็วในการสร้างเล็กน้อย 0% คือเก็บทั้งหมดไว้ในหน่วยความจำ อัตโนมัติให้ JrupertBAC ตัดสินใจ",
       label: "ออฟโหลดไปดิสก์",
-      defaultHint: "Unsloth อ่านบางส่วนของโมเดลจากดิสก์เฉพาะเมื่อใส่ในหน่วยความจำไม่พอเท่านั้น",
+      defaultHint: "JrupertBAC อ่านบางส่วนของโมเดลจากดิสก์เฉพาะเมื่อใส่ในหน่วยความจำไม่พอเท่านั้น",
       manualHint: "กำหนดว่าแต่ละส่วนจะอยู่บนดิสก์มากน้อยเท่าใด",
     },
     advanced: {
       label: "การตั้งค่าขั้นสูง",
-      hint: "ตัวเลือกเพิ่มเติมสำหรับวิธีโหลดโมเดล Unsloth เลือกการตั้งค่าที่ดีที่สุดสำหรับอุปกรณ์ของคุณไว้แล้ว การตั้งค่าส่วนใหญ่จึงไม่จำเป็นต้องใช้",
+      hint: "ตัวเลือกเพิ่มเติมสำหรับวิธีโหลดโมเดล JrupertBAC เลือกการตั้งค่าที่ดีที่สุดสำหรับอุปกรณ์ของคุณไว้แล้ว การตั้งค่าส่วนใหญ่จึงไม่จำเป็นต้องใช้",
       showAria: "แสดงการตั้งค่าขั้นสูง",
     },
     vision: {
@@ -8386,7 +8400,7 @@ export const th = {
     batch: {
       mlxBatchHint: "จำนวนโทเค็นพรอมต์สูงสุดที่ขั้น prefill หนึ่งขั้นอ่านจากคำตอบที่เริ่มพร้อมกัน เว้นว่างเพื่ออ่านทุกคำตอบที่รออยู่พร้อมกัน ค่าต่ำใช้หน่วยความจำต่อครั้งน้อยลง หากต่ำกว่าขนาดไมโครแบตช์ คำตอบจะถูกอ่านทีละรายการ",
       mlxCacheRamHint: "หน่วยความจำเป็น MiB ที่เก็บไว้เพื่อใช้พรอมต์ก่อนหน้าซ้ำ บทสนทนาที่กลับมาจะไม่ต้องอ่านใหม่ เว้นว่างเพื่อใช้ค่าเริ่มต้น (15% ของหน่วยความจำที่ GPU ใช้ได้) 0 คือปิด ค่านี้หักจากหน่วยความจำที่โมเดลและบริบทใช้ได้",
-      mlxMicroBatchHint: "จำนวนโทเค็นพรอมต์ที่แต่ละขั้น prefill อ่าน เว้นว่างเพื่อใช้ค่าเริ่มต้น (2048) ค่าที่มากขึ้นอ่านพรอมต์ยาวได้เร็วขึ้นแต่ใช้หน่วยความจำมากขึ้น เมื่ออ่าน expert จากดิสก์ ขั้นของ Unsloth เองคือค่าสูงสุดที่ใช้",
+      mlxMicroBatchHint: "จำนวนโทเค็นพรอมต์ที่แต่ละขั้น prefill อ่าน เว้นว่างเพื่อใช้ค่าเริ่มต้น (2048) ค่าที่มากขึ้นอ่านพรอมต์ยาวได้เร็วขึ้นแต่ใช้หน่วยความจำมากขึ้น เมื่ออ่าน expert จากดิสก์ ขั้นของ JrupertBAC เองคือค่าสูงสุดที่ใช้",
       batchSize: "ขนาดแบตช์",
       batchSizeAria: "ขนาดแบตช์ของพรอมต์",
       microBatchSize: "ขนาดไมโครแบตช์",
@@ -8412,7 +8426,7 @@ export const th = {
       label: "การถอดรหัสแบบคาดการณ์",
       mlxHint: "สร้างได้เร็วขึ้น อัตโนมัติจะใช้ drafter ตัวแรกที่แคชไว้ (MTP head หรือ assistant จากนั้น DFlash2, DFlash, DSpark, EAGLE-3) ปรับความยาวร่างให้เหมาะกับเครื่องนี้ และร่างเฉพาะเมื่อเร็วกว่า เลือกชนิดเพื่อบังคับใช้ drafter ทุกตัวยังคัดลอกข้อความที่ซ้ำด้วย Ngram คัดลอกได้โดยไม่ต้องมี drafter ระบบอ่าน drafter จากแคช Hugging Face ในเครื่อง และไม่ดาวน์โหลด",
       draftTokens: "โทเค็นร่าง",
-      mlxDraftTokensHint: "จำนวนโทเค็นต่อการร่าง: ไม่เกินความลึกของ drafter (3 สำหรับ MTP head) ทุกขั้นจะร่างตามจำนวนนี้พอดี แม้การถอดรหัสปกติจะเร็วกว่า (การคัดลอกข้อความซ้ำจะแทนการร่างเมื่อได้ผลมากกว่า) หากเกินความลึกนั้นหรือใช้ Ngram ค่านี้จะเป็นเพดาน และ Unsloth จะถอดรหัสปกติเมื่อการร่างช้ากว่า เว้นว่างเพื่อให้ Unsloth ปรับให้เหมาะกับเครื่องนี้",
+      mlxDraftTokensHint: "จำนวนโทเค็นต่อการร่าง: ไม่เกินความลึกของ drafter (3 สำหรับ MTP head) ทุกขั้นจะร่างตามจำนวนนี้พอดี แม้การถอดรหัสปกติจะเร็วกว่า (การคัดลอกข้อความซ้ำจะแทนการร่างเมื่อได้ผลมากกว่า) หากเกินความลึกนั้นหรือใช้ Ngram ค่านี้จะเป็นเพดาน และ JrupertBAC จะถอดรหัสปกติเมื่อการร่างช้ากว่า เว้นว่างเพื่อให้ JrupertBAC ปรับให้เหมาะกับเครื่องนี้",
       draftTokensAria: "โทเค็นร่างของการถอดรหัสแบบคาดการณ์",
       drafter: "Drafter",
       drafterHint: "drafter จากแคช Hugging Face ในเครื่องที่เข้ากับโมเดลนี้ อัตโนมัติจะใช้ head ของโมเดลเองหรือ drafter ตัวแรกที่แคชไว้ซึ่งตั้งชื่อตามโมเดลนี้",
@@ -8499,7 +8513,7 @@ export const th = {
     extraArgs: {
       label: "อาร์กิวเมนต์เพิ่มเติม",
       hint: "ส่งตรงไปยัง llama-server หลังการตั้งค่าด้านบน ค่าที่ตั้งไว้ทั้งสองที่จะใช้ค่าจากที่นี่",
-      quotingHint: "ใส่เครื่องหมายคำพูดครอบค่าที่มีช่องว่างหรือแบ็กสแลช ไม่มีการรันเชลล์ $HOME, ; และ | จึงเป็นอักขระธรรมดา แฟล็กที่ Unsloth ควบคุม เช่น โมเดลและพอร์ต จะถูกปฏิเสธ",
+      quotingHint: "ใส่เครื่องหมายคำพูดครอบค่าที่มีช่องว่างหรือแบ็กสแลช ไม่มีการรันเชลล์ $HOME, ; และ | จึงเป็นอักขระธรรมดา แฟล็กที่ JrupertBAC ควบคุม เช่น โมเดลและพอร์ต จะถูกปฏิเสธ",
       aria: "อาร์กิวเมนต์ llama-server เพิ่มเติม",
       countOne: "1 อาร์กิวเมนต์",
       countOther: "{count} อาร์กิวเมนต์",
@@ -8531,7 +8545,7 @@ export const th = {
         spacesAround: "ลบช่องว่างรอบ \"{token}\" llama-server อ่านช่องว่างเป็นส่วนหนึ่งของแฟล็ก",
         equalsForm: "llama-server ไม่อ่าน \"{flag}=value\" ให้เขียน {flag} และค่าเป็นสองอาร์กิวเมนต์",
         setByControl: "{flag} ถูกกำหนดโดย {control} ด้านบน และส่งที่นี่ไม่ได้",
-        managed: "{flag} ถูกจัดการโดย Unsloth และส่งที่นี่ไม่ได้",
+        managed: "{flag} ถูกจัดการโดย JrupertBAC และส่งที่นี่ไม่ได้",
         requestScoped: "{flag} ที่นี่กำหนดได้แค่ค่าเริ่มต้น การสุ่มตัวอย่างของบทสนทนาอยู่ในการตั้งค่าแชท",
         requestScopedApi: "{flag} เป็นค่าเริ่มต้นของโมเดลนี้สำหรับคำขอ API ที่ไม่ได้ระบุค่านี้ แชตจะใช้การตั้งค่าของแชตเอง",
         strippedGpuSelection: "{flags} จะถูกลบ: การเลือก GPU ด้านบนเป็นตัวกำหนดการจัดวาง ตั้งหน่วยความจำ GPU เป็นค่าเริ่มต้นเพื่อส่งเอง",
@@ -8631,7 +8645,7 @@ export const th = {
     },
     sections: {
       recommended: "แนะนำ",
-      unsloth: "Unsloth",
+      unsloth: "JrupertBAC",
       other: "โมเดลอื่นๆ",
       npu: "NPU",
       exported: "ส่งออกแล้ว",
@@ -8814,7 +8828,7 @@ export const th = {
       effort: "ระดับความพยายาม",
     },
     toasts: {
-      notAudioModel: "{model} ยังไม่ใช่โมเดลเสียงที่ Unsloth รันได้ หน้าเสียงแสดงรายการตระกูลโมเดลที่รองรับ",
+      notAudioModel: "{model} ยังไม่ใช่โมเดลเสียงที่ JrupertBAC รันได้ หน้าเสียงแสดงรายการตระกูลโมเดลที่รองรับ",
       npuLoadFailed: "โหลดโมเดลนี้บน NPU ไม่ได้",
       mlxMacOnly: "โมเดล MLX รันได้เฉพาะบน Mac ที่ใช้ Apple Silicon จึงโหลดบนคอมพิวเตอร์นี้ไม่ได้",
       alreadyDownloaded: "ดาวน์โหลด {model} ไว้แล้ว",
@@ -8985,9 +8999,9 @@ export const th = {
     },
     folderStatus: {
       permissionMac: "ให้สิทธิ์เข้าถึงใน System Settings > Privacy & Security > Files and Folders แล้วรีเฟรชรายการ",
-      permissionWindows: "ตรวจสอบสิทธิ์ความปลอดภัยของโฟลเดอร์ หรืออนุญาต Unsloth ใน Controlled Folder Access แล้วรีเฟรชรายการ",
+      permissionWindows: "ตรวจสอบสิทธิ์ความปลอดภัยของโฟลเดอร์ หรืออนุญาต JrupertBAC ใน Controlled Folder Access แล้วรีเฟรชรายการ",
       permission: "ตรวจสอบสิทธิ์ของโฟลเดอร์ แล้วรีเฟรชรายการ",
-      denied: "Unsloth ไม่ได้รับอนุญาตให้อ่านโฟลเดอร์นี้",
+      denied: "JrupertBAC ไม่ได้รับอนุญาตให้อ่านโฟลเดอร์นี้",
       partial: "อ่านโมเดลบางรายการในโฟลเดอร์นี้ไม่ได้",
       missing: "โฟลเดอร์นี้ไม่มีอยู่แล้ว",
       missingHint: "โฟลเดอร์ถูกย้าย เปลี่ยนชื่อ หรืออยู่ในไดรฟ์ที่ไม่ได้เชื่อมต่อ",
@@ -9155,9 +9169,9 @@ export const th = {
     workingFolder: {
       title: "โฟลเดอร์ทำงาน",
       description: "ตำแหน่งที่เครื่องมือโค้ดและไฟล์ทำงานสำหรับทุกแชตในโปรเจกต์นี้",
-      managedFolder: "โฟลเดอร์ที่ Unsloth จัดการ",
+      managedFolder: "โฟลเดอร์ที่ JrupertBAC จัดการ",
       chosenHint: "เครื่องมือจะอ่านและเขียนไฟล์ที่นี่",
-      managedHint: "Unsloth เก็บไฟล์ของโปรเจกต์นี้ไว้ในโฟลเดอร์ของตัวเอง",
+      managedHint: "JrupertBAC เก็บไฟล์ของโปรเจกต์นี้ไว้ในโฟลเดอร์ของตัวเอง",
       branch: "สาขา {name}",
       copyPath: "คัดลอกพาธโฟลเดอร์",
       pathCopied: "คัดลอกพาธโฟลเดอร์แล้ว",
@@ -9167,7 +9181,7 @@ export const th = {
       change: "เปลี่ยนโฟลเดอร์",
       choose: "เลือกโฟลเดอร์",
       reselect: "เลือกโฟลเดอร์อีกครั้งเพื่อลองใหม่ หรือใช้โฟลเดอร์ที่จัดการให้",
-      remoteHint: "การเลือกโฟลเดอร์ที่นี่ใช้ได้บนคอมพิวเตอร์เครื่องนี้เมื่อปิดการเข้าถึงระยะไกล หากไม่เช่นนั้นให้ใช้ Unsloth Desktop หรือโฟลเดอร์ที่จัดการให้",
+      remoteHint: "การเลือกโฟลเดอร์ที่นี่ใช้ได้บนคอมพิวเตอร์เครื่องนี้เมื่อปิดการเข้าถึงระยะไกล หากไม่เช่นนั้นให้ใช้ JrupertBAC Desktop หรือโฟลเดอร์ที่จัดการให้",
       ownerOnly: "เฉพาะเจ้าของเท่านั้นที่เลือกโฟลเดอร์ทำงานในเครื่องได้",
       unavailable: "ไม่สามารถเลือกโฟลเดอร์ได้กับการเชื่อมต่อนี้",
       changeFailed: "เปลี่ยนโฟลเดอร์ทำงานไม่ได้",
@@ -9185,7 +9199,7 @@ export const th = {
       chooseLocal: "เลือกโฟลเดอร์ในเครื่อง",
       description: "ซิงก์เอกสารที่รองรับไว้เสมอเพื่อให้แชตค้นหาได้ การลิงก์ไม่ได้ให้สิทธิ์แก้ไขไฟล์ต้นฉบับ",
       unavailableDesktop: "ไม่สามารถเลือกโฟลเดอร์ได้กับการเชื่อมต่อนี้ คุณยังอัปโหลดเอกสารได้",
-      unavailableWeb: "เปิด Unsloth Desktop เพื่อเพิ่มโฟลเดอร์แหล่งข้อมูล คุณยังอัปโหลดเอกสารได้",
+      unavailableWeb: "เปิด JrupertBAC Desktop เพื่อเพิ่มโฟลเดอร์แหล่งข้อมูล คุณยังอัปโหลดเอกสารได้",
     },
     sources: {
       title: "แหล่งข้อมูล",

@@ -720,8 +720,7 @@ const CapabilityScope = createContext<readonly (keyof ModelCapabilities)[] | nul
   null,
 );
 
-/** `GpuInfo.unifiedLoadBudgetGb` of the inventory GGUF chat loads into: non-null only on an Apple
- *  MLX host, where `marginal` means past the loader's unified budget rather than the VRAM Budget. */
+/** Unified budget: non-null only on host-shared pools (Apple, APU, iGPU), where `marginal` means past it, not the VRAM Budget. */
 const UnifiedLoadBudget = createContext<number | null>(null);
 
 /** `audioCppCardGb` of the picker's load, which audio.cpp variants are judged on; 0 judges none. */
@@ -5675,7 +5674,7 @@ export function HubModelPicker({
         ) {
           // Loading here would evict the chat model for a repo neither surface can run.
           toast.error(
-            `${id} is not an audio model Unsloth can run yet. The Audio page lists the families it supports.`,
+            `${id} is not an audio model JrupertBAC can run yet. The Audio page lists the families it supports.`,
             { duration: 7000 },
           );
           return;

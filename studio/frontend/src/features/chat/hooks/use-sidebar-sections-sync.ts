@@ -168,7 +168,7 @@ export function useSidebarSectionsSync(): void {
         }
       } catch {
         if (edit && current()) {
-          toast.error("Could not sync sidebar sections. Unsloth will retry when connected.", {
+          toast.error("Could not sync sidebar sections. JrupertBAC will retry when connected.", {
             id: "sidebar-sections-sync",
           });
         }

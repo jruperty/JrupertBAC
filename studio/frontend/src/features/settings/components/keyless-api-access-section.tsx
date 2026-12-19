@@ -183,7 +183,7 @@ export function KeylessApiAccessSection({
   return (
     <SettingsSection
       title="Keyless API access"
-      description="Use Unsloth from other apps without creating an API key. Signing in is unchanged; public URLs and Colab always require a key."
+      description="Use JrupertBAC from other apps without creating an API key. Signing in is unchanged; public URLs and Colab always require a key."
     >
       {settings?.suspendedByAccounts ? (
         <p className="py-1.5 text-xs leading-snug text-muted-foreground">

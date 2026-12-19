@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright 2026-present the Unsloth AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
+// Copyright 2026-present the JrupertBAC AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
 
 import type { DeepPartialMessageTree } from "../types";
 import type { en } from "./en.ts";
@@ -73,7 +73,7 @@ export const fa = {
     materialLiquid3d: "Liquid Glass 3D",
     materialMacos: "شیشهٔ سیستمی macOS",
     materialMacosNote: "از مادهٔ نیمه‌شفاف پنجرهٔ macOS استفاده می‌کند، بنابراین دسکتاپ شما از پشت آن دیده می‌شود.",
-    materialNativeFailed: "این نسخه از Unsloth Desktop نمی‌تواند از مادهٔ macOS استفاده کند. برای روشن کردن آن برنامه را به‌روزرسانی کنید.",
+    materialNativeFailed: "این نسخه از JrupertBAC Desktop نمی‌تواند از مادهٔ macOS استفاده کند. برای روشن کردن آن برنامه را به‌روزرسانی کنید.",
     glassTheme: "پوسته شیشه‌ای",
     materialStyle: "سبک",
     materialMenus: "منوهای شیشه‌ای",
@@ -86,18 +86,18 @@ export const fa = {
     lensShrink: "کوچک‌نمایی",
   },
   linkMenu: {
-    openInBrowser: "باز کردن در مرورگر Unsloth",
+    openInBrowser: "باز کردن در مرورگر JrupertBAC",
     openExternal: "باز کردن در مرورگر خارجی",
     copyLink: "کپی پیوند",
     saveLinkAs: "ذخیرهٔ پیوند با نام…",
-    alwaysInBrowser: "همیشه پیوندها در مرورگر Unsloth باز شوند",
+    alwaysInBrowser: "همیشه پیوندها در مرورگر JrupertBAC باز شوند",
     linkCopied: "پیوند کپی شد",
     copyFailed: "کپی انجام نشد.",
     saveFailed: "ذخیرهٔ فایل انجام نشد.",
     openFile: "باز کردن فایل",
     openDefaultApp: "باز کردن در برنامهٔ پیش‌فرض",
     openWith: "باز کردن با",
-    unslothBrowser: "مرورگر Unsloth",
+    unslothBrowser: "مرورگر JrupertBAC",
     newChat: "گفتگوی جدید",
     browserTab: "زبانهٔ جدید مرورگر",
     saveAs: "ذخیره با نام…",
@@ -189,22 +189,22 @@ export const fa = {
       siteInvalid: "سایتی مانند example.com یا *.example.com وارد کنید.",
     },
     agent: {
-      working: "Unsloth در حال مرور در این زبانه است",
-      waiting: "Unsloth در مرورگر منتظر پاسخ شما برای {chat} است",
+      working: "JrupertBAC در حال مرور در این زبانه است",
+      waiting: "JrupertBAC در مرورگر منتظر پاسخ شما برای {chat} است",
       otherChat: "گفتگوی دیگر",
       show: "نمایش",
       stop: "توقف",
       allow: "اجازه",
       deny: "رد",
       ask: {
-        open: "به Unsloth اجازه می‌دهید {host} را باز کند؟",
-        signIn: "به Unsloth اجازه می‌دهید در {host} وارد حساب شود؟",
-        submit: "به Unsloth اجازه می‌دهید این فرم را در {host} ارسال کند؟",
-        click: "به Unsloth اجازه می‌دهید روی «{name}» در {host} کلیک کند؟",
-        history: "به Unsloth اجازه می‌دهید سابقهٔ مرور شما را بخواند؟",
-        script: "به Unsloth اجازه می‌دهید این اسکریپت را در {host} اجرا کند؟",
+        open: "به JrupertBAC اجازه می‌دهید {host} را باز کند؟",
+        signIn: "به JrupertBAC اجازه می‌دهید در {host} وارد حساب شود؟",
+        submit: "به JrupertBAC اجازه می‌دهید این فرم را در {host} ارسال کند؟",
+        click: "به JrupertBAC اجازه می‌دهید روی «{name}» در {host} کلیک کند؟",
+        history: "به JrupertBAC اجازه می‌دهید سابقهٔ مرور شما را بخواند؟",
+        script: "به JrupertBAC اجازه می‌دهید این اسکریپت را در {host} اجرا کند؟",
         pointer:
-          "به Unsloth اجازه می‌دهید روی بخش‌های بدون برچسب {host}، مانند یک بوم، کلیک کند؟",
+          "به JrupertBAC اجازه می‌دهید روی بخش‌های بدون برچسب {host}، مانند یک بوم، کلیک کند؟",
       },
       step: {
         open: "در حال باز کردن {detail}",
@@ -310,7 +310,7 @@ export const fa = {
     openLinksSettingDescription:
       "محل باز شدن پیوندهای گفتگو: مرورگر پیش‌فرض شما، یا یک زبانه در مرورگر کنار گفتگو. پیوندهای نشانی‌های محلی همیشه در مرورگر پیش‌فرض شما باز می‌شوند.",
     linkDestinationDefault: "مرورگر پیش‌فرض",
-    linkDestinationPanel: "مرورگر Unsloth",
+    linkDestinationPanel: "مرورگر JrupertBAC",
     openFilesSetting: "باز کردن فایل‌ها در مرورگر",
     openFilesSettingDescription:
       "اسنادی که پیوست می‌کنید، مانند PDF، فایل‌های Office، HTML و متن، به‌جای پنجرهٔ پیش‌نمایش در یک زبانهٔ مرورگر کنار گفتگو باز می‌شوند.",
@@ -368,7 +368,7 @@ export const fa = {
     importBookmarksDoneMany: "{count} نشانک وارد شد.",
     importBookmarksNone: "نشانک جدیدی در آن فایل نیست.",
     importBookmarksPartial:
-      "{count} مورد وارد شد، اما {leftOut} مورد دیگر جا نشد: Unsloth حداکثر {max} نشانک نگه می‌دارد.",
+      "{count} مورد وارد شد، اما {leftOut} مورد دیگر جا نشد: JrupertBAC حداکثر {max} نشانک نگه می‌دارد.",
     importBookmarksFailed:
       "خواندن آن فایل ممکن نشد. یک فایل HTML نشانک‌ها که از یک مرورگر خروجی گرفته شده انتخاب کنید.",
     downloadsTitle: "دانلودها",
@@ -417,7 +417,7 @@ export const fa = {
     importHistoryDoneOne: "{count} بازدید وارد شد.",
     importHistoryDoneMany: "{count} بازدید وارد شد.",
     importHistoryNone: "بازدید تازه‌ای در این فایل نیست.",
-    importHistoryPartial: "{count} مورد وارد شد، اما {leftOut} بازدید قدیمی‌تر کنار گذاشته شد: از بازه یا تعداد بازدیدهایی که Unsloth نگه می‌دارد فراترند.",
+    importHistoryPartial: "{count} مورد وارد شد، اما {leftOut} بازدید قدیمی‌تر کنار گذاشته شد: از بازه یا تعداد بازدیدهایی که JrupertBAC نگه می‌دارد فراترند.",
     importHistoryFailed: "این فایل خوانده نشد. یک فایل History.json خروجی‌گرفته از Safari یا Google Takeout انتخاب کنید.",
     downloadSiteAllow: "همیشه اجازه بده",
     downloadSiteAllowAll: "اجازه به برنامه‌ها هم",
@@ -465,7 +465,7 @@ export const fa = {
     annotationScreenshotsNever: "هرگز پیوست نشود",
     clearDataSetting: "پاک کردن داده‌های مرور",
     clearDataSettingDescription:
-      "پاک کردن سابقهٔ مرور، سابقهٔ دانلود و صفحه‌های کش‌شده. صفحه‌ها کوکی‌ها و داده‌های سایت را فقط تا بارگذاری مجدد Unsloth نگه می‌دارند.",
+      "پاک کردن سابقهٔ مرور، سابقهٔ دانلود و صفحه‌های کش‌شده. صفحه‌ها کوکی‌ها و داده‌های سایت را فقط تا بارگذاری مجدد JrupertBAC نگه می‌دارند.",
     manage: "مدیریت",
     fullView: {
       enter: "ورود به نمای کامل",
@@ -561,7 +561,7 @@ export const fa = {
       openFailed: "باز کردن {name} انجام نشد.",
       wrap: "شکستن خطوط",
       reactNeedsNode:
-        "پیش‌نمایش‌های React به Node.js نسخهٔ 20.19 یا جدیدتر نیاز دارند. اگر نصب نیست آن را نصب کنید، سپس راه‌اندازی Unsloth را دوباره اجرا کنید.",
+        "پیش‌نمایش‌های React به Node.js نسخهٔ 20.19 یا جدیدتر نیاز دارند. اگر نصب نیست آن را نصب کنید، سپس راه‌اندازی JrupertBAC را دوباره اجرا کنید.",
       reactFailed:
         "آماده‌سازی این پیش‌نمایش ممکن نشد. برای تلاش دوباره، آن را دوباره اجرا کنید.",
     },
@@ -670,7 +670,7 @@ export const fa = {
         "{host} از بازدیدکنندگان می‌خواهد ثابت کنند انسان هستند، که نمای درون‌برنامه‌ای اینجا قادر به انجام آن نیست. به‌جای آن، صفحه را در مرورگر خود باز کنید.",
       botCheckDescriptionWeb:
         "{host} از بازدیدکنندگان می‌خواهد ثابت کنند انسان هستند، که نمای درون‌برنامه‌ای اینجا قادر به انجام آن نیست. صفحه را در مرورگر خود، یا در {app} که می‌تواند آن را باز کند، باز کنید.",
-      desktopApp: "Unsloth Desktop",
+      desktopApp: "JrupertBAC Desktop",
       resubmit:
         "این صفحه از یک فرم آمده است. بارگذاری دوبارهٔ آن فرم را دوباره ارسال می‌کند و ممکن است کاری را که انجام داده تکرار کند.",
       upload:
@@ -693,7 +693,7 @@ export const fa = {
       blockedLocal:
         "این نشانی محلی اینجا باز نمی‌شود. برای باز کردن، آن را در نوار نشانی تایپ کنید.",
       studioAddress:
-        "این نشانی خود Unsloth است، بنابراین در پنل مرورگر باز نمی‌شود.",
+        "این نشانی خود JrupertBAC است، بنابراین در پنل مرورگر باز نمی‌شود.",
       clearDataSettingDescription:
         "پاک کردن سابقهٔ مرور، سابقهٔ دانلود، صفحه‌های کش‌شده و کوکی‌ها و داده‌هایی که صفحه‌ها نگه می‌دارند؛ این کار شما را از حساب سایت‌ها خارج می‌کند.",
       clearDataDescription:
@@ -728,15 +728,15 @@ export const fa = {
       anyApp: "استفاده از رایانه",
       anyAppDescription: "به مدل‌ها اجازه می‌دهد صفحه را ببینند و <b>ماوس و صفحه‌کلید</b> را کنترل کنند. گفتگوها پیش از شروع، پیش از استفاده از برنامهٔ جدید و پیش از هر کار پرخطر اجازه می‌گیرند. نماگرفت‌ها برای مدلی که با آن گفتگو می‌کنید فرستاده می‌شوند.",
       browser: "مرورگر",
-      desktopOnlyDescription: "استفاده از رایانه در برنامهٔ دسکتاپ Unsloth کار می‌کند. برای روشن کردن آن، این تنظیمات را آنجا باز کنید.",
-      browserDescription: "به مدل‌ها اجازه می‌دهد صفحه‌ها را در پنل مرورگر Unsloth باز کنند، آن‌ها را بخوانند و به‌جای شما کلیک و تایپ کنند.",
+      desktopOnlyDescription: "استفاده از رایانه در برنامهٔ دسکتاپ JrupertBAC کار می‌کند. برای روشن کردن آن، این تنظیمات را آنجا باز کنید.",
+      browserDescription: "به مدل‌ها اجازه می‌دهد صفحه‌ها را در پنل مرورگر JrupertBAC باز کنند، آن‌ها را بخوانند و به‌جای شما کلیک و تایپ کنند.",
       screen: "دیدن صفحه",
       screenDescription: "macOS این مجوز را در \"Screen & System Audio Recording\" می‌خواهد.",
       input: "استفاده از ماوس و صفحه‌کلید",
       inputDescription: "macOS این مجوز را در \"Accessibility\" می‌خواهد.",
       allowed: "مجاز",
       allow: "اجازه بده",
-      restartNote: "پس از اجازه دادن به هر دو در System Settings، Unsloth را دوباره راه‌اندازی کنید.",
+      restartNote: "پس از اجازه دادن به هر دو در System Settings، JrupertBAC را دوباره راه‌اندازی کنید.",
       coordinates: "شیوهٔ اشارهٔ مدل",
       coordinatesDescription: "حالت خودکار بر اساس خانوادهٔ مدل انتخاب می‌کند. اگر کلیک‌ها در جای نادرست می‌نشینند، آن را تغییر دهید.",
       coordinatesAuto: "خودکار",
@@ -765,7 +765,7 @@ export const fa = {
     },
   },
   managedEngines: {
-    strataFullInstall: "Strata به نصب کامل Unsloth نیاز دارد.",
+    strataFullInstall: "Strata به نصب کامل JrupertBAC نیاز دارد.",
     useLlamaCpp: "استفاده از llama.cpp",
     gpu: "GPUها",
     gpuHelp: "GPUهای مورد استفاده را انتخاب کنید.",
@@ -808,7 +808,7 @@ export const fa = {
     strataParallelHelp: "تعداد درخواست‌هایی که Strata هم‌زمان پاسخ می‌دهد. حالت خودکار آن را با GPU تنظیم می‌کند. برخی مدل‌ها هر بار فقط به یک درخواست پاسخ می‌دهند.",
     default: "پیش‌فرض",
     installRequired: "نیاز به نصب",
-    ownerRequired: "از مالک Unsloth بخواهید این موتور را نصب کند.",
+    ownerRequired: "از مالک JrupertBAC بخواهید این موتور را نصب کند.",
     cancelInstall: "لغو نصب",
     installed: "{version} نصب شده است",
     repair: "تعمیر",
@@ -822,9 +822,9 @@ export const fa = {
     confirm: "{engine} {version} نصب شود؟ ممکن است چندین GB دانلود شود.",
     confirmSized: "{engine} {version} نصب شود؟ حدود {size} دانلود لازم است.",
     wslSetup:
-      "در Windows، {engine} در یک محیط خصوصی WSL2 اجرا می‌شود که Unsloth راه‌اندازی می‌کند. یک درخواست مجوز مدیر سیستم و احتمالاً یک راه‌اندازی مجدد خواهید داشت.",
+      "در Windows، {engine} در یک محیط خصوصی WSL2 اجرا می‌شود که JrupertBAC راه‌اندازی می‌کند. یک درخواست مجوز مدیر سیستم و احتمالاً یک راه‌اندازی مجدد خواهید داشت.",
     wslReady:
-      "در Windows، {engine} درون محیط خصوصی WSL2 متعلق به Unsloth اجرا می‌شود.",
+      "در Windows، {engine} درون محیط خصوصی WSL2 متعلق به JrupertBAC اجرا می‌شود.",
     wslRestart:
       "برای تکمیل فعال‌سازی WSL2، Windows را دوباره راه‌اندازی کنید، سپس دوباره روی «نصب» کلیک کنید.",
     background: "در پس‌زمینه نصب می‌شود.",
@@ -848,11 +848,11 @@ export const fa = {
     copied: "فرمان کپی شد",
     copyFailed: "کپی فرمان ممکن نشد",
     copiedRunIt:
-      "فرمان کپی شد. آن را در ترمینال رایانه‌ای که Unsloth را اجرا می‌کند اجرا کنید، سپس به «بالا» بروید.",
+      "فرمان کپی شد. آن را در ترمینال رایانه‌ای که JrupertBAC را اجرا می‌کند اجرا کنید، سپس به «بالا» بروید.",
     ownerOnly:
-      "فقط مالک می‌تواند آن را از رایانه‌ای که Unsloth را اجرا می‌کند نصب کند.",
+      "فقط مالک می‌تواند آن را از رایانه‌ای که JrupertBAC را اجرا می‌کند نصب کند.",
     running:
-      "در حال راه‌اندازی. درخواست گذرواژه یا مجوز مدیر سیستم را در رایانه‌ای که Unsloth را اجرا می‌کند تأیید کنید…",
+      "در حال راه‌اندازی. درخواست گذرواژه یا مجوز مدیر سیستم را در رایانه‌ای که JrupertBAC را اجرا می‌کند تأیید کنید…",
     succeeded: "سندباکس سیستم‌عامل آماده است. سندباکس «بالا» فعال است.",
     stillUnavailable:
       "راه‌اندازی تمام شد، اما سندباکس سیستم‌عامل هنوز از بررسی خود عبور نمی‌کند.",
@@ -1057,7 +1057,7 @@ export const fa = {
     hideFromSidebar: "پنهان کردن از نوار کناری",
     christmasTitle: "تعطیلات خوش",
     winterTitle: "بگذار برف ببارد",
-    christmasDescription: "Unsloth برای تعطیلات آراسته شده است.",
+    christmasDescription: "JrupertBAC برای تعطیلات آراسته شده است.",
     winterDescription: "ظاهری آرام و زمستانی برای ماه‌های سرد.",
     globeHint: "برای تکان دادن گوی برفی روی آن کلیک کنید",
     chooseTheme: "انتخاب پوستهٔ تعطیلات",
@@ -1119,7 +1119,7 @@ export const fa = {
   picker: {
     unifiedTightFit: "جای تنگ",
     unifiedTightFitHint:
-      "ممکن است با زمینهٔ کوتاه‌تر بارگذاری شود یا روی این Mac کندتر اجرا شود.",
+      "ممکن است با زمینهٔ کوتاه‌تر بارگذاری شود یا روی این رایانه کندتر اجرا شود.",
     residentToRun: "برای اجرا",
     residentToRunHint: "حافظه GPU که بررسی بارگذاری هنگام اجرا لازم دارد",
     onDevice: "روی دستگاه",
@@ -1196,7 +1196,7 @@ export const fa = {
       troubleshooting: "عیب‌یابی",
       systemStatus: "وضعیت سیستم",
       sendFeedback: "ارسال بازخورد",
-      about: "دربارهٔ Unsloth",
+      about: "دربارهٔ JrupertBAC",
     },
     find: {
       label: "یافتن در صفحه",
@@ -1217,7 +1217,7 @@ export const fa = {
     alpha: "آلفا",
     beta: "بتا",
     brand: "unsloth",
-    product: "Unsloth",
+    product: "JrupertBAC",
     accountMenu: "منوی حساب {name}",
     updateAvailable: "به‌روزرسانی در دسترس است",
     resize: {
@@ -1226,7 +1226,7 @@ export const fa = {
       drag: "برای تغییر اندازه بکشید",
     },
     aria: {
-      home: "صفحهٔ اصلی Unsloth",
+      home: "صفحهٔ اصلی JrupertBAC",
       closeSidebar: "بستن نوار کناری",
       openSidebar: "باز کردن نوار کناری",
       resizeSidebar: "تغییر اندازه یا جمع کردن نوار کناری",
@@ -1598,7 +1598,7 @@ export const fa = {
       signInNameSave: "ذخیرهٔ نام",
       title: "حساب‌ها",
       description:
-        "حساب‌های خصوصی Unsloth ایجاد کنید. کاربران جدید با یک کد راه‌اندازی یک‌بارمصرف وارد می‌شوند و گذرواژه‌ای انتخاب می‌کنند.",
+        "حساب‌های خصوصی JrupertBAC ایجاد کنید. کاربران جدید با یک کد راه‌اندازی یک‌بارمصرف وارد می‌شوند و گذرواژه‌ای انتخاب می‌کنند.",
       username: "نام کاربری",
       create: "ایجاد حساب",
       createDescription:
@@ -1658,7 +1658,7 @@ export const fa = {
     title: "تنظیمات",
     dialog: {
       title: "تنظیمات",
-      description: "ترجیحات Unsloth خود را مدیریت کنید.",
+      description: "ترجیحات JrupertBAC خود را مدیریت کنید.",
       closeAriaLabel: "بستن تنظیمات",
       searchPlaceholder: "جستجوی تنظیمات…",
       searchNoResults: "تنظیماتی یافت نشد.",
@@ -1780,7 +1780,7 @@ export const fa = {
       showGeneratedMediaDescription:
         "تصاویر، ویدیوها و صداهای صفحه‌های «تصاویر»، «ویدیو» و «صدا».",
       showFineTunesDescription:
-        "مدل‌هایی که در Unsloth آموزش داده‌اید یا از آن‌ها خروجی گرفته‌اید.",
+        "مدل‌هایی که در JrupertBAC آموزش داده‌اید یا از آن‌ها خروجی گرفته‌اید.",
       deletingSection: "حذف",
       confirmDelete: "تأیید پیش از حذف",
       confirmDeleteDescription:
@@ -1806,14 +1806,14 @@ export const fa = {
       storageError: "خواندن فضای ذخیره‌سازی کتابخانه ممکن نشد.",
       locationsSection: "فایل‌ها روی دیسک",
       locationsDescription:
-        "محلی که Unsloth هر نوع فایل را در آن نگه می‌دارد. پوشه‌های کتابخانه برچسب‌هایی درون Unsloth هستند، نه پوشه‌هایی روی دیسک. مدل‌های تنظیم دقیق‌شده و خروجی‌ها در جای خود می‌مانند، زیرا آموزش و گفتگوها از طریق مسیر به آن‌ها ارجاع می‌دهند.",
+        "محلی که JrupertBAC هر نوع فایل را در آن نگه می‌دارد. پوشه‌های کتابخانه برچسب‌هایی درون JrupertBAC هستند، نه پوشه‌هایی روی دیسک. مدل‌های تنظیم دقیق‌شده و خروجی‌ها در جای خود می‌مانند، زیرا آموزش و گفتگوها از طریق مسیر به آن‌ها ارجاع می‌دهند.",
       locationUploads: "آپلودهای کتابخانه",
       locationExports: "خروجی‌ها",
       revealFailed: "باز کردن مدیر فایل ممکن نشد",
       locationReset: "بازنشانی",
       locationMoveTitle: "انتقال {name} به پوشهٔ جدید",
       locationMoveDescription:
-        "هر پوشه‌ای را انتخاب کنید. اگر از قبل فایل داشته باشد، Unsloth پوشهٔ خودش را درون آن می‌سازد. همهٔ موارد موجود در اینجا نیز منتقل می‌شوند.",
+        "هر پوشه‌ای را انتخاب کنید. اگر از قبل فایل داشته باشد، JrupertBAC پوشهٔ خودش را درون آن می‌سازد. همهٔ موارد موجود در اینجا نیز منتقل می‌شوند.",
       locationMoveAction: "انتقال به اینجا",
       locationMoving: "در حال انتقال {name}…",
       locationMoved: "{name} منتقل شد",
@@ -1846,10 +1846,10 @@ export const fa = {
     importExport: {
       title: "وارد کردن و خروجی گرفتن",
       description:
-        "گفتگوها و پروژه‌ها را از برنامه‌های دیگر به Unsloth بیاورید و از محتوای خود خروجی بگیرید تا هرجا خواستید از آن استفاده کنید.",
+        "گفتگوها و پروژه‌ها را از برنامه‌های دیگر به JrupertBAC بیاورید و از محتوای خود خروجی بگیرید تا هرجا خواستید از آن استفاده کنید.",
       syncSection: "همگام‌سازی خودکار",
       keepInSync: "همگام نگه‌داشتن محتوای واردشده",
-      syncOn: "برنامه‌های مبدأ را هر {minutes} دقیقه و هنگام شروع Unsloth بررسی می‌کند.",
+      syncOn: "برنامه‌های مبدأ را هر {minutes} دقیقه و هنگام شروع JrupertBAC بررسی می‌کند.",
       syncPaused: "همگام‌سازی موقتاً متوقف شده است. انتخاب‌های شما ذخیره شده‌اند.",
       syncSaveFailed: "تغییر تنظیم همگام‌سازی خودکار ممکن نبود.",
       contentToSync: "محتوا برای همگام‌سازی",
@@ -1869,7 +1869,7 @@ export const fa = {
       chatCountOne: "۱ گفتگو",
       nothingFound: "هیچ گفتگویی از {source} پیدا نشد.",
       saveSelection: "ذخیره",
-      unslothRow: "نصب دیگری از Unsloth",
+      unslothRow: "نصب دیگری از JrupertBAC",
       otherApps: "سایر برنامه‌ها",
       selectTitle: "مواردی را که می‌خواهید وارد کنید انتخاب کنید",
       selectDescription:
@@ -1877,24 +1877,24 @@ export const fa = {
       toolsSetup: "ابزارها و پیکربندی",
       mcpServersShort: "سرورهای MCP",
       instructions: "دستورالعمل‌ها",
-      instructionsDetail: "افزودن {path} به حافظهٔ Unsloth",
-      instructionsAlready: "از قبل در حافظهٔ Unsloth است",
+      instructionsDetail: "افزودن {path} به حافظهٔ JrupertBAC",
+      instructionsAlready: "از قبل در حافظهٔ JrupertBAC است",
       instructionsInfo:
-        "دستورالعمل‌ها به حافظهٔ شما در «تنظیمات > شخصی‌سازی» اضافه می‌شوند و Unsloth در هر گفتگو آن‌ها را می‌خواند. از همان‌جا می‌توانید آن‌ها را ویرایش یا حذف کنید.",
+        "دستورالعمل‌ها به حافظهٔ شما در «تنظیمات > شخصی‌سازی» اضافه می‌شوند و JrupertBAC در هر گفتگو آن‌ها را می‌خواند. از همان‌جا می‌توانید آن‌ها را ویرایش یا حذف کنید.",
       mcpServers: "سرورهای MCP ({count})",
       mcpServersInfo:
-        "سرورها به‌صورت غیرفعال به فهرست سرورهای MCP در Unsloth افزوده می‌شوند. هر سرور فقط پس از فعال‌سازی اجرا می‌شود.",
+        "سرورها به‌صورت غیرفعال به فهرست سرورهای MCP در JrupertBAC افزوده می‌شوند. هر سرور فقط پس از فعال‌سازی اجرا می‌شود.",
       mcpAlready: "از قبل اضافه شده است",
       projects: "پروژه‌ها ({count})",
       projectsDetail: "از پوشه‌های فعلی پروژه‌ها استفاده کنید",
       projectsInfo:
-        "هر پوشه‌ای که در گفتگوها استفاده کرده‌اید به یک پروژه در Unsloth تبدیل می‌شود. پروژه‌های انتخاب‌نشده در همگام‌سازی خودکار هم لحاظ نمی‌شوند.",
+        "هر پوشه‌ای که در گفتگوها استفاده کرده‌اید به یک پروژه در JrupertBAC تبدیل می‌شود. پروژه‌های انتخاب‌نشده در همگام‌سازی خودکار هم لحاظ نمی‌شوند.",
       chatSessions: "جلسه‌های گفتگو ({count})",
       chatSessionsDetail: "گفتگوهای پروژه‌های انتخاب‌شده",
       chatSessionsRecents: "گفتگوهای اخیر به بخش «اخیر» اضافه می‌شوند",
       chatSessionsInfo:
         "شامل پیام‌ها، فراخوانی ابزارها و نتایج آن‌ها و تصاویر جای‌گذاری‌شده است. با وارد کردن دوباره، فقط محتوای تازه اضافه می‌شود.",
-      importToUnsloth: "وارد کردن به Unsloth",
+      importToUnsloth: "وارد کردن به JrupertBAC",
       setupImported: "پیکربندی از {source} وارد شد.",
       addedInstructions: "دستورالعمل‌ها به حافظه اضافه شدند.",
       addedMcpServer: "۱ سرور MCP به‌صورت غیرفعال اضافه شد.",
@@ -1922,7 +1922,7 @@ export const fa = {
       exportChooseDescription: "پروژه‌ها، گفتگوهای بایگانی‌شده، بازهٔ زمانی و قالب را انتخاب کنید.",
       exportTitle: "مواردی را که می‌خواهید از آن‌ها خروجی بگیرید انتخاب کنید",
       exportDescription:
-        "انتخاب کنید چه چیزی در فایل دانلودی باشد. هیچ چیز در Unsloth تغییر نمی‌کند.",
+        "انتخاب کنید چه چیزی در فایل دانلودی باشد. هیچ چیز در JrupertBAC تغییر نمی‌کند.",
       exportProjectsDetail: "پروژه‌ها و گفتگوهای خارج از پروژه‌ها",
       exportArchived: "گفتگوهای بایگانی‌شده ({count})",
       exportArchivedDetail: "گفتگوهایی را که بایگانی کرده‌اید اضافه کنید",
@@ -2037,7 +2037,7 @@ export const fa = {
         },
         logOut: {
           label: "خروج",
-          description: "خروج از حساب Unsloth",
+          description: "خروج از حساب JrupertBAC",
         },
         approveToolRequest: {
           label: "تأیید درخواست",
@@ -2265,14 +2265,14 @@ export const fa = {
       osIsolation: "سندباکس سیستم‌عامل ({backend})",
       softwareSafeguards: "محافظ‌های نرم‌افزاری",
       noReason:
-        "هنوز هیچ سندباکس سیستم‌عاملی اینجا کار نمی‌کند، بنابراین Unsloth به‌جای آن هر فراخوانی را بررسی می‌کند.",
+        "هنوز هیچ سندباکس سیستم‌عاملی اینجا کار نمی‌کند، بنابراین JrupertBAC به‌جای آن هر فراخوانی را بررسی می‌کند.",
       runsInCmd:
         "در cmd.exe اجرا می‌شود، زیرا Git Bash نمی‌تواند در سندباکس Windows شروع به کار کند.",
       loadError: "بارگذاری وضعیت سندباکس ناموفق بود",
       saveError: "ذخیرهٔ تنظیم سندباکس ناموفق بود",
       prepareError: "آماده‌سازی این رایانه ناموفق بود",
       unsupported:
-        "این سرور Unsloth هنوز وضعیت سندباکس را گزارش نمی‌کند. برای مدیریت آن در اینجا، Unsloth را به‌روزرسانی کنید.",
+        "این سرور JrupertBAC هنوز وضعیت سندباکس را گزارش نمی‌کند. برای مدیریت آن در اینجا، JrupertBAC را به‌روزرسانی کنید.",
       windowsSection: "سندباکس Windows (پیش‌نمایش)",
       windowsDescription:
         "سندباکس MXC از Microsoft. از کانتینر داخلی Windows استفاده می‌کند، یا در نسخه‌هایی از Windows که آن را ندارند، از یک جایگزین.",
@@ -2285,11 +2285,11 @@ export const fa = {
         "برای نسخه‌هایی از Windows که کانتینر داخلی ندارند. در این حالت Python و ترمینال فقط می‌توانند فایل‌های پوشهٔ گفتگو را تغییر دهند.",
       optInNotNeeded: "در این رایانه لازم نیست، زیرا کانتینر داخلی کار می‌کند.",
       disclosure:
-        "جایگزین به یک مرحلهٔ یک‌باره با مجوز مدیر سیستم، «آماده‌سازی این رایانه»، نیاز دارد که باید پس از هر راه‌اندازی مجدد تکرار شود. هنگام اجرای یک ابزار، Unsloth به آن دسترسی موقت به پوشه‌های مورد نیازش می‌دهد. MXC هنوز یک پیش‌نمایش است، نه یک مرز امنیتی.",
+        "جایگزین به یک مرحلهٔ یک‌باره با مجوز مدیر سیستم، «آماده‌سازی این رایانه»، نیاز دارد که باید پس از هر راه‌اندازی مجدد تکرار شود. هنگام اجرای یک ابزار، JrupertBAC به آن دسترسی موقت به پوشه‌های مورد نیازش می‌دهد. MXC هنوز یک پیش‌نمایش است، نه یک مرز امنیتی.",
       lockedDacl: "تنظیم‌شده توسط UNSLOTH_MXC_ALLOW_DACL_FALLBACK",
       grantsLabel: "شروع سریع‌تر ابزارها",
       grantsDescription:
-        "دسترسی فقط‌خواندنی به پوشه‌های محیط اجرای خود Unsloth را بین فراخوانی‌ها حفظ می‌کند. وقتی خاموش باشد، هر فراخوانی چند ثانیه کندتر شروع می‌شود.",
+        "دسترسی فقط‌خواندنی به پوشه‌های محیط اجرای خود JrupertBAC را بین فراخوانی‌ها حفظ می‌کند. وقتی خاموش باشد، هر فراخوانی چند ثانیه کندتر شروع می‌شود.",
       lockedGrants: "تنظیم‌شده توسط UNSLOTH_MXC_PERSISTENT_READ_GRANTS",
       memoryLabel: "محدودیت حافظه",
       memoryDescription:
@@ -2313,7 +2313,7 @@ export const fa = {
       prepFailed: "آماده‌سازی ناموفق بود.",
       setupLabel: "سندباکس سیستم‌عامل",
       setupCommandHint:
-        "این را روی رایانه‌ای که Unsloth را اجرا می‌کند اجرا کنید:",
+        "این را روی رایانه‌ای که JrupertBAC را اجرا می‌کند اجرا کنید:",
       macosBuiltIn:
         "macOS یک سندباکس داخلی دارد، بنابراین چیزی برای نصب وجود ندارد.",
       setupKeywords:
@@ -2345,13 +2345,13 @@ export const fa = {
       levelHigh: "بالا",
       levelLow: "پایین",
       levelHighShort: "جداسازی سیستم‌عامل را به Python و Terminal اضافه می‌کند",
-      editorMcpWarning: "{name} MCP کد را با مجوزهای برنامه، خارج از سندباکس Unsloth اجرا می‌کند، حتی وقتی سطح سندباکس بالا است. این کد می‌تواند به فایل‌های خارج از پروژه دسترسی داشته باشد.",
+      editorMcpWarning: "{name} MCP کد را با مجوزهای برنامه، خارج از سندباکس JrupertBAC اجرا می‌کند، حتی وقتی سطح سندباکس بالا است. این کد می‌تواند به فایل‌های خارج از پروژه دسترسی داشته باشد.",
       levelLowShort: "فقط نرم‌افزاری. کد پرخطر ابتدا اجازه می‌گیرد",
       levelFullAccessNote:
         "دسترسی کامل سندباکس را خاموش می‌کند. وقتی سطح دیگری را انتخاب کنید، این تنظیم دوباره اعمال می‌شود.",
       learnMore: "بیشتر بدانید",
       managedNote:
-        "مالک این سرور Unsloth سندباکس سیستم‌عامل را راه‌اندازی می‌کند.",
+        "مالک این سرور JrupertBAC سندباکس سیستم‌عامل را راه‌اندازی می‌کند.",
       trustedFoldersTitle: "پوشه‌های مورد اعتماد",
       trustedFoldersLabel: "اجرا بدون پرسیدن",
       trustedFoldersDescription: "Python و ترمینال می‌توانند فایل‌های این پوشه‌ها را بدون درخواست تأیید بخوانند و اجرا کنند، فقط در گفتگوهای خودتان. نوشتن در آن‌ها همچنان تأیید می‌خواهد. هر پوشه در یک خط.",
@@ -2363,7 +2363,7 @@ export const fa = {
       trustedFoldersInvalidPathError: "پوشه‌هایی که مسیر آن‌ها شامل شکست خط یا فاصله در ابتدا یا انتها است قابل افزودن نیستند.",
     },
     debugging: {
-      description: "گزارش‌های Unsloth را بدون خروج از برنامه بخوانید.",
+      description: "گزارش‌های JrupertBAC را بدون خروج از برنامه بخوانید.",
       logSection: "فایل گزارش",
       source: "فایل گزارش",
       sourceHint:
@@ -2413,9 +2413,9 @@ export const fa = {
       openLogsFolderFailed: "باز کردن پوشهٔ گزارش‌ها ممکن نشد.",
       exportFailed: "دانلود گزارش‌ها ممکن نشد.",
       exportTooOld:
-        "بک‌اند Unsloth در حال اجرا برای خروجی گرفتن از گزارش‌ها بیش از حد قدیمی است. آن بک‌اند را به‌روزرسانی و دوباره راه‌اندازی کنید.",
+        "بک‌اند JrupertBAC در حال اجرا برای خروجی گرفتن از گزارش‌ها بیش از حد قدیمی است. آن بک‌اند را به‌روزرسانی و دوباره راه‌اندازی کنید.",
       exportForbidden:
-        "دانلود همهٔ گزارش‌ها به یک نشست واردشدهٔ Unsloth نیاز دارد. کلید API کافی نیست.",
+        "دانلود همهٔ گزارش‌ها به یک نشست واردشدهٔ JrupertBAC نیاز دارد. کلید API کافی نیست.",
       keywords:
         "اشکال‌زدایی گزارش خطا خطاها کرش ردیابی پشته عیب‌یابی تشخیص ناموفق debug log logs error crash traceback",
     },
@@ -2425,15 +2425,15 @@ export const fa = {
       dictation: {
         audioUploadTitle: "دیکته با یک ضبط",
         audioUploadDescription:
-          "مرورگر شما برای ضبط مستقیم در Unsloth به اتصال امن (HTTPS) نیاز دارد. در این اتصال HTTP، از ضبط‌کنندهٔ تلفن خود استفاده کنید یا یک ضبط ذخیره‌شده را انتخاب کنید. سرور Unsloth شما صدا را رونویسی می‌کند و متن را به پیام شما اضافه می‌کند.",
+          "مرورگر شما برای ضبط مستقیم در JrupertBAC به اتصال امن (HTTPS) نیاز دارد. در این اتصال HTTP، از ضبط‌کنندهٔ تلفن خود استفاده کنید یا یک ضبط ذخیره‌شده را انتخاب کنید. سرور JrupertBAC شما صدا را رونویسی می‌کند و متن را به پیام شما اضافه می‌کند.",
         audioUploadChooseFile: "انتخاب ضبط",
         audioUploadRecord: "ضبط صدا",
         audioUploadIphoneHint:
           "در iPhone، یک ضبط را از Voice Memos یا برنامهٔ ضبط دیگری ذخیره کنید، سپس آن را اینجا انتخاب کنید.",
         audioUploadServerModelNote:
-          "این ضبط از مدل محلی نشان‌داده‌شده در بالا روی سرور Unsloth استفاده می‌کند، حتی اگر دیکتهٔ عادی از موتور دیگری استفاده کند.",
+          "این ضبط از مدل محلی نشان‌داده‌شده در بالا روی سرور JrupertBAC استفاده می‌کند، حتی اگر دیکتهٔ عادی از موتور دیگری استفاده کند.",
         audioUploadAutomatic: "خودکار",
-        audioUploadModelReady: "آماده روی این سرور Unsloth",
+        audioUploadModelReady: "آماده روی این سرور JrupertBAC",
         audioUploadRetryTitle: "رونویسی {file} ممکن نشد",
         audioUploadRetry: "تلاش دوباره برای رونویسی",
         audioUploadChooseModel:
@@ -2537,7 +2537,7 @@ export const fa = {
           "برای نمایش نام دستگاه‌ها به میکروفون دسترسی بدهید",
         allowMicrophone: "اجازه به میکروفون",
         micAccessBlocked:
-          "دسترسی به میکروفون مسدود شد. دسترسی به میکروفون را برای این صفحهٔ Unsloth مجاز کنید و دوباره امتحان کنید.",
+          "دسترسی به میکروفون مسدود شد. دسترسی به میکروفون را برای این صفحهٔ JrupertBAC مجاز کنید و دوباره امتحان کنید.",
         micAccessBlockedDesktop:
           "دسترسی به میکروفون مسدود شد. دوباره امتحان کنید و «اجازه» را انتخاب کنید، یا میکروفون را در تنظیمات حریم خصوصی سیستم فعال کنید.",
         micAccessUnsupported:
@@ -2614,7 +2614,7 @@ export const fa = {
         engineStudioDescription:
           "با مدلی که در صدا › تبدیل متن به گفتار بارگذاری شده صحبت می‌کند",
         engineSystem: "صداهای سیستم",
-        engineStudio: "مدل Unsloth",
+        engineStudio: "مدل JrupertBAC",
         engineCustom: "نقطهٔ پایانی سفارشی",
         engineCustomDescription:
           "یک سرور TTS سازگار با OpenAI از اتصال‌های شما (مثلاً Kokoro)",
@@ -2655,7 +2655,7 @@ export const fa = {
     },
     general: {
       title: "عمومی",
-      description: "ترجیحات سراسری Unsloth.",
+      description: "ترجیحات سراسری JrupertBAC.",
       account: "حساب",
       huggingFaceToken: "توکن Hugging Face",
       huggingFaceTokenDescription:
@@ -2666,7 +2666,7 @@ export const fa = {
       checkingToken: "در حال بررسی توکن...",
       tokenValidated: "توکن تأیید شد",
       password: "گذرواژه",
-      passwordDescription: "گذرواژهٔ این حساب Unsloth را تغییر دهید.",
+      passwordDescription: "گذرواژهٔ این حساب JrupertBAC را تغییر دهید.",
       passwordDialog: {
         trigger: "تغییر گذرواژه",
         title: "تغییر گذرواژه",
@@ -2675,7 +2675,7 @@ export const fa = {
         setTrigger: "تنظیم گذرواژهٔ راه دور",
         setTitle: "تنظیم گذرواژهٔ راه دور",
         setDescription:
-          "گذرواژه‌ای را انتخاب کنید که مرورگرهای راه دور با آن به‌عنوان unsloth وارد می‌شوند (دست‌کم {minLength} نویسه). برنامهٔ Unsloth Desktop همچنان به‌طور خودکار وارد می‌شود.",
+          "گذرواژه‌ای را انتخاب کنید که مرورگرهای راه دور با آن به‌عنوان unsloth وارد می‌شوند (دست‌کم {minLength} نویسه). برنامهٔ JrupertBAC Desktop همچنان به‌طور خودکار وارد می‌شود.",
         setSubmit: "تنظیم گذرواژه",
         setting: "در حال تنظیم...",
         setDone: "گذرواژه تنظیم شد.",
@@ -2698,7 +2698,7 @@ export const fa = {
       mlWarmup: {
         sectionTitle: "کارایی هنگام راه‌اندازی",
         description: "قابلیت‌های انتخاب‌شده را برای استفادهٔ اولیهٔ سریع‌تر آماده کنید. همهٔ گزینه‌ها به‌طور پیش‌فرض خاموش هستند. گزینه‌ها ممکن است وابستگی‌های مشترک را بارگذاری کنند و در حالت بیکار RAM بیشتری مصرف کنند.",
-        restartRequired: "تغییرات پس از راه‌اندازی مجدد Unsloth اعمال می‌شوند.",
+        restartRequired: "تغییرات پس از راه‌اندازی مجدد JrupertBAC اعمال می‌شوند.",
         hardwareLabel: "شناسایی سخت‌افزار",
         hardwareDescription: "GPUها را شناسایی و PyTorch را آماده کنید.",
         textLabel: "مدل‌های متنی",
@@ -2785,27 +2785,33 @@ export const fa = {
           "کش زمینه جابه‌جایی ازسرگیری تصویر ویدیو kv cache context swap resume",
         apiOnly: "فقط مدل‌های بارگذاری‌شده با API تخلیه شوند",
         apiOnlyDescription:
-          "تخلیه در حالت بیکاری مدلی را که خودتان از Unsloth بارگذاری کرده‌اید در حافظه نگه می‌دارد و فقط مدل‌هایی را که یک درخواست API بارگذاری کرده است آزاد می‌کند.",
+          "تخلیه در حالت بیکاری مدلی را که خودتان از JrupertBAC بارگذاری کرده‌اید در حافظه نگه می‌دارد و فقط مدل‌هایی را که یک درخواست API بارگذاری کرده است آزاد می‌کند.",
       },
       modelAliases: {
         sectionTitle: "نام‌های مستعار مدل (OpenAI API)",
         description:
           "نام‌های کوتاهی که کلاینت‌های API می‌توانند به‌جای نام کامل مدل استفاده کنند.",
-        namePlaceholder: "fast-chat",
+        namePlaceholder: "نام مستعار، مثلاً qwen",
         nameAriaLabel: "نام مستعار",
         modelAriaLabel: "مدلی که نام مستعار به آن اشاره دارد",
-        modelPlaceholder: "unsloth/Qwen3-4B-GGUF:Q4_K_M",
+        modelPlaceholder: "یک مدل انتخاب کنید یا شناسه را بچسبانید",
         removeAriaLabel: "حذف نام مستعار",
+        loadingModels: "در حال بارگذاری مدل‌ها…",
+        noModels: "هنوز مدلی دانلود نشده است",
+        loadedModels: "بارگذاری‌شده",
         add: "افزودن نام مستعار",
         loadError: "بارگذاری نام‌های مستعار مدل ناموفق بود.",
         saveError: "ذخیرهٔ نام‌های مستعار مدل ناموفق بود.",
         contextLength: "طول زمینه",
+        contextLengthHint: "تعداد توکن‌هایی که مدل می‌تواند نگه دارد. حالت خودکار اگر تنظیمات اجرای ذخیره‌شده‌ای برای این مدل داشته باشید از آن استفاده می‌کند؛ وگرنه JrupertBAC زمینه را متناسب با حافظه شما تنظیم می‌کند.",
         kvCacheType: "نوع کش KV",
+        kvCacheTypeHint: "دقت ذخیره حافظه نهان توجه. q8_0 یا q4_0 زمینه بیشتری را با افت کیفیت اندک در حافظه جا می‌دهند. حالت خودکار اگر تنظیمات ذخیره‌شده‌ای برای این مدل داشته باشید از آن استفاده می‌کند؛ وگرنه JrupertBAC مقدار پیش‌فرض را انتخاب می‌کند.",
         speculativeDecoding: "رمزگشایی حدسی",
-        savedSetting: "تنظیم ذخیره‌شده",
+        speculativeDecodingHint: "توکن‌ها را از پیش پیش‌نویس می‌کند تا تولید سریع‌تر شود. حالت خودکار اگر تنظیمات ذخیره‌شده‌ای برای این مدل داشته باشید از آن استفاده می‌کند؛ وگرنه JrupertBAC مقدار پیش‌فرض را انتخاب می‌کند.",
+        savedSetting: "خودکار",
         loadSettings: "تنظیمات بارگذاری",
-        loadSettingsHint:
-          "فقط برای مدل‌های GGUF. فیلدهای خالی از تنظیمات ذخیره‌شدهٔ مدل استفاده می‌کنند.",
+        fillFromSaved: "پر کردن از تنظیم ذخیره‌شده",
+        fillFromSavedLabel: "زمینه، حافظه KV و رمزگشایی گمانه‌زنانه را کپی می‌کند",
       },
       previewSharing: {
         sectionTitle: "اشتراک‌گذاری پیش‌نمایش",
@@ -2863,7 +2869,7 @@ export const fa = {
         fahrenheit: "دما به فارنهایت",
         fahrenheitDescription: "نمایش دمای CPU و GPU بر حسب °F به جای °C.",
         time: "زمان",
-        timeDescription: "قالب ساعت و منطقه زمانی برای همه زمان‌های نمایش‌داده‌شده در Unsloth.",
+        timeDescription: "قالب ساعت و منطقه زمانی برای همه زمان‌های نمایش‌داده‌شده در JrupertBAC.",
         timeZoneSystem: "پیش‌فرض سیستم",
         timeZoneSearch: "جستجوی منطقه‌های زمانی",
         timeZoneNoResults: "هیچ منطقه زمانی منطبقی وجود ندارد",
@@ -2888,17 +2894,17 @@ export const fa = {
       },
       startup: {
         sectionTitle: "راه‌اندازی",
-        launchAtLogin: "اجرای Unsloth هنگام ورود به سیستم",
+        launchAtLogin: "اجرای JrupertBAC هنگام ورود به سیستم",
         launchAtLoginDescription:
-          "Unsloth هنگام ورود شما به سیستم در پس‌زمینه شروع می‌شود و تا وقتی آن را باز کنید در نوار منو یا سینی سیستم می‌ماند.",
+          "JrupertBAC هنگام ورود شما به سیستم در پس‌زمینه شروع می‌شود و تا وقتی آن را باز کنید در نوار منو یا سینی سیستم می‌ماند.",
         closeToTray: "بستن به سینی سیستم",
         closeToTrayDescription:
-          "وقتی پنجرهٔ اصلی را می‌بندید، Unsloth و سرور آن در پس‌زمینه در حال اجرا می‌مانند.",
+          "وقتی پنجرهٔ اصلی را می‌بندید، JrupertBAC و سرور آن در پس‌زمینه در حال اجرا می‌مانند.",
         closeToTraySaveError:
           "به‌روزرسانی تنظیم «بستن به سینی سیستم» ناموفق بود.",
         menuBarIcon: "نمایش در نوار منو",
         menuBarIconDescription:
-          "نماد Unsloth در نوار منوی macOS نمایش داده می‌شود. وقتی پنهان باشد، Unsloth به‌جای آن در Dock می‌ماند، از جمله وقتی هنگام ورود به سیستم شروع می‌شود.",
+          "نماد JrupertBAC در نوار منوی macOS نمایش داده می‌شود. وقتی پنهان باشد، JrupertBAC به‌جای آن در Dock می‌ماند، از جمله وقتی هنگام ورود به سیستم شروع می‌شود.",
         menuBarIconSaveError: "به‌روزرسانی تنظیم نماد نوار منو ناموفق بود.",
         loadError: "بارگذاری تنظیم «اجرا هنگام ورود به سیستم» ناموفق بود.",
         saveError: "به‌روزرسانی تنظیم «اجرا هنگام ورود به سیستم» ناموفق بود.",
@@ -2917,7 +2923,7 @@ export const fa = {
         sectionTitle: "انرژی",
         keepAwake: "بیدار نگه داشتن رایانه",
         keepAwakeDescription:
-          "تا وقتی Unsloth در حال اجراست، از رفتن خودکار این رایانه به حالت خواب جلوگیری می‌کند. نمایشگر همچنان می‌تواند خاموش شود.",
+          "تا وقتی JrupertBAC در حال اجراست، از رفتن خودکار این رایانه به حالت خواب جلوگیری می‌کند. نمایشگر همچنان می‌تواند خاموش شود.",
         keepAwakeKeywords: "خواب تعلیق آماده‌به‌کار انرژی sleep caffeinate",
         loadError: "بارگیری تنظیم بیدار نگه داشتن رایانه ناموفق بود.",
         saveError: "به‌روزرسانی تنظیم بیدار نگه داشتن رایانه ناموفق بود.",
@@ -2927,10 +2933,10 @@ export const fa = {
         sourceDescription:
           "جایی که مرکز مدل‌ها در آن جستجو و دانلود می‌کند. اگر Hugging Face در شبکهٔ شما مسدود یا کند است، ModelScope را انتخاب کنید.",
         sourceFallback:
-          "ModelScope راه‌اندازی نشد، بنابراین از Hugging Face استفاده می‌شود. گزارش‌های Unsloth را بررسی کنید.",
+          "ModelScope راه‌اندازی نشد، بنابراین از Hugging Face استفاده می‌شود. گزارش‌های JrupertBAC را بررسی کنید.",
         autoSourceTitle: "منبع مدل به ModelScope تغییر کرد",
         autoSourceDescription:
-          "Hugging Face در منطقهٔ شما اغلب کند یا مسدود است، بنابراین Unsloth اکنون مدل‌ها را از ModelScope دانلود می‌کند.",
+          "Hugging Face در منطقهٔ شما اغلب کند یا مسدود است، بنابراین JrupertBAC اکنون مدل‌ها را از ModelScope دانلود می‌کند.",
         autoSourceAction: "باز کردن تنظیمات منبع مدل",
         sectionTitle: "مرکز مدل‌ها",
         endpoint: "نقطهٔ پایانی Hugging Face",
@@ -3056,7 +3062,7 @@ export const fa = {
         menuSubtitle: "پشتیبان جستجوی فایل",
         device: "دستگاه جاسازی",
         deviceDescription:
-          "جایی که مدل جاسازی، برای همهٔ مدل‌ها، اجرا می‌شود. GPU مجموعه‌های بزرگ اسناد را سریع‌تر نمایه‌سازی می‌کند اما تا راه‌اندازی مجدد Unsloth مقداری VRAM را در اختیار نگه می‌دارد.",
+          "جایی که مدل جاسازی، برای همهٔ مدل‌ها، اجرا می‌شود. GPU مجموعه‌های بزرگ اسناد را سریع‌تر نمایه‌سازی می‌کند اما تا راه‌اندازی مجدد JrupertBAC مقداری VRAM را در اختیار نگه می‌دارد.",
         deviceAuto: "خودکار",
         deviceCpu: "CPU",
         deviceGpu: "GPU",
@@ -3119,19 +3125,19 @@ export const fa = {
         action: "بازنشانی ترجیحات",
         confirmTitle: "همهٔ ترجیحات محلی بازنشانی شوند؟",
         confirmDescription:
-          "ترجیحاتی را که فقط به‌صورت محلی ذخیره شده‌اند پاک می‌کند و Unsloth را دوباره بارگذاری می‌کند. گفتگوها، دسترسی API و تنظیمات ذخیره‌شده در پایگاه داده حفظ می‌شوند.",
+          "ترجیحاتی را که فقط به‌صورت محلی ذخیره شده‌اند پاک می‌کند و JrupertBAC را دوباره بارگذاری می‌کند. گفتگوها، دسترسی API و تنظیمات ذخیره‌شده در پایگاه داده حفظ می‌شوند.",
         confirmAction: "بازنشانی و بارگذاری دوباره",
       },
     },
     profile: {
       title: "حساب",
-      description: "نحوهٔ نمایش نمایهٔ شما در Unsloth.",
+      description: "نحوهٔ نمایش نمایهٔ شما در JrupertBAC.",
       changePicture: "تغییر تصویر نمایه",
       uploadPhoto: "آپلود عکس",
       removePhoto: "حذف",
       pictureOptions: "گزینه‌های تصویر نمایه",
       displayName: "نام نمایشی",
-      nickname: "Unsloth شما را چه صدا کند؟",
+      nickname: "JrupertBAC شما را چه صدا کند؟",
       nicknamePlaceholder: "نام مستعار",
       nicknameSaved: "نام دلخواه ذخیره شد",
       avatarShape: "شکل آواتار",
@@ -3162,12 +3168,12 @@ export const fa = {
       stats: {
         title: "آمار شما",
         subtitle:
-          "همهٔ موارد زیر از تاریخچهٔ خود شما شمرده می‌شوند. هیچ چیزی جمع‌آوری یا به Unsloth فرستاده نمی‌شود.",
+          "همهٔ موارد زیر از تاریخچهٔ خود شما شمرده می‌شوند. هیچ چیزی جمع‌آوری یا به JrupertBAC فرستاده نمی‌شود.",
         retry: "تلاش دوباره",
         exportCsv: "خروجی CSV",
         exportError: "خروجی گرفتن از مصرف توکن شما ممکن نشد",
         privacyNote:
-          "آمار از تاریخچهٔ محلی گفتگو، مصرف API و آموزش که در نصب Unsloth شما نگهداری می‌شود محاسبه می‌شود. پرامپت‌ها، پاسخ‌ها و کلیدهای API هرگز برای آمار ذخیره نمی‌شوند. هیچ چیزی به Unsloth یا هیچ شخص ثالثی فرستاده نمی‌شود.",
+          "آمار از تاریخچهٔ محلی گفتگو، مصرف API و آموزش که در نصب JrupertBAC شما نگهداری می‌شود محاسبه می‌شود. پرامپت‌ها، پاسخ‌ها و کلیدهای API هرگز برای آمار ذخیره نمی‌شوند. هیچ چیزی به JrupertBAC یا هیچ شخص ثالثی فرستاده نمی‌شود.",
         emptyChats:
           "هنوز هیچ گفتگو یا مصرف API وجود ندارد. یک گفتگو شروع کنید یا یک درخواست API محلی احرازهویت‌شده بفرستید تا آمار شما اینجا پر شود.",
         lifetimeTokens: "کل توکن‌ها",
@@ -3199,7 +3205,7 @@ export const fa = {
         tokensIn: "توکن‌های ارسالی",
         tokensOut: "توکن‌های تولیدشده",
         totalTokens: "کل توکن‌ها",
-        studioChatTokens: "توکن‌های Unsloth Chat",
+        studioChatTokens: "توکن‌های JrupertBAC Chat",
         apiTokens: "توکن‌های API",
         cachedTokens: "توکن‌های کش‌شده",
         cachedValue: "{tokens} ({percent}% از ورودی)",
@@ -3234,7 +3240,7 @@ export const fa = {
         description: "در این فصل ردیف تعطیلات را در نوار کناری نشان می‌دهد.",
       },
       title: "ظاهر",
-      description: "نحوهٔ نمایش Unsloth روی این دستگاه.",
+      description: "نحوهٔ نمایش JrupertBAC روی این دستگاه.",
       themeFile: {
         title: "فایل پوسته",
         importLabel: "وارد کردن یک پوسته",
@@ -3262,7 +3268,7 @@ export const fa = {
         undone: "ظاهر قبلی بازگردانده شد",
         undoneWithoutBackground: "ظاهر قبلی بازگردانده شد، اما تصویر پس‌زمینه بازگردانده نشد.",
         fileTooLarge: "این فایل برای یک پوسته بیش از حد بزرگ است.",
-        fileInvalid: "این فایل یک پوسته‌ی معتبر Unsloth نیست.",
+        fileInvalid: "این فایل یک پوسته‌ی معتبر JrupertBAC نیست.",
         copyCode: "کپی یا صادر کردن پوسته‌ی سفارشی",
         copyAction: "کپی",
         copyNeedsFile: "فونت‌ها و تصویر پس‌زمینه فقط در فایل صادرشده جا می‌شوند.",
@@ -3270,10 +3276,10 @@ export const fa = {
         copied: "پوسته کپی شد. برای بازگرداندن، آن را در «وارد کردن پوسته» بچسبانید.",
         copyFailed: "پوسته کپی نشد.",
         importCode: "وارد کردن پوسته",
-        pasteDescription: "پوسته‌ای را که از Unsloth کپی شده بچسبانید یا یک فایل پوسته انتخاب کنید.",
+        pasteDescription: "پوسته‌ای را که از JrupertBAC کپی شده بچسبانید یا یک فایل پوسته انتخاب کنید.",
         pastePlaceholder: "unsloth-theme-v1:{...}",
         pasteContinue: "ادامه",
-        codeInvalid: "این پوسته‌ای کپی‌شده از Unsloth نیست.",
+        codeInvalid: "این پوسته‌ای کپی‌شده از JrupertBAC نیست.",
         change: {
           palette: "پوسته‌ی رنگی",
           colors: "رنگ‌ها و کنتراست",
@@ -3286,7 +3292,7 @@ export const fa = {
           background: "تصویر پس‌زمینه",
         },
         warning: {
-          newerVersion: "با نسخه‌ی جدیدتری از Unsloth ساخته شده است. تنظیماتی که این نسخه نمی‌شناسد نادیده گرفته شدند.",
+          newerVersion: "با نسخه‌ی جدیدتری از JrupertBAC ساخته شده است. تنظیماتی که این نسخه نمی‌شناسد نادیده گرفته شدند.",
           unknownPalette: "پوسته‌ی رنگی ناشناخته «{palette}» است؛ به‌جای آن از «استاندارد» استفاده می‌شود.",
           unknown: "تنظیم ناشناخته نادیده گرفته شد: {path}",
           invalid: "یک مقدار نامعتبر جایگزین شد: {path}",
@@ -3298,26 +3304,26 @@ export const fa = {
         sectionTitle: "رندرینگ",
         label: "رندرینگ با GPU",
         description:
-          "Unsloth با کارت گرافیک شما ترسیم می‌شود. حالت خودکار فقط جایی از آن استفاده می‌کند که کارکردش شناخته‌شده است. تغییرات پس از راه‌اندازی مجدد Unsloth اعمال می‌شوند.",
+          "JrupertBAC با کارت گرافیک شما ترسیم می‌شود. حالت خودکار فقط جایی از آن استفاده می‌کند که کارکردش شناخته‌شده است. تغییرات پس از راه‌اندازی مجدد JrupertBAC اعمال می‌شوند.",
         auto: "خودکار",
         on: "روشن",
         off: "خاموش",
         oldWebkitWarning:
-          "WebKitGTK {version} روی Wayland: رندرینگ با GPU ممکن است هنگام اجرا روی NVIDIA با مقیاس‌بندی کسری از کار بیفتد (باگ WebKit شمارهٔ 280210). در این صورت، Unsloth خودبه‌خود به رندرینگ با CPU برمی‌گردد. روی WebKitGTK 2.50.4 هیچ افزایش سرعت قابل اندازه‌گیری نداشت (در هر دو حالت 8 fps)، بنابراین گزینهٔ «روشن» اینجا توصیه نمی‌شود.",
+          "WebKitGTK {version} روی Wayland: رندرینگ با GPU ممکن است هنگام اجرا روی NVIDIA با مقیاس‌بندی کسری از کار بیفتد (باگ WebKit شمارهٔ 280210). در این صورت، JrupertBAC خودبه‌خود به رندرینگ با CPU برمی‌گردد. روی WebKitGTK 2.50.4 هیچ افزایش سرعت قابل اندازه‌گیری نداشت (در هر دو حالت 8 fps)، بنابراین گزینهٔ «روشن» اینجا توصیه نمی‌شود.",
         oldDriverWarning:
-          "درایور NVIDIA {version} روی X11: Unsloth تا وقتی درایور 590 یا جدیدتر نشده است رندرینگ با GPU را خاموش نگه می‌دارد. درایورهای قدیمی‌تر در هر فریم یک توصیف‌گر فایل نشت می‌دهند و پنجره در عرض چند دقیقه دیگر ترسیم نمی‌شود.",
+          "درایور NVIDIA {version} روی X11: JrupertBAC تا وقتی درایور 590 یا جدیدتر نشده است رندرینگ با GPU را خاموش نگه می‌دارد. درایورهای قدیمی‌تر در هر فریم یک توصیف‌گر فایل نشت می‌دهند و پنجره در عرض چند دقیقه دیگر ترسیم نمی‌شود.",
         fallbackNote:
-          "رندرینگ با GPU هنگام اجرا روی این سیستم از کار افتاد، بنابراین Unsloth از رندرینگ با CPU استفاده می‌کند.",
+          "رندرینگ با GPU هنگام اجرا روی این سیستم از کار افتاد، بنابراین JrupertBAC از رندرینگ با CPU استفاده می‌کند.",
         tryAgain: "امتحان دوبارهٔ GPU",
         envOverride:
           "با متغیر محیطی {name} تنظیم شده است. تا وقتی این متغیر حذف نشود، این تنظیم اثری ندارد.",
         macNote:
           "macOS همیشه با GPU رندر می‌کند. WebKit هیچ کلید پشتیبانی‌شده‌ای برای خاموش کردن آن ندارد.",
-        restartPending: "برای اعمال، Unsloth را دوباره راه‌اندازی کنید.",
+        restartPending: "برای اعمال، JrupertBAC را دوباره راه‌اندازی کنید.",
         restartNow: "راه‌اندازی مجدد اکنون",
         loadError: "بارگذاری تنظیم رندرینگ با GPU ممکن نشد.",
         saveError: "ذخیرهٔ تنظیم رندرینگ با GPU ممکن نشد.",
-        restartError: "راه‌اندازی مجدد Unsloth ممکن نشد.",
+        restartError: "راه‌اندازی مجدد JrupertBAC ممکن نشد.",
       },
       theme: {
         title: "سبک ظاهری",
@@ -3330,7 +3336,7 @@ export const fa = {
       palette: {
         label: "پوسته",
         description:
-          "رنگ‌هایی که در سراسر Unsloth، در حالت روشن و تیره، استفاده می‌شوند.",
+          "رنگ‌هایی که در سراسر JrupertBAC، در حالت روشن و تیره، استفاده می‌شوند.",
         standard: "استاندارد",
         moreThemes: "پوسته‌های بیشتر",
         christmas: "تعطیلات خوش",
@@ -3426,7 +3432,7 @@ export const fa = {
         uiFontSize: {
           label: "اندازهٔ قلم رابط کاربری",
           description:
-            "اندازهٔ پایهٔ مورد استفاده در رابط کاربری Unsloth را تنظیم کنید.",
+            "اندازهٔ پایهٔ مورد استفاده در رابط کاربری JrupertBAC را تنظیم کنید.",
         },
         codeFontSize: {
           label: "اندازهٔ قلم کد",
@@ -3459,7 +3465,7 @@ export const fa = {
       language: {
         title: "زبان",
         label: "زبان نمایش",
-        description: "زبانی که Unsloth از آن استفاده می‌کند.",
+        description: "زبانی که JrupertBAC از آن استفاده می‌کند.",
         autoDetect: "تشخیص خودکار",
         search: "جستجوی زبان‌ها",
         noResults: "هیچ زبان منطبقی وجود ندارد",
@@ -3491,7 +3497,7 @@ export const fa = {
     },
     resources: {
       title: "سیستم و موتور",
-      description: "سخت‌افزار و فضای ذخیره‌سازی این سرور Unsloth را پایش کنید.",
+      description: "سخت‌افزار و فضای ذخیره‌سازی این سرور JrupertBAC را پایش کنید.",
       liveUpdates: "به‌روزرسانی زنده",
       floatingWindow: "پنجرهٔ شناور",
       monitorPage: "صفحه پایش",
@@ -3503,7 +3509,7 @@ export const fa = {
       monitorWindowUnit: "دقیقه",
       showFloatingWindow: "نمایش پنجرهٔ شناور",
       showFloatingWindowDescription:
-        "مصرف CPU، RAM و GPU روی صفحه و بالای Unsloth نمایش داده شود.",
+        "مصرف CPU، RAM و GPU روی صفحه و بالای JrupertBAC نمایش داده شود.",
       liveMonitor: {
         title: "پایشگر زنده",
         apiTitle: "پایشگر API",
@@ -3518,15 +3524,15 @@ export const fa = {
         refreshRate: "نرخ تازه‌سازی",
         refreshRateDescription: "هر چند وقت یک بار مانیتور شناور، مصرف حافظه و GPU را هنگام باز بودن می‌خواند.",
         refreshEvery: "هر {seconds} ثانیه",
-        unsloth: "Unsloth",
+        unsloth: "JrupertBAC",
         otherApps: "برنامه‌های دیگر",
         otherInUse: "مصرف دیگر",
         freeLabel: "آزاد",
-        unslothApp: "برنامهٔ Unsloth",
-        unslothShare: "نمایش سهم Unsloth",
-        unslothShareDescription: "حافظه را به سهم Unsloth، سهم برنامه‌های دیگر و بخش آزاد تقسیم می‌کند.",
+        unslothApp: "برنامهٔ JrupertBAC",
+        unslothShare: "نمایش سهم JrupertBAC",
+        unslothShareDescription: "حافظه را به سهم JrupertBAC، سهم برنامه‌های دیگر و بخش آزاد تقسیم می‌کند.",
         modelBreakdown: "تفکیک بر اساس مدل",
-        modelBreakdownDescription: "سهم Unsloth در نوار حافظه را به هر مدل بارگذاری‌شده و بقیهٔ برنامه تقسیم می‌کند.",
+        modelBreakdownDescription: "سهم JrupertBAC در نوار حافظه را به هر مدل بارگذاری‌شده و بقیهٔ برنامه تقسیم می‌کند.",
         autoOpen: "پایشگر شناور خودکار باز شود",
         autoOpenDescription: "وقتی ترافیک API می‌رسد، یک پنل کوچک باز می‌شود.",
         cpu: "CPU",
@@ -3632,7 +3638,7 @@ export const fa = {
           description: "از بیلد llama-server خودتان استفاده کنید.",
           hint: "پوشهٔ llama.cpp حاوی llama-server یا بیلدی را که llama-server در build/bin آن قرار دارد انتخاب کنید. محیط اجرای سفارشی برای گفتگوی GGUF، جاسازی‌ها و مدل‌های صوتی پشتیبانی‌شده استفاده می‌شود. متغیرهای محیطی همچنان اولویت دارند.",
           automatic: "خودکار (همراه برنامه)",
-          bundled: "از محیط اجرای llama.cpp نصب‌شده توسط Unsloth استفاده می‌کند.",
+          bundled: "از محیط اجرای llama.cpp نصب‌شده توسط JrupertBAC استفاده می‌کند.",
           active:
             "llama-server سفارشی شما برای بارگذاری بعدی مدل استفاده خواهد شد.",
           environmentManaged: "با متغیر محیطی {variable} مدیریت می‌شود.",
@@ -3660,7 +3666,7 @@ export const fa = {
           notInstalled:
             "هیچ نصب مدیریت‌شده‌ای از llama.cpp پیدا نشد، بنابراین بک‌اندی برای تغییر وجود ندارد.",
           localLink:
-            "llama.cpp یک پوشهٔ محلی است که خودتان پیوند داده‌اید، بنابراین Unsloth آن را جایگزین نمی‌کند.",
+            "llama.cpp یک پوشهٔ محلی است که خودتان پیوند داده‌اید، بنابراین JrupertBAC آن را جایگزین نمی‌کند.",
           sourceBuild:
             "این llama.cpp از کد منبع بیلد شده است، بنابراین بک‌اند آن را نمی‌توان از اینجا تغییر داد.",
           customPath:
@@ -3696,12 +3702,12 @@ export const fa = {
         multiModelDescriptionAlways:
           "بارگذاری یک مدل هرگز مدل دیگری را تخلیه نمی‌کند. مدلی که جا نشود بارگذاری نمی‌شود. تخلیهٔ خودکار در حالت بیکاری و آموزش همچنان حافظه را آزاد می‌کنند.",
         multiModelHint:
-          "شامل مدل‌های گفتگو، گفتار، تصویر و ویدیو است. هر مدل گفتگوی بارگذاری‌شده به درخواست‌هایی پاسخ می‌دهد که نام آن را ذکر کنند. با چند GPU، Unsloth تلاش می‌کند مدل جدید را روی GPUی قرار دهد که هیچ مدل دیگری از آن استفاده نمی‌کند. «وقتی جا شوند» حدود 1 GB فضای اضافه باقی می‌گذارد. مدلی که کنار مدل‌های دیگر بارگذاری شود حافظه‌ای را می‌گیرد که آن‌ها آزاد گذاشته‌اند، بنابراین ممکن است با زمینهٔ کوتاه‌تری شروع شود. «وقتی جا شوند» و «همیشه» هرگز مدلی را روی GPU دیگر تخلیه نمی‌کنند.",
+          "شامل مدل‌های گفتگو، گفتار، تصویر و ویدیو است. هر مدل گفتگوی بارگذاری‌شده به درخواست‌هایی پاسخ می‌دهد که نام آن را ذکر کنند. با چند GPU، JrupertBAC تلاش می‌کند مدل جدید را روی GPUی قرار دهد که هیچ مدل دیگری از آن استفاده نمی‌کند. «وقتی جا شوند» حدود 1 GB فضای اضافه باقی می‌گذارد. مدلی که کنار مدل‌های دیگر بارگذاری شود حافظه‌ای را می‌گیرد که آن‌ها آزاد گذاشته‌اند، بنابراین ممکن است با زمینهٔ کوتاه‌تری شروع شود. «وقتی جا شوند» و «همیشه» هرگز مدلی را روی GPU دیگر تخلیه نمی‌کنند.",
         allowOversizedLoad: "اجازهٔ بارگذاری مدل‌های بیش از اندازه",
         allowOversizedLoadDescription:
           "مدل‌های تصویر و ویدیو حتی وقتی بررسی حافظه می‌گوید جا نمی‌شوند، بارگذاری شوند.",
         allowOversizedLoadHint:
-          "در جاهایی اعمال می‌شود که CPU و GPU یک حافظهٔ مشترک دارند (Apple Silicon، GPUهای مجتمع). Unsloth بارگذاری را وقتی تخمینش از وزن‌های مدل بزرگ‌تر از حافظهٔ باقی‌مانده پس از رزرو فضا برای سیستم‌عامل باشد، رد می‌کند. با روشن بودن این گزینه، آن بارگذاری‌ها در هر صورت امتحان می‌شوند. تخمین ممکن است در هر دو جهت اشتباه باشد: بارگذاری بیش از اندازه ممکن است ناموفق شود، همهٔ حافظه را مصرف کند، باعث شود رایانه به‌شدت swap کند یا از پاسخ‌گویی بازبماند، یا Unsloth را متوقف کند. به‌طور پیش‌فرض خاموش است.",
+          "در جاهایی اعمال می‌شود که CPU و GPU یک حافظهٔ مشترک دارند (Apple Silicon، GPUهای مجتمع). JrupertBAC بارگذاری را وقتی تخمینش از وزن‌های مدل بزرگ‌تر از حافظهٔ باقی‌مانده پس از رزرو فضا برای سیستم‌عامل باشد، رد می‌کند. با روشن بودن این گزینه، آن بارگذاری‌ها در هر صورت امتحان می‌شوند. تخمین ممکن است در هر دو جهت اشتباه باشد: بارگذاری بیش از اندازه ممکن است ناموفق شود، همهٔ حافظه را مصرف کند، باعث شود رایانه به‌شدت swap کند یا از پاسخ‌گویی بازبماند، یا JrupertBAC را متوقف کند. به‌طور پیش‌فرض خاموش است.",
         mediaIdleUnloadDescription:
           "پس از این تعداد ثانیه بیکاری، با تخلیهٔ مدل‌های تصویر و ویدیو VRAM آزاد می‌شود. 0 آن‌ها را بارگذاری‌شده نگه می‌دارد، حداقل 60.",
         mlockVetoed:
@@ -3770,7 +3776,7 @@ export const fa = {
           label: "فایل‌های کش",
           description:
             "{size} در کش‌ها، که {reclaimable} از آن اکنون قابل پاک کردن است.",
-          hint: "دانلودهای بسته، کرنل‌های کامپایل‌شده و کش‌های انتقال که Unsloth هر وقت لازم باشد دوباره می‌سازد. مدل‌های دانلودشده، پروژه‌ها، گفتگوها، تنظیمات و توکن Hugging Face شما هرگز اینجا پاک نمی‌شوند.",
+          hint: "دانلودهای بسته، کرنل‌های کامپایل‌شده و کش‌های انتقال که JrupertBAC هر وقت لازم باشد دوباره می‌سازد. مدل‌های دانلودشده، پروژه‌ها، گفتگوها، تنظیمات و توکن Hugging Face شما هرگز اینجا پاک نمی‌شوند.",
           keywords:
             "کش پاک کردن پاک‌سازی آزادسازی فضا دیسک موقت کامپایل‌شده cache caches purge prune clear clean free space disk uv pip npm bun triton inductor cuda numba matplotlib vllm compiled xet temporary",
           measuring: "در حال اندازه‌گیری حجم کش‌ها...",
@@ -3792,7 +3798,7 @@ export const fa = {
           confirmDescription: "این کار حدود {size} آزاد می‌کند.",
           confirmOneTitle: "{name} پاک شود؟",
           safety:
-            "Unsloth دفعهٔ بعد که به کش نیاز داشته باشد آن را دوباره می‌سازد. به مدل‌های دانلودشده، پروژه‌ها، گفتگوها، تنظیمات و توکن Hugging Face شما دست زده نمی‌شود.",
+            "JrupertBAC دفعهٔ بعد که به کش نیاز داشته باشد آن را دوباره می‌سازد. به مدل‌های دانلودشده، پروژه‌ها، گفتگوها، تنظیمات و توکن Hugging Face شما دست زده نمی‌شود.",
           hubCost:
             "این کش مدل است. پاک کردن آن باعث می‌شود آن مدل‌ها دفعهٔ بعد که از آن‌ها استفاده کنید دوباره دانلود شوند.",
           datasetsCost:
@@ -3815,7 +3821,7 @@ export const fa = {
             numba: "کش کامپایل Numba",
             matplotlib: "کش قلم Matplotlib",
             vllm: "کش vLLM",
-            unslothCompiled: "ماژول‌های کامپایل‌شدهٔ Unsloth",
+            unslothCompiled: "ماژول‌های کامپایل‌شدهٔ JrupertBAC",
             hfXet: "کش انتقال Hugging Face",
             hfAssets: "کش دارایی‌های Hugging Face",
             hfDatasets: "کش مجموعه‌دادهٔ Hugging Face",
@@ -3855,7 +3861,7 @@ export const fa = {
       vscodeNote:
         "VS Code استثناست: این فرمان مدل ارائه‌شده را به فهرست مدل‌های Copilot Chat در VS Code (chatLanguageModels.json) اضافه می‌کند.",
       intro:
-        "Claude Code، Codex، DeepSeek Harness، Hermes، OpenClaw، OpenCode و عامل‌های دیگر را به مدلی که Unsloth به‌صورت محلی ارائه می‌دهد، کاملاً آفلاین، متصل می‌کند. یک سرور سازگار با OpenAI اجرا می‌کند و هرگز به فایل‌های پیکربندی عامل شما دست نمی‌زند.",
+        "Claude Code، Codex، DeepSeek Harness، Hermes، OpenClaw، OpenCode و عامل‌های دیگر را به مدلی که JrupertBAC به‌صورت محلی ارائه می‌دهد، کاملاً آفلاین، متصل می‌کند. یک سرور سازگار با OpenAI اجرا می‌کند و هرگز به فایل‌های پیکربندی عامل شما دست نمی‌زند.",
       readDocs: "خواندن مستندات",
       copy: "کپی",
       copied: "کپی شد",
@@ -3880,17 +3886,17 @@ export const fa = {
       agentDocs: "باز کردن مستندات راه‌اندازی {agent}",
       copyGeneratedCommand: "کپی فرمان تولیدشده",
       automaticSettingsNote:
-        "اگر هیچ پرچمی تنظیم نکرده باشید، Unsloth تنظیمات توصیه‌شدهٔ مدل را به‌طور خودکار اعمال می‌کند.",
+        "اگر هیچ پرچمی تنظیم نکرده باشید، JrupertBAC تنظیمات توصیه‌شدهٔ مدل را به‌طور خودکار اعمال می‌کند.",
       configurationNote:
         "همچنین می‌توانید هر پیکربندی را تغییر دهید. برای پرچم‌ها، پایین‌تر را ببینید یا به",
       configurationDocs: "مستندات",
       configurationFlagsSuffix: "مراجعه کنید.",
       modelNote:
-        "Claude Code و Codex به یک مدل GGUF که با llama-server ارائه شود یا یک مدل MLX نیاز دارند. عامل‌های دیگر می‌توانند از مدل‌های مبتنی بر transformers نیز استفاده کنند؛ برای استفاده از مدلی که از قبل در Unsloth بارگذاری شده است، --model را حذف کنید.",
+        "Claude Code و Codex به یک مدل GGUF که با llama-server ارائه شود یا یک مدل MLX نیاز دارند. عامل‌های دیگر می‌توانند از مدل‌های مبتنی بر transformers نیز استفاده کنند؛ برای استفاده از مدلی که از قبل در JrupertBAC بارگذاری شده است، --model را حذف کنید.",
       subagent: {
         title: "استفاده از مدل محلی به‌عنوان زیرعامل",
         description:
-          "{agent} را روی مدل فعلی خود نگه دارید و کارهای انتخاب‌شده را به این مدل محلی Unsloth واگذار کنید.",
+          "{agent} را روی مدل فعلی خود نگه دارید و کارهای انتخاب‌شده را به این مدل محلی JrupertBAC واگذار کنید.",
         setupCommand: "فرمان راه‌اندازی",
         copySetupCommand: "کپی فرمان راه‌اندازی زیرعامل",
         usagePrompt: "سپس در {agent} تایپ کنید:",
@@ -3901,7 +3907,7 @@ export const fa = {
       quickstart: {
         title: "ساخت یک فرمان",
         description:
-          "یک عامل را روی مدلی که اکنون در Unsloth بارگذاری شده است اجرا کنید. ابتدا یک مدل بارگذاری کنید، سپس claude را با هر عامل پشتیبانی‌شدهٔ زیر عوض کنید.",
+          "یک عامل را روی مدلی که اکنون در JrupertBAC بارگذاری شده است اجرا کنید. ابتدا یک مدل بارگذاری کنید، سپس claude را با هر عامل پشتیبانی‌شدهٔ زیر عوض کنید.",
         noneDetected: "هیچ CLI عامل پشتیبانی‌شده‌ای در PATH شما پیدا نشد.",
         installed: "نصب شده",
       },
@@ -3920,9 +3926,9 @@ export const fa = {
       options: {
         title: "گزینه‌های رایج",
         description:
-          "پرچم‌های Unsloth ابتدا تجزیه می‌شوند؛ هر چیزی که شناخته نشود مستقیماً به عامل ارسال می‌شود.",
+          "پرچم‌های JrupertBAC ابتدا تجزیه می‌شوند؛ هر چیزی که شناخته نشود مستقیماً به عامل ارسال می‌شود.",
         model:
-          "یک مدل انتخاب کنید. بدون --model، دستور unsloth start از مدلی استفاده می‌کند که در حال حاضر در Unsloth بارگذاری شده است و اگر مدلی بارگذاری نشده باشد خطا می‌دهد.",
+          "یک مدل انتخاب کنید. بدون --model، دستور unsloth start از مدلی استفاده می‌کند که در حال حاضر در JrupertBAC بارگذاری شده است و اگر مدلی بارگذاری نشده باشد خطا می‌دهد.",
         contextLength:
           "طول زمینهٔ درخواستی را تنظیم کنید (نام مستعار: --max-seq-length).",
         ggufVariant: "گونهٔ کوانتیزه‌سازی GGUF را انتخاب کنید.",
@@ -3932,11 +3938,11 @@ export const fa = {
         serve: "سرور محلی خودکار را فعال یا غیرفعال کنید.",
         launch: "عامل را راه‌اندازی کنید، یا فقط دستور و محیط را چاپ کنید.",
         persist:
-          "فضای ذخیره‌سازی عامل را که Unsloth مدیریت می‌کند بین اجراها نگه دارید.",
+          "فضای ذخیره‌سازی عامل را که JrupertBAC مدیریت می‌کند بین اجراها نگه دارید.",
         asSubagent:
-          "والد را روی مدل فعلی‌اش نگه دارید و Unsloth را به‌عنوان زیرعامل محلی ثبت کنید (Claude Code، Codex، OpenCode و Pi).",
+          "والد را روی مدل فعلی‌اش نگه دارید و JrupertBAC را به‌عنوان زیرعامل محلی ثبت کنید (Claude Code، Codex، OpenCode و Pi).",
         apiKey:
-          "کلید API مربوط به Unsloth را وارد کنید (یا UNSLOTH_API_KEY را تنظیم کنید).",
+          "کلید API مربوط به JrupertBAC را وارد کنید (یا UNSLOTH_API_KEY را تنظیم کنید).",
         reasoning:
           "استفاده از استدلال در گفتگو: on، off یا auto. حالت auto از الگوی گفتگوی مدل پیروی می‌کند که معمولاً یعنی روشن.",
         reasoningEffort:
@@ -3944,14 +3950,14 @@ export const fa = {
         yolo: "پرسش‌های تأیید را رد می‌کند و نمی‌پرسد. فقط در محیط‌های قابل اعتماد استفاده کنید.",
       },
       remote: {
-        title: "اتصال به Unsloth راه دور",
+        title: "اتصال به JrupertBAC راه دور",
         description:
-          "با تنظیم این موارد پیش از راه‌اندازی (یا ارسال مستقیم --api-key)، دستور unsloth start را به نمونه‌ای از Unsloth هدایت کنید که در جای دیگری اجرا می‌شود:",
+          "با تنظیم این موارد پیش از راه‌اندازی (یا ارسال مستقیم --api-key)، دستور unsloth start را به نمونه‌ای از JrupertBAC هدایت کنید که در جای دیگری اجرا می‌شود:",
       },
       passthrough: {
         title: "ارسال آرگومان‌ها به عامل",
         description:
-          "آرگومان‌هایی که پس از پرچم‌های Unsloth می‌آیند به خود عامل ارسال می‌شوند، بنابراین دستورهای بومی مانند resume همچنان کار می‌کنند:",
+          "آرگومان‌هایی که پس از پرچم‌های JrupertBAC می‌آیند به خود عامل ارسال می‌شوند، بنابراین دستورهای بومی مانند resume همچنان کار می‌کنند:",
       },
       dryRun: {
         title: "پیش‌نمایش بدون راه‌اندازی",
@@ -4079,9 +4085,9 @@ export const fa = {
         "پیمایش خودکار دنبال کردن چسبیدن پایین پرش جریان تولید نما قفل نگه داشتن دستی scroll autoscroll auto manual streaming",
       replyNotification: "اعلان پس از پایان پاسخ",
       replyNotificationDescription:
-        "وقتی Unsloth کوچک شده یا در پس‌زمینه است، با پایان پاسخ یک اعلان سیستمی نمایش داده شود.",
+        "وقتی JrupertBAC کوچک شده یا در پس‌زمینه است، با پایان پاسخ یک اعلان سیستمی نمایش داده شود.",
       replyNotificationBlocked:
-        "اعلان‌ها مسدود هستند. آن‌ها را برای Unsloth در تنظیمات مرورگر یا سیستم مجاز کنید و دوباره تلاش کنید.",
+        "اعلان‌ها مسدود هستند. آن‌ها را برای JrupertBAC در تنظیمات مرورگر یا سیستم مجاز کنید و دوباره تلاش کنید.",
       replyNotificationKeywords:
         "اعلان هشدار تمام پایان کامل آماده پاسخ پس‌زمینه کوچک‌شده دسکتاپ صدا notification",
       showLinkPreviews: "پیش‌نمایش پیوندها",
@@ -4151,7 +4157,7 @@ export const fa = {
       toolResultLimitDescription:
         "تعداد نویسه‌هایی از نتیجهٔ یک ابزار Python، Terminal یا MCP که مدل می‌خواند. پیش‌فرض {count} است.",
       toolResultLimitHint:
-        "خروجی طولانی‌تر Python و Terminal در فایلی ذخیره می‌شود که مدل می‌تواند بخش‌به‌بخش بخواند. محدودیت بالاتر برای مدل‌هایی اعمال می‌شود که در Unsloth اجرا می‌شوند و پنجره‌های زمینهٔ کوچک همچنان مقدار کمتری دریافت می‌کنند. مدل‌های API مقدار پیش‌فرض را حفظ می‌کنند، مگر اینکه آن را کاهش دهید.",
+        "خروجی طولانی‌تر Python و Terminal در فایلی ذخیره می‌شود که مدل می‌تواند بخش‌به‌بخش بخواند. محدودیت بالاتر برای مدل‌هایی اعمال می‌شود که در JrupertBAC اجرا می‌شوند و پنجره‌های زمینهٔ کوچک همچنان مقدار کمتری دریافت می‌کنند. مدل‌های API مقدار پیش‌فرض را حفظ می‌کنند، مگر اینکه آن را کاهش دهید.",
       toolResultLimitDefault: "{count} (پیش‌فرض)",
       toolResultLimitLocked: "تنظیم‌شده توسط UNSLOTH_TOOL_RESULT_MAX_CHARS",
       toolResultLimitLoadError: "بارگذاری طول خروجی ابزار انجام نشد.",
@@ -4281,19 +4287,19 @@ export const fa = {
       importFailed: "وارد کردن انجام نشد.",
       importFromSource: "وارد کردن از {source}",
       importFromSourceDescription:
-        "گفتگوهای {source} خود را، گروه‌بندی‌شده بر اساس پروژه‌ای که به آن تعلق دارند، در Unsloth کپی کنید.",
+        "گفتگوهای {source} خود را، گروه‌بندی‌شده بر اساس پروژه‌ای که به آن تعلق دارند، در JrupertBAC کپی کنید.",
       importingAction: "در حال وارد کردن...",
       importedSourceOneChat: "1 گفتگو از {source} وارد شد.",
       importedSourceChatCount: "{count} گفتگو از {source} وارد شد.",
       sourceUpdated: "{count} پیام جدید از {source} اضافه شد.",
       sourceUpToDate: "گفتگوهای {source} از قبل به‌روز هستند.",
       importedSourcePartial: "برخی از گفتگوهای {source} وارد نشدند.",
-      importFromUnsloth: "وارد کردن از یک نصب دیگر Unsloth",
+      importFromUnsloth: "وارد کردن از یک نصب دیگر JrupertBAC",
       importFromUnslothDescription:
-        "گفتگوها و پروژه‌های یک نصب دیگر Unsloth را ادغام کنید، مثلاً یک نصب قدیمی‌تر یا نسخه‌ای از رایانه‌ای دیگر.",
+        "گفتگوها و پروژه‌های یک نصب دیگر JrupertBAC را ادغام کنید، مثلاً یک نصب قدیمی‌تر یا نسخه‌ای از رایانه‌ای دیگر.",
       importFromUnslothDialogDescription:
         "گفتگوها و پروژه‌ها در کنار موارد شما کپی می‌شوند. وارد کردن دوبارهٔ همان پوشه فقط موارد جدید را اضافه می‌کند.",
-      importFromUnslothFolder: "پوشهٔ Unsloth",
+      importFromUnslothFolder: "پوشهٔ JrupertBAC",
       importFromUnslothFolderHint:
         "پوشه‌ای که studio.db در آن است، معمولاً .unsloth/studio در پوشهٔ خانگی نصب دیگر.",
       importFromUnslothFound: "در این رایانه پیدا شد",
@@ -4514,12 +4520,12 @@ export const fa = {
       description: "ارائه‌دهندگان و اتصال‌های خارجی را مدیریت کنید.",
     },
     remoteLan: {
-      toolsPaused: "ابزارهای Unsloth و برنامه‌های متصل برای این پیوند دسترسی از راه دور موقتاً غیرفعال‌اند.",
+      toolsPaused: "ابزارهای JrupertBAC و برنامه‌های متصل برای این پیوند دسترسی از راه دور موقتاً غیرفعال‌اند.",
       imagePaused: "ساخت تصویر هم موقتاً غیرفعال است.",
       allowToolCalls: "اجازهٔ فراخوانی ابزارها",
       title: "راه دور و LAN",
       description:
-        "از دستگاه‌های دیگر خود، از طریق شبکهٔ محلی یا یک URL عمومی موقت، به این Unsloth دسترسی داشته باشید.",
+        "از دستگاه‌های دیگر خود، از طریق شبکهٔ محلی یا یک URL عمومی موقت، به این JrupertBAC دسترسی داشته باشید.",
     },
     apiKeys: {
       requestUsage: {
@@ -4532,7 +4538,7 @@ export const fa = {
       },
       title: "API",
       description:
-        "از طریق API سازگار با OpenAI و Anthropic به Unsloth دسترسی داشته باشید.",
+        "از طریق API سازگار با OpenAI و Anthropic به JrupertBAC دسترسی داشته باشید.",
       readDocs: "مطالعهٔ مستندات API",
       noAccess: "هنوز دسترسی API وجود ندارد.",
       accessTokens: "توکن‌های دسترسی",
@@ -4553,7 +4559,7 @@ export const fa = {
       expiresInDaysHint: "تا {n} روز دیگر منقضی می‌شود",
       accessFull: "دسترسی کامل",
       accessInference: "فقط استنتاج",
-      accessFullHint: "می‌تواند از کل API ‏Unsloth استفاده کند، از جمله بارگذاری، دانلود و حذف مدل‌ها",
+      accessFullHint: "می‌تواند از کل API ‏JrupertBAC استفاده کند، از جمله بارگذاری، دانلود و حذف مدل‌ها",
       accessInferenceHint: "می‌تواند با مدل‌های بارگذاری‌شده گفتگو کند و آن‌ها را فهرست کند، اما نمی‌تواند مدل‌ها را بارگذاری، تخلیه یا دانلود کند یا تنظیمات را تغییر دهد",
       accessInferenceBadge: "استنتاج",
       accessError: "تغییر دسترسی این کلید ممکن نشد",
@@ -4579,7 +4585,7 @@ export const fa = {
       osWindows: "Windows",
       secureHttps: "HTTPS امن",
       secureHttpsHint:
-        "درگاه 0.0.0.0 همچنان از همه‌جا قابل دسترسی است. برای امنیت کامل، Unsloth را با --secure اجرا کنید تا فقط این پیوند HTTPS در دسترس قرار گیرد.",
+        "درگاه 0.0.0.0 همچنان از همه‌جا قابل دسترسی است. برای امنیت کامل، JrupertBAC را با --secure اجرا کنید تا فقط این پیوند HTTPS در دسترس قرار گیرد.",
       copyTunnelUrl: "کپی URL تونل",
       copySnippet: "کپی قطعه‌کد",
       copy: "کپی",
@@ -4724,36 +4730,36 @@ export const fa = {
       mcp: {
         title: "دسترسی عامل (MCP)",
         description:
-          "به عامل‌های برنامه‌نویسی مانند Claude Code و Codex اجازه دهید از طریق MCP از Unsloth استفاده کنند.",
+          "به عامل‌های برنامه‌نویسی مانند Claude Code و Codex اجازه دهید از طریق MCP از JrupertBAC استفاده کنند.",
         enable: "اجازهٔ اتصال عامل‌ها",
         enableDescription:
-          "/mcp/ را به درخواست‌هایی که کلید API مربوط به Unsloth دارند ارائه می‌دهد.",
+          "/mcp/ را به درخواست‌هایی که کلید API مربوط به JrupertBAC دارند ارائه می‌دهد.",
         lockedByEnv: "تنظیم‌شده توسط {name}.",
         loadError: "بارگذاری تنظیمات دسترسی عامل ممکن نشد.",
         saveError: "ذخیرهٔ تنظیم دسترسی عامل ممکن نشد.",
         agent: "عامل",
         exportKeyHint:
-          "پیش از شروع عامل، {name} را برابر با یک کلید API مربوط به Unsloth قرار دهید.",
+          "پیش از شروع عامل، {name} را برابر با یک کلید API مربوط به JrupertBAC قرار دهید.",
         configFileHint: "این را به {path} اضافه کنید.",
         keywords:
           "mcp model context protocol عامل‌ها پروتکل زمینهٔ مدل claude codex ابزارها",
       },
     },
     mcp: {
-      title: "Unsloth MCP",
-      keyHint: "عامل‌ها با یک کلید API از Unsloth وارد می‌شوند.",
+      title: "JrupertBAC MCP",
+      keyHint: "عامل‌ها با یک کلید API از JrupertBAC وارد می‌شوند.",
       createKey: "ساخت کلید API",
       tools: {
         title: "ابزارها",
         count: "{on} از {total} روشن",
         choose: "انتخاب ابزارها",
-        dialogTitle: "ابزارهای Unsloth MCP",
+        dialogTitle: "ابزارهای JrupertBAC MCP",
         allTools: "همه ابزارها",
         selectAll: "انتخاب همه",
         selectNone: "انتخاب هیچ‌کدام",
         description:
           "هر ابزاری که روشن بماند به چیزی که عامل‌ها پیش از شروع می‌خوانند اضافه می‌شود، پس آن‌هایی را که لازم ندارید خاموش کنید. عامل‌ها هیچ‌وقت ابزار خاموش را نمی‌بینند و فراخوانی آن رد می‌شود. عامل‌هایی که از قبل وصل‌اند پس از اتصال دوباره تغییر را می‌بینند.",
-        saveError: "ذخیره تنظیم ابزارهای Unsloth MCP ممکن نشد.",
+        saveError: "ذخیره تنظیم ابزارهای JrupertBAC MCP ممکن نشد.",
         chatNote: "گفتگو هرگز {tools} را دریافت نمی‌کند.",
         groups: {
           models: "مدل‌ها",
@@ -4825,7 +4831,7 @@ export const fa = {
     about: {
       title: "درباره",
       description: "مستندات، یادداشت‌های انتشار، بازخورد و اطلاعات ساخت.",
-      studioVersion: "نسخهٔ Unsloth",
+      studioVersion: "نسخهٔ JrupertBAC",
       packageVersion: "نسخهٔ بسته",
       backendVersion: "نسخهٔ بک‌اند",
       desktopAppVersionUnavailable: "در دسترس نیست",
@@ -4838,7 +4844,7 @@ export const fa = {
       engines: {
         title: "موتورها",
         description:
-          "محیط‌های اجرایی‌ای که Unsloth برای اجرای مدل‌ها به کار می‌برد. به‌روزرسانی‌ها در پس‌زمینه و بدون نیاز به راه‌اندازی مجدد نصب می‌شوند.",
+          "محیط‌های اجرایی‌ای که JrupertBAC برای اجرای مدل‌ها به کار می‌برد. به‌روزرسانی‌ها در پس‌زمینه و بدون نیاز به راه‌اندازی مجدد نصب می‌شوند.",
         updatesLabel: "به‌روزرسانی موتورها",
         notInstalled: "نصب نشده",
         available: "{version} در دسترس است",
@@ -4846,7 +4852,7 @@ export const fa = {
         updatesAvailable: "به‌روزرسانی در دسترس است",
         checking: "در حال بررسی به‌روزرسانی‌ها...",
         checkFailed: "بررسی به‌روزرسانی‌ها ممکن نشد. بعداً دوباره تلاش کنید.",
-        unsupported: "موتورهای این نصب خارج از Unsloth مدیریت می‌شوند.",
+        unsupported: "موتورهای این نصب خارج از JrupertBAC مدیریت می‌شوند.",
         checkForUpdates: "بررسی به‌روزرسانی‌ها",
         update: "به‌روزرسانی",
         updating: "در حال به‌روزرسانی...",
@@ -4868,27 +4874,27 @@ export const fa = {
       reportIssue: "گزارش مشکل",
       license: {
         sectionTitle: "مجوز",
-        studioLabel: "Unsloth",
+        studioLabel: "JrupertBAC",
         studioLicense: "AGPL-3.0",
         studioDescription: "متن‌باز تحت مجوز GNU AGPL v3.0.",
-        libraryLabel: "Unsloth Core",
+        libraryLabel: "JrupertBAC Core",
         libraryLicense: "Apache-2.0",
         libraryDescription: "تحت مجوز Apache 2.0.",
       },
       dangerZone: "منطقهٔ خطر",
-      shutDownStudio: "خاموش کردن Unsloth",
+      shutDownStudio: "خاموش کردن JrupertBAC",
       shutDownStudioDescription:
-        "سرور Unsloth را متوقف می‌کند و نشست شما را پایان می‌دهد.",
+        "سرور JrupertBAC را متوقف می‌کند و نشست شما را پایان می‌دهد.",
       shutDown: "خاموش کردن",
       update: {
-        title: "به‌روزرسانی Unsloth",
+        title: "به‌روزرسانی JrupertBAC",
         commandText: "متن {label}",
         copied: "کپی شد",
         copyCommand: "کپی دستور",
         commandCopied: "{label} کپی شد",
         copyNamedCommand: "کپی {label}",
-        checkingInstall: "در حال بررسی نحوهٔ نصب Unsloth...",
-        installIntro: "برای نصب یا به‌روزرسانی Unsloth:",
+        checkingInstall: "در حال بررسی نحوهٔ نصب JrupertBAC...",
+        installIntro: "برای نصب یا به‌روزرسانی JrupertBAC:",
         localUpdateHeading: "به‌روزرسانی محلی",
         installCommandUnix: "دستور نصب macOS/Linux",
         installCommandWindows: "دستور نصب Windows",
@@ -4903,11 +4909,11 @@ export const fa = {
         repoCheckoutFallback:
           "اگر هنوز checkout مخزن را دارید، نصب‌کنندهٔ محلی را از همان‌جا اجرا کنید:",
         restartAfterUpdate:
-          "پس از به‌روزرسانی، Unsloth را دوباره راه‌اندازی کنید.",
+          "پس از به‌روزرسانی، JrupertBAC را دوباره راه‌اندازی کنید.",
         dockerInstallDetected: "نصب Docker شناسایی شد. این دستورها را روی میزبان اجرا کنید، نه داخل کانتینر.",
-        dockerUpdateInPlace: "به‌روزرسانی درجا، با جایگزین کردن <container> با نام یا شناسهٔ کانتینر. Unsloth خودش دوباره راه‌اندازی می‌شود و به‌روزرسانی تا حذف کانتینر باقی می‌ماند:",
+        dockerUpdateInPlace: "به‌روزرسانی درجا، با جایگزین کردن <container> با نام یا شناسهٔ کانتینر. JrupertBAC خودش دوباره راه‌اندازی می‌شود و به‌روزرسانی تا حذف کانتینر باقی می‌ماند:",
         dockerUpdateCommand: "دستور به‌روزرسانی Docker",
-        dockerPullThenRecreate: "برای رفتن به جدیدترین ایمیج، آن را دریافت کنید، سپس کانتینر را حذف کنید و با همان دستور docker run و همان volumeها دوباره اجرا کنید. volumeها داده‌های Unsloth را نگه می‌دارند:",
+        dockerPullThenRecreate: "برای رفتن به جدیدترین ایمیج، آن را دریافت کنید، سپس کانتینر را حذف کنید و با همان دستور docker run و همان volumeها دوباره اجرا کنید. volumeها داده‌های JrupertBAC را نگه می‌دارند:",
         dockerPullCommand: "دستور docker pull",
         desktopReady: "به‌روزرسانی‌های برنامهٔ دسکتاپ",
         desktopReadyDescription:
@@ -4918,14 +4924,14 @@ export const fa = {
         desktopAvailableDescription:
           "اکنون به‌روزرسانی کنید؛ برنامهٔ دسکتاپ پس از پایان کار دوباره راه‌اندازی می‌شود.",
         desktopExternalServer:
-          "به سرور Unsloth روی پورت {port} متصل است که این برنامه آن را اجرا نکرده است، مانند `unsloth studio` در ترمینال. به‌روزرسانی ابتدا این سرور را متوقف می‌کند.",
+          "به سرور JrupertBAC روی پورت {port} متصل است که این برنامه آن را اجرا نکرده است، مانند `unsloth studio` در ترمینال. به‌روزرسانی ابتدا این سرور را متوقف می‌کند.",
         desktopManualInstall:
           "برای نصب آخرین بستهٔ Linux، صفحهٔ انتشار را باز کنید.",
         desktopCheckFailed: "بررسی به‌روزرسانی‌ها ممکن نشد",
         desktopCheckFailedDescription:
           "اتصال خود را بررسی کنید و دوباره تلاش کنید.",
         desktopCurrent: "برنامهٔ دسکتاپ به‌روز است",
-        desktopCurrentDescription: "Unsloth همچنان به‌طور خودکار بررسی می‌کند.",
+        desktopCurrentDescription: "JrupertBAC همچنان به‌طور خودکار بررسی می‌کند.",
         checkForUpdates: "بررسی به‌روزرسانی‌ها",
         checkAgain: "بررسی دوباره",
         retryCheck: "تلاش دوباره",
@@ -4934,7 +4940,7 @@ export const fa = {
         stopServerAndUpdate: "توقف سرور و به‌روزرسانی",
         openReleasePage: "باز کردن صفحهٔ انتشار",
         unknownInstall:
-          "نحوهٔ نصب Unsloth شناسایی نشد. برای نصب‌های انجام‌شده با نصب‌کننده یا PyPI، از دستورهای بالا استفاده کنید.",
+          "نحوهٔ نصب JrupertBAC شناسایی نشد. برای نصب‌های انجام‌شده با نصب‌کننده یا PyPI، از دستورهای بالا استفاده کنید.",
         localCheckout:
           "برای نصب‌هایی که از checkout محلی انجام شده‌اند، نصب‌کنندهٔ محلی را از همان checkout اجرا کنید:",
         docs: "مستندات نصب:",
@@ -5464,7 +5470,7 @@ export const fa = {
       grpoTemperature: "دما",
       grpoBeta: "ضریب KL (beta)",
       grpoLossType: "نوع تابع زیان",
-      grpoUnslothDefault: "پیش‌فرض Unsloth",
+      grpoUnslothDefault: "پیش‌فرض JrupertBAC",
       grpoUseVllm: "تولید با vLLM",
       grpoUseVllmTooltip: "اگر vLLM نصب باشد تولید سریع‌تر است. در حالت خاموش از Hugging Face generate استفاده می‌شود.",
       grpoVllmMemory: "سهم حافظهٔ GPU برای vLLM",
@@ -5569,7 +5575,7 @@ export const fa = {
         adamwTorch: "AdamW (PyTorch)",
         adamwTorchFused: "AdamW (PyTorch Fused)",
         adamwTorch8bit: "AdamW 8-bit (torchao)",
-        adamw4bitUnsloth: "AdamW 4-bit (Unsloth)",
+        adamw4bitUnsloth: "AdamW 4-bit (JrupertBAC)",
         lion8bit: "Lion 8-bit",
         pagedLion8bit: "Paged Lion 8-bit",
         ademamix8bit: "AdEMAMix 8-bit",
@@ -5705,7 +5711,7 @@ export const fa = {
         decisionColumnsMissing:
           "مدل‌های تصمیم‌گیری به ستون‌های state، questions و gold (یا answers) نیاز دارند. موارد ناموجود: {columns}.",
         decisionOwnerOnly:
-          "فقط مالک Unsloth می‌تواند مدل‌های تصمیم‌گیری را تنظیم دقیق کند.",
+          "فقط مالک JrupertBAC می‌تواند مدل‌های تصمیم‌گیری را تنظیم دقیق کند.",
         hfDatasetRequired: "ابتدا یک مجموعه‌دادهٔ Hugging Face انتخاب کنید.",
         hfDatasetSplitRequired: "ابتدا یک بخش آموزش را انتخاب یا وارد کنید.",
         localDatasetRequired: "ابتدا یک مجموعه‌دادهٔ محلی انتخاب کنید.",
@@ -5713,7 +5719,7 @@ export const fa = {
       },
       startFailed: "شروع آموزش انجام نشد",
       startUnconfirmed:
-        "Unsloth نتوانست تأیید کند که آموزش شروع شده است یا نه. وضعیت در پس‌زمینه بررسی می‌شود.",
+        "JrupertBAC نتوانست تأیید کند که آموزش شروع شده است یا نه. وضعیت در پس‌زمینه بررسی می‌شود.",
       stopFailed: "توقف آموزش انجام نشد",
       trainingStillActiveTitle: "آموزش هنوز فعال است",
       stopBeforeConfig: "ابتدا آموزش را متوقف کنید، سپس به پیکربندی بازگردید.",
@@ -6012,7 +6018,7 @@ export const fa = {
     clearSearch: "پاک کردن جستجو",
     readOnlyClaude:
       "فقط‌خواندنی: در ~/.claude/skills پیدا شد. فایل را همان‌جا ویرایش کنید.",
-    readOnlyBundled: "فقط‌خواندنی: همراه Unsloth ارائه شده است.",
+    readOnlyBundled: "فقط‌خواندنی: همراه JrupertBAC ارائه شده است.",
     readOnlyLinked:
       "فقط‌خواندنی: این مورد یک پیوند است. فایل‌ها را در محل اصلی‌شان ویرایش کنید.",
     characters: "{count} نویسه",
@@ -6029,7 +6035,7 @@ export const fa = {
     sectionClaudeHint:
       "در ~/.claude/skills پیدا شده‌اند. اینجا فقط‌خواندنی‌اند؛ فایل‌ها را همان‌جا ویرایش کنید.",
     sectionBundled: "همراه برنامه",
-    sectionBundledHint: "همراه Unsloth ارائه شده است. فقط‌خواندنی.",
+    sectionBundledHint: "همراه JrupertBAC ارائه شده است. فقط‌خواندنی.",
     linked: "پیوند",
     agentOnly: "فقط برای عامل",
     agentOnlyHint: "user-invocable: false. مدل می\u200cتواند این مهارت را بارگذاری کند، اما در منوی @ نمایش داده نمی\u200cشود.",
@@ -6281,8 +6287,8 @@ export const fa = {
       mcpNoServers: "هیچ سرور MCP روشن نیست. یکی را از MCP در منوی + کادر پیام اضافه کنید.",
       thinking: "تفکر",
       chatDefault: "پیش‌فرض گفتگو",
-      preferredModel: "مدل ترجیحی",
-      preferredModelHint: "وقتی مدل دیگری بارگذاری شده باشد، در گفتگوهای جدید پیشنهاد می‌شود. هرگز خودبه‌خود بارگذاری نمی‌شود.",
+      preferredModel: "مدل",
+      preferredModelHint: "در گفتگوهای این دستیار پاسخ می‌دهد و هر وقت گفتگویی به آن نیاز داشته باشد بارگذاری می‌شود.",
       useLoadedModel: "استفاده از مدل بارگذاری‌شده",
       suggestModel: "با {model} بهترین عملکرد را دارد",
       suggestModelHint: "این دستیار {model} را ترجیح می‌دهد. برای تغییر، انتخابگر مدل را باز کنید.",
@@ -6410,7 +6416,7 @@ export const fa = {
       examplesHint: "نمونه‌هایی از گفت‌وشنود که لحن او را نشان می‌دهد. هر نمونه را با <START> شروع کنید.",
       promptSection: "جایگزین‌های پرامپت",
       systemPrompt: "دستورالعمل‌ها",
-      systemPromptHint: "دستورالعمل‌های نقش‌آفرینی Unsloth را برای این شخصیت جایگزین می‌کند. برای نگه داشتن و افزودن به آن‌ها {{original}} را بنویسید. در گفتگوهای گروهی استفاده نمی‌شود.",
+      systemPromptHint: "دستورالعمل‌های نقش‌آفرینی JrupertBAC را برای این شخصیت جایگزین می‌کند. برای نگه داشتن و افزودن به آن‌ها {{original}} را بنویسید. در گفتگوهای گروهی استفاده نمی‌شود.",
       postHistory: "دستورالعمل‌های پایانی",
       postHistoryHint: "پس از گفتگو و درست پیش از هر پاسخ او فرستاده می‌شود.",
       characterNote: "یادداشت شخصیت",
@@ -6437,7 +6443,7 @@ export const fa = {
       discard: "کنار گذاشتن",
       keepEditing: "ادامهٔ ویرایش",
       macrosHint: "{{char}} و {{user}} به نام شخصیت و نام شما تبدیل می‌شوند.",
-      importedNote: "از یک کارت {spec} وارد شده است. فیلدهایی که Unsloth ویرایش نمی‌کند برای خروجی نگه داشته می‌شوند.",
+      importedNote: "از یک کارت {spec} وارد شده است. فیلدهایی که JrupertBAC ویرایش نمی‌کند برای خروجی نگه داشته می‌شوند.",
     },
     lorebook: {
       hint: "دانستنی‌هایی که تنها وقتی کلیدواژه‌هایشان در پیام‌های اخیر بیاید به پرامپت افزوده می‌شوند.",
@@ -6553,7 +6559,7 @@ export const fa = {
       viewPrompt: "دیدن پرامپت",
       promptTitle: "آنچه مدل دریافت می‌کند",
       promptHint: "آنچه پیش از گفتگو برای پاسخ بعدی {name} فرستاده می‌شود. زیر هر بخش آمده که کجا تنظیم می‌شود.",
-      sourceBuiltIn: "داخلی Unsloth",
+      sourceBuiltIn: "داخلی JrupertBAC",
       sourceCard: "کارت شخصیت",
       sourceChat: "این گفتگو",
       lorebookInUse: "دانستنی‌های در حال استفاده",
@@ -6578,13 +6584,8 @@ export const fa = {
       section: "مدل",
       hint: "مدلی که به‌جای این شخصیت پاسخ می‌دهد. در گفتگوی گروهی هر شخصیت می‌تواند مدل خودش را داشته باشد، پس یک گفتگو می‌تواند چند مدل را با هم داشته باشد.",
       chatDefault: "مدل گفتگو",
-      loaded: "مدل‌های بارگذاری‌شده",
-      connections: "اتصال‌ها",
-      empty: "هیچ مدل گفتگویی بارگذاری نشده و هیچ اتصالی روشن نیست. یکی را از انتخابگر مدل یک گفتگو بارگذاری کنید و سپس اینجا انتخابش کنید.",
-      unavailable: "{model} (در دسترس نیست)",
-      notAvailable: "{model} بارگذاری نشده یا اتصالش خاموش است، پس فعلاً مدل گفتگو پاسخ می‌دهد. هرگز خودبه‌خود بارگذاری نمی‌شود.",
       fallbackTitle: "مدل {name} در دسترس نیست",
-      fallbackBody: "به‌جای آن مدل گفتگو پاسخ داد. برای استفاده، {model} را بارگذاری کنید یا اتصالش را روشن کنید.",
+      fallbackBody: "مدل گفتگو به‌جای آن پاسخ داد. {model} بارگذاری نشد یا اتصال آن خاموش است.",
       fallbackTip: "مدل این شخصیت در دسترس نبود، پس مدل گفتگو پاسخ داد.",
     },
     voice: {
@@ -6782,15 +6783,15 @@ export const fa = {
       model: "مدل",
       modelLoaded: "هر مدلی که بارگذاری شده باشد",
       modelNote:
-        "اگر این مدل هنگام اجرای وظیفه بارگذاری نشده باشد، Unsloth ابتدا از شما می‌پرسد.",
+        "اگر این مدل هنگام اجرای وظیفه بارگذاری نشده باشد، JrupertBAC ابتدا از شما می‌پرسد.",
       modelNoteAllowed:
-        "این مدل را فقط زمانی که از Unsloth دور هستید بارگذاری می‌کند و سپس مدل قبلی شما را برمی‌گرداند.",
+        "این مدل را فقط زمانی که از JrupertBAC دور هستید بارگذاری می‌کند و سپس مدل قبلی شما را برمی‌گرداند.",
       modelMissing: "{model} (روی این دستگاه نیست)",
       modelIncompatible: "{model} (از خروجی متنی پشتیبانی نمی‌کند)",
       modelAdapter: "{model} یک آداپتور است. مدلی را انتخاب کنید که آن را در آن ادغام یا به آن صادر کرده‌اید.",
       allowLoad: "وقتی دور هستم به‌طور خودکار جابه‌جا شود",
       allowLoadHint:
-        "وقتی زمان این وظیفه برسد و 5 دقیقه از Unsloth استفاده نکرده باشید، این مدل را بدون پرسیدن بارگذاری می‌کند، وظیفه را اجرا می‌کند و سپس به مدل قبلی شما برمی‌گردد. اگر در آن زمان از Unsloth استفاده می‌کنید یا در حال آموزش هستید، اجرا رد می‌شود و مدل شما دست‌نخورده می‌ماند. در حالت خاموش، Unsloth پیش از بارگذاری می‌پرسد.",
+        "وقتی زمان این وظیفه برسد و 5 دقیقه از JrupertBAC استفاده نکرده باشید، این مدل را بدون پرسیدن بارگذاری می‌کند، وظیفه را اجرا می‌کند و سپس به مدل قبلی شما برمی‌گردد. اگر در آن زمان از JrupertBAC استفاده می‌کنید یا در حال آموزش هستید، اجرا رد می‌شود و مدل شما دست‌نخورده می‌ماند. در حالت خاموش، JrupertBAC پیش از بارگذاری می‌پرسد.",
       reasoning: "میزان تفکر",
       reasoningDefault: "پیش‌فرض",
       reasoningLowest: "کمترین",
@@ -6810,12 +6811,12 @@ export const fa = {
       modelLoadFailed:
         "بارگذاری مدل وظیفه ممکن نشد. مطمئن شوید که هنوز در Model hub دانلود شده است.",
       modelBusy:
-        "چون از Unsloth استفاده می‌کردید رد شد و مدل شما دست‌نخورده ماند.",
+        "چون از JrupertBAC استفاده می‌کردید رد شد و مدل شما دست‌نخورده ماند.",
       connectionUnavailable:
         "اتصال وظیفه وجود ندارد یا خاموش است. آن را در اتصال‌ها بررسی کنید.",
       timeout: "پاسخ مدل بیش از حد طول کشید.",
       cancelled: "اجرا پیش از پایان متوقف شد.",
-      interrupted: "Unsloth پیش از پایان اجرا بسته شد.",
+      interrupted: "JrupertBAC پیش از پایان اجرا بسته شد.",
       empty: "مدل پاسخ خالی برگرداند.",
       timeLimit: "اجرا به محدودیت زمانی خود رسید.",
       toolsDisabled: "ابزارها در این سرور خاموش‌اند، بنابراین کار اجرا نشد.",
@@ -6831,7 +6832,7 @@ export const fa = {
       title: "{model} بارگذاری شود؟",
       description:
         "«{title}» روی {model} اجرا می‌شود که بارگذاری نشده است. اجرای آن، {model} را تا پایان کار بارگذاری می‌کند و سپس مدل قبلی شما را برمی‌گرداند.",
-      always: "دیگر نپرس. فقط وقتی از Unsloth دور هستم جابه‌جا شود.",
+      always: "دیگر نپرس. فقط وقتی از JrupertBAC دور هستم جابه‌جا شود.",
       notNow: "اکنون نه",
       load: "بارگذاری و اجرا",
     },
@@ -6843,7 +6844,7 @@ export const fa = {
       view: "مشاهده",
     },
     notificationBody:
-      "وظیفهٔ زمان‌بندی‌شدهٔ شما پایان یافت. برای خواندن پاسخ، Unsloth را باز کنید.",
+      "وظیفهٔ زمان‌بندی‌شدهٔ شما پایان یافت. برای خواندن پاسخ، JrupertBAC را باز کنید.",
   },
   library: {
     tabs: {
@@ -7007,7 +7008,7 @@ export const fa = {
         "گفتار، موسیقی و استم‌هایی که در صفحهٔ صدا می‌سازید اینجا نمایش داده می‌شوند.",
       modelsTitle: "هنوز مدل تنظیم‌شده‌ای نیست",
       modelsDescription:
-        "مدل‌هایی که در Unsloth آموزش می‌دهید یا از آن‌ها خروجی می‌گیرید اینجا نمایش داده می‌شوند.",
+        "مدل‌هایی که در JrupertBAC آموزش می‌دهید یا از آن‌ها خروجی می‌گیرید اینجا نمایش داده می‌شوند.",
       createFolder: "ایجاد پوشه",
       generateImage: "تولید تصویر",
       generateVideo: "تولید ویدیو",
@@ -7511,7 +7512,7 @@ export const fa = {
       "برای تغییر گذرواژه، یک بار با اطلاعات ورود اولیه وارد شوید.",
     alreadyUpdated:
       "گذرواژه قبلاً به‌روزرسانی شده است. از صفحهٔ ورود استفاده کنید.",
-    busy: "Unsloth مشغول است. کمی بعد دوباره تلاش کنید.",
+    busy: "JrupertBAC مشغول است. کمی بعد دوباره تلاش کنید.",
     updateFailed: "به‌روزرسانی گذرواژه ناموفق بود.",
     loadFailed: "بارگذاری ناموفق بود.",
     failed: "احراز هویت ناموفق بود.",
@@ -7598,7 +7599,7 @@ export const fa = {
   },
   desktopStartup: {
     checking: "در حال بررسی...",
-    installPrompt: "برای نصب Unsloth، روی «شروع کنید» کلیک کنید.",
+    installPrompt: "برای نصب JrupertBAC، روی «شروع کنید» کلیک کنید.",
     getStarted: "شروع کنید",
     chatOnly: "فقط گفتگو: نصب کوچک‌تر، بدون آموزش",
     installLocation: "محل نصب:",
@@ -7617,7 +7618,7 @@ export const fa = {
       preparingDetail: "در حال بررسی نیازهای این رایانه.",
       downloading: "در حال دانلود اجزای لازم...",
       downloadingDetail: "در حال ایجاد محیط محلی شما.",
-      installing: "در حال نصب Unsloth...",
+      installing: "در حال نصب JrupertBAC...",
       installingDetail: "در حال راه‌اندازی ابزارهای هوش مصنوعی محلی...",
       finishing: "در حال تکمیل راه‌اندازی...",
       finishingDetail: "در حال آماده کردن همه‌چیز.",
@@ -7642,7 +7643,7 @@ export const fa = {
       upgradeFailed: "ارتقا به نصب کامل ممکن نشد",
       updateFailed: "به‌روزرسانی ناموفق بود",
     },
-    closing: "در حال بستن Unsloth Desktop...",
+    closing: "در حال بستن JrupertBAC Desktop...",
     closingDetail: "در حال خاموش کردن بک‌اند.",
     diskFull: "فضای دیسک کافی نیست",
     setupFailed: "راه‌اندازی با مشکل مواجه شد",
@@ -7653,7 +7654,7 @@ export const fa = {
       packages: "بسته‌های سیستمی زیر باید نصب شوند:",
       allow: "اجازه دادن",
     },
-    starting: "در حال راه‌اندازی Unsloth...",
+    starting: "در حال راه‌اندازی JrupertBAC...",
     loadingProjects: "در حال بارگذاری پروژه‌ها...",
     loadingModels: "در حال بارگذاری مدل‌ها...",
     nearlyDone: "تقریباً تمام شد...",
@@ -7671,7 +7672,7 @@ export const fa = {
   },
   desktopUpdate: {
     updatingBackend: "در حال به‌روزرسانی بک‌اند...",
-    updatingUnslothAndBackend: "در حال به‌روزرسانی Unsloth و بک‌اند...",
+    updatingUnslothAndBackend: "در حال به‌روزرسانی JrupertBAC و بک‌اند...",
     downloadingApp: "در حال دانلود به‌روزرسانی برنامه...",
     installing: "در حال نصب به‌روزرسانی...",
     failed: "به‌روزرسانی ناموفق بود",
@@ -7687,7 +7688,7 @@ export const fa = {
     banner: {
       dismiss: "بستن اعلان به‌روزرسانی برنامه",
       failedTitle: "به‌روزرسانی برنامه ناموفق بود",
-      newVersion: "نسخهٔ جدید Unsloth",
+      newVersion: "نسخهٔ جدید JrupertBAC",
       backendRecovered:
         "بک‌اند بازیابی شد. اطلاعات عیب‌یابی همچنان در دسترس است.",
       linuxManual: "برای نصب بستهٔ Linux، صفحهٔ انتشار GitHub را باز کنید",
@@ -7744,9 +7745,9 @@ export const fa = {
     bundleTitle: "{count} به‌روزرسانی محیط اجرا",
     newBackend: "بک‌اند جدید محیط اجرا",
     newUpdate: "به‌روزرسانی جدید محیط اجرا",
-    hideUpdate: "پنهان کردن به‌روزرسانی {component} تا باز شدن دوبارهٔ Unsloth",
+    hideUpdate: "پنهان کردن به‌روزرسانی {component} تا باز شدن دوبارهٔ JrupertBAC",
     hideUpdates:
-      "پنهان کردن به‌روزرسانی‌های {components} تا باز شدن دوبارهٔ Unsloth",
+      "پنهان کردن به‌روزرسانی‌های {components} تا باز شدن دوبارهٔ JrupertBAC",
     whatsNew: "تازه‌ها",
     hideWhatsNew: "پنهان کردن موارد تازه",
     later: "بعداً",
@@ -7810,7 +7811,7 @@ export const fa = {
     },
   },
   onboarding: {
-    dialogTitle: "راه‌اندازی Unsloth",
+    dialogTitle: "راه‌اندازی JrupertBAC",
     close: "بستن",
     back: "بازگشت",
     continue: "ادامه",
@@ -7818,7 +7819,7 @@ export const fa = {
     getStarted: "شروع کنید",
     progress: "مرحلهٔ {current} از {total}",
     welcome: {
-      title: "به Unsloth خوش آمدید",
+      title: "به JrupertBAC خوش آمدید",
       titleName: "خوش آمدید، {name}",
       body: "مدل‌های باز را مستقیم روی رایانهٔ خودتان اجرا و آموزش دهید.",
     },
@@ -7895,6 +7896,19 @@ export const fa = {
     dropFiles: "فایل‌ها را اینجا رها کنید",
     removeAttachment: "حذف پیوست",
     removeAudio: "حذف صدا",
+    quotes: {
+      toolbar: "کارهای متن انتخاب‌شده",
+      addToChat: "افزودن به گفتگو",
+      commentPlaceholder: "یک توضیح اختیاری بنویسید…",
+      remove: "حذف نقل قول",
+      removeAll: "حذف همه",
+      viewAll: "دیدن همه",
+      more: "کارهای بیشتر نقل قول",
+      selectedText: "متن انتخاب‌شده:",
+      editComment: "ویرایش توضیح",
+      editQuote: "ویرایش نقل قول {index}",
+      userComment: "توضیح:",
+    },
     toolsAndAttachments: "ابزارها و پیوست‌ها",
     addConnectors: "اتصال برنامه‌ها",
     addSkill: "مهارت جدید",
@@ -8151,7 +8165,7 @@ export const fa = {
     },
     context: {
       aboveFreeMemory:
-        "پنجرهٔ زمینه از برآورد Unsloth برای حافظهٔ آزاد بیشتر است ({count} توکن). ممکن است مدل همچنان بارگذاری شود، اما شاید macOS ناچار شود برنامه‌های دیگر را فشرده یا به حافظهٔ swap منتقل کند و تولید کند شود. زمینه را کم کنید، روی حالت خودکار بگذارید یا کش KV را روی q8_0 تنظیم کنید.",
+        "پنجرهٔ زمینه از برآورد JrupertBAC برای حافظهٔ آزاد بیشتر است ({count} توکن). ممکن است مدل همچنان بارگذاری شود، اما شاید macOS ناچار شود برنامه‌های دیگر را فشرده یا به حافظهٔ swap منتقل کند و تولید کند شود. زمینه را کم کنید، روی حالت خودکار بگذارید یا کش KV را روی q8_0 تنظیم کنید.",
       aboveVram:
         "پنجرهٔ زمینه از ظرفیت برآوردشدهٔ VRAM بیشتر است ({count} توکن). ممکن است مدل از RAM سیستم استفاده کند.",
     },
@@ -8241,7 +8255,7 @@ export const fa = {
       minutes: "{count} دقیقه",
       autoHeal: "ترمیم خودکار فراخوانی‌های ابزار",
       autoHealInfo:
-        "Unsloth فراخوانی‌های خراب ابزار را خودکار اصلاح می‌کند تا خروجی استنتاج هرگز خراب نشود.",
+        "JrupertBAC فراخوانی‌های خراب ابزار را خودکار اصلاح می‌کند تا خروجی استنتاج هرگز خراب نشود.",
       nudge: "یادآوری فراخوانی ابزار به مدل",
       nudgeInfo:
         "وقتی فراخوانی ابزاری قابل ترمیم نباشد، یک بار دیگر از مدل پرسیده می‌شود تا ابزار موردنظر همچنان اجرا شود. برای درخواست‌های API فقط در صورت فعال‌سازی صریح اعمال می‌شود.",
@@ -8250,11 +8264,11 @@ export const fa = {
         "فراخوانی ابزاری را که با یک فراخوانی موفق قبلی در همین پاسخ یکسان است نادیده می‌گیرد و به مدل می‌گوید که تکراری بوده است. برای اجازهٔ اجرای دوبارهٔ فراخوانی تکراری، خاموشش کنید.",
       confirm: "تأیید فراخوانی‌های ابزار",
       confirmInfo:
-        "وقتی روشن باشد، هر فراخوانی ابزار محلی Unsloth پیش از اجرا منتظر تأیید شما می‌ماند (سطح «درخواست تأیید»). وقتی خاموش باشد، فراخوانی‌های ابزار بدون پرسش درون سندباکس اجرا می‌شوند (سطح «اجرای خودکار»)؛ روی رایانه‌ای که سندباکس سیستم‌عامل کارآمدی ندارد، فراخوانی‌های پرخطر Python و ترمینال همچنان می‌پرسند. ابزارهایی که ارائه‌دهنده میزبانی می‌کند مشمول این تنظیم نیستند.",
+        "وقتی روشن باشد، هر فراخوانی ابزار محلی JrupertBAC پیش از اجرا منتظر تأیید شما می‌ماند (سطح «درخواست تأیید»). وقتی خاموش باشد، فراخوانی‌های ابزار بدون پرسش درون سندباکس اجرا می‌شوند (سطح «اجرای خودکار»)؛ روی رایانه‌ای که سندباکس سیستم‌عامل کارآمدی ندارد، فراخوانی‌های پرخطر Python و ترمینال همچنان می‌پرسند. ابزارهایی که ارائه‌دهنده میزبانی می‌کند مشمول این تنظیم نیستند.",
       overriddenByFullAccess: "دسترسی کامل آن را نادیده می‌گیرد",
       permissions: "مجوزهای ابزار",
       permissionsInfo:
-        "انتخاب کنید Unsloth فراخوانی‌های ابزار را پیش از اجرا چگونه تأیید کند. دسترسی کامل تأییدها و سندباکس کد را غیرفعال می‌کند.",
+        "انتخاب کنید JrupertBAC فراخوانی‌های ابزار را پیش از اجرا چگونه تأیید کند. دسترسی کامل تأییدها و سندباکس کد را غیرفعال می‌کند.",
       fullAccessNote: "فراخوانی‌های ابزار بدون تأیید و بدون سندباکس اجرا می‌شوند.",
     },
   },
@@ -8368,7 +8382,7 @@ export const fa = {
   },
   notifications: {
     replyFinished: "پاسخ تمام شد",
-    replyFinishedBody: "پاسخ شما در Unsloth آماده است.",
+    replyFinishedBody: "پاسخ شما در JrupertBAC آماده است.",
     trainingFinished: "آموزش تمام شد",
     trainingFinishedBody: "{model} کامل شد.",
     trainingFailed: "آموزش ناموفق بود",
@@ -8485,7 +8499,7 @@ export const fa = {
       saveFailed: "ذخیرهٔ بودجهٔ VRAM ناموفق بود",
       resetFailed: "بازنشانی بودجهٔ VRAM ناموفق بود",
       infoShared: "بین مدل‌ها مشترک است. تغییرات در بارگذاری بعدی مدل اعمال می‌شوند. پیش‌فرض {percent}%.",
-      infoGpu: "تعیین می‌کند Unsloth چه مقدار از حافظهٔ GPU را می‌تواند استفاده کند. هر موتور برای اجرای مدل نیز حافظه رزرو می‌کند، بنابراین 100% تضمین نمی‌کند که مدل کاملاً روی GPU بماند.",
+      infoGpu: "تعیین می‌کند JrupertBAC چه مقدار از حافظهٔ GPU را می‌تواند استفاده کند. هر موتور برای اجرای مدل نیز حافظه رزرو می‌کند، بنابراین 100% تضمین نمی‌کند که مدل کاملاً روی GPU بماند.",
       imageNote: "بین مدل‌ها مشترک است. در بارگذاری بعدی یا با «اعمال دوباره» اعمال می‌شود. مدل‌های تصویر حاشیهٔ حافظهٔ بیشتری نگه می‌دارند.",
       above: "بالاتر از پیش‌فرض: ممکن است حافظه تمام شود.",
       below: "پایین‌تر از پیش‌فرض: ممکن است کندتر اجرا شود.",
@@ -8509,7 +8523,7 @@ export const fa = {
       loadingClears: "بارگذاری، تنظیمات ذخیره‌شدهٔ شما برای این مدل را پاک می‌کند. برای حفظ آن‌ها، بدون بارگذاری ببندید.",
       tickRemember: "برای حفظ این تنظیمات برای دفعهٔ بعد، «به خاطر سپردن برای این مدل» را علامت بزنید.",
       requested: "{value} درخواست شده بود و برای این دستگاه یا مدل تنظیم شد.",
-      summaryFailed: "خلاصهٔ تنظیمات پیوند بارگذاری نشد. برای بررسی آن، Unsloth را دوباره بارگذاری کنید و پیوند را دوباره باز کنید.",
+      summaryFailed: "خلاصهٔ تنظیمات پیوند بارگذاری نشد. برای بررسی آن، JrupertBAC را دوباره بارگذاری کنید و پیوند را دوباره باز کنید.",
       variantUnresolved: "نسخهٔ GGUF شناسایی نشد. می‌توانید این تنظیمات را آفلاین ویرایش و به اشتراک بگذارید. پیش از بارگذاری، وقتی مدل Hugging Face در دسترس است پیوند را دوباره باز کنید. برای حفظ ویرایش‌ها، ابتدا با «اشتراک‌گذاری» پیوند جدیدی کپی کنید.",
       importCancelled: "وارد کردن تنظیمات اجرا لغو شد",
       importCancelledDescription: "ویرایشگر پیش از وارد شدن تنظیمات بسته شد. برای تلاش دوباره، پیوند را دوباره باز کنید.",
@@ -8563,7 +8577,7 @@ export const fa = {
       replacedByKeepResident: "این مورد با mmap+mlock جایگزین می‌شود: «نگه داشتن مدل در حافظهٔ GPU» در تنظیمات، نحوهٔ نگهداری وزن‌ها را تعیین می‌کند.",
       removedByNoRamReserve: "این مورد حذف می‌شود: «RAM سیستم رزرو نشود» در تنظیمات، سیاست بارگذاری را انتخاب می‌کند. نسخه‌های پشتیبانی‌شدهٔ Windows برای تخلیهٔ کامل به GPU از نگاشت صرف‌نظر می‌کنند؛ جای‌گذاری‌های دیگر از مسیر پیش‌فرض mmap استفاده می‌کنند.",
       label: "Mmap/Mlock",
-      hint: "نحوهٔ خواندن وزن‌ها از دیسک (--load-mode). «خودکار» پیش‌فرض است و انتخاب را به Unsloth می‌سپارد. mmap فایل را نگاشت می‌کند، mlock مدل را در RAM نگه می‌دارد، DirectIO آن را به‌صورت جریانی می‌خواند و «هیچ» حالت ویژه‌ای درخواست نمی‌کند. «حافظهٔ مدل» در تنظیمات، وقتی روشن باشد، این را بازنویسی می‌کند.",
+      hint: "نحوهٔ خواندن وزن‌ها از دیسک (--load-mode). «خودکار» پیش‌فرض است و انتخاب را به JrupertBAC می‌سپارد. mmap فایل را نگاشت می‌کند، mlock مدل را در RAM نگه می‌دارد، DirectIO آن را به‌صورت جریانی می‌خواند و «هیچ» حالت ویژه‌ای درخواست نمی‌کند. «حافظهٔ مدل» در تنظیمات، وقتی روشن باشد، این را بازنویسی می‌کند.",
     },
     chatTemplate: {
       label: "قالب گفتگو",
@@ -8588,14 +8602,14 @@ export const fa = {
       tokens: "{tokens} توکن",
       autoCurrently: "خودکار، اکنون {tokens} توکن",
       diffusionNotApplied: "DiffusionGemma این مقدار را اعمال نکرد. زمینه را متناسب با حافظه تنظیم کرد و با {tokens} توکن اجرا می‌شود.",
-      aboveUnifiedEstimate: "بیشتر از برآورد حافظهٔ آزاد Unsloth ({tokens} توکن). ممکن است همچنان بارگذاری شود، اما macOS ممکن است مجبور شود برنامه‌های دیگر را فشرده یا به swap منتقل کند و تولید کند شود.",
+      aboveUnifiedEstimate: "بیشتر از برآورد حافظهٔ آزاد JrupertBAC ({tokens} توکن). ممکن است همچنان بارگذاری شود، اما macOS ممکن است مجبور شود برنامه‌های دیگر را فشرده یا به swap منتقل کند و تولید کند شود.",
       exceedsVram: "بیشتر از ظرفیت برآوردشدهٔ VRAM ({tokens} توکن). ممکن است مدل از RAM سیستم استفاده کند.",
       npuHint: "زمینه‌ای که NPU مدل را با آن بارگذاری می‌کند. «خودکار» آن را متناسب با RAM آزاد هنگام بارگذاری تنظیم می‌کند، تا 65,536 توکن یا حد مدل.",
       npuExceedsEstimate: "این پنجره از برآورد حافظهٔ آزاد هنگام بارگذاری ({tokens} توکن) بیشتر است.",
     },
     gpuMemory: {
       label: "حافظهٔ GPU",
-      defaultHint: "Unsloth مدل و زمینه را متناسب با GPUهای شما تنظیم می‌کند.",
+      defaultHint: "JrupertBAC مدل و زمینه را متناسب با GPUهای شما تنظیم می‌کند.",
       manualHint: "لایه‌های GPU را خودتان تعیین کنید.",
       gpuLayers: "لایه‌های GPU",
       gpuLayersHint: "لایه‌هایی که روی GPU نگه داشته می‌شوند (--gpu-layers)؛ بقیه روی CPU اجرا می‌شوند. «خودکار» تقسیم را متناسب با VRAM تنظیم می‌کند.",
@@ -8604,7 +8618,7 @@ export const fa = {
     },
     gpus: {
       label: "GPUها",
-      hint: "Unsloth به‌طور خودکار GPUها را انتخاب می‌کند. علامت زدن آن‌ها در اینجا انتخاب را به همان‌ها محدود می‌کند.",
+      hint: "JrupertBAC به‌طور خودکار GPUها را انتخاب می‌کند. علامت زدن آن‌ها در اینجا انتخاب را به همان‌ها محدود می‌کند.",
       orderHint: "ترتیب آن‌ها در اینجا همان ترتیبی است که مدل آن‌ها را دریافت می‌کند.",
       keepOne: "دست‌کم یکی را انتخاب‌شده نگه دارید.",
       splitPercentHint: "عدد کنار هر کدام سهم آن از هر لایه، به درصد است (--tensor-split).",
@@ -8620,16 +8634,16 @@ export const fa = {
     },
     diskOffload: {
       experts: "متخصص‌ها روی دیسک",
-      expertsHint: "سهمی از متخصص‌های MoE که به‌جای نگهداری در حافظه، هنگام نیاز از دیسک خوانده می‌شوند. در حافظه صرفه‌جویی می‌کند اما تولید را بسیار کند می‌کند. 0% همهٔ متخصص‌ها را در حافظه نگه می‌دارد؛ «خودکار» انتخاب را به Unsloth می‌سپارد.",
+      expertsHint: "سهمی از متخصص‌های MoE که به‌جای نگهداری در حافظه، هنگام نیاز از دیسک خوانده می‌شوند. در حافظه صرفه‌جویی می‌کند اما تولید را بسیار کند می‌کند. 0% همهٔ متخصص‌ها را در حافظه نگه می‌دارد؛ «خودکار» انتخاب را به JrupertBAC می‌سپارد.",
       ple: "PLE روی دیسک",
-      pleHint: "سهمی از جدول‌های جاسازی هر لایه که به‌جای نگهداری در حافظه از دیسک خوانده می‌شوند. با هزینهٔ اندکی در سرعت تولید، در حافظه صرفه‌جویی می‌کند. 0% همه را در حافظه نگه می‌دارد؛ «خودکار» انتخاب را به Unsloth می‌سپارد.",
+      pleHint: "سهمی از جدول‌های جاسازی هر لایه که به‌جای نگهداری در حافظه از دیسک خوانده می‌شوند. با هزینهٔ اندکی در سرعت تولید، در حافظه صرفه‌جویی می‌کند. 0% همه را در حافظه نگه می‌دارد؛ «خودکار» انتخاب را به JrupertBAC می‌سپارد.",
       label: "تخلیه به دیسک",
-      defaultHint: "Unsloth فقط وقتی بخش‌هایی از مدل را از دیسک می‌خواند که در غیر این صورت در حافظه جا نشود.",
+      defaultHint: "JrupertBAC فقط وقتی بخش‌هایی از مدل را از دیسک می‌خواند که در غیر این صورت در حافظه جا نشود.",
       manualHint: "تعیین کنید چه مقدار از هر بخش روی دیسک بماند.",
     },
     advanced: {
       label: "تنظیمات پیشرفته",
-      hint: "گزینه‌های بیشتر برای نحوهٔ بارگذاری مدل. Unsloth از قبل بهترین تنظیمات را برای دستگاه شما انتخاب می‌کند، بنابراین بیشتر پیکربندی‌ها به این‌ها نیازی ندارند.",
+      hint: "گزینه‌های بیشتر برای نحوهٔ بارگذاری مدل. JrupertBAC از قبل بهترین تنظیمات را برای دستگاه شما انتخاب می‌کند، بنابراین بیشتر پیکربندی‌ها به این‌ها نیازی ندارند.",
       showAria: "نمایش تنظیمات پیشرفته",
     },
     vision: {
@@ -8649,7 +8663,7 @@ export const fa = {
     batch: {
       mlxBatchHint: "بیشترین تعداد توکن‌های پرامپت که یک گام پیش‌پردازش در پاسخ‌هایی که با هم شروع شده‌اند می‌خواند. برای خواندن همهٔ پاسخ‌های منتظر به‌یک‌باره خالی بگذارید. مقدارهای کمتر حافظهٔ کمتری را هم‌زمان اشغال می‌کنند؛ زیر اندازهٔ ریزدسته، پاسخ‌ها یکی‌یکی خوانده می‌شوند.",
       mlxCacheRamHint: "حافظه بر حسب MiB که برای استفادهٔ دوباره از پرامپت‌های قبلی نگه داشته می‌شود تا گفتگوی بازگشته دوباره خوانده نشود. برای پیش‌فرض (15% از حافظه‌ای که GPU می‌تواند استفاده کند) خالی بگذارید؛ 0 آن را خاموش می‌کند. این مقدار از حافظه‌ای که مدل و زمینه‌اش می‌توانند استفاده کنند کم می‌شود.",
-      mlxMicroBatchHint: "توکن‌های پرامپت که هر گام پیش‌پردازش می‌خواند. برای پیش‌فرض (2048) خالی بگذارید. مقدارهای بزرگ‌تر پرامپت‌های طولانی را سریع‌تر می‌خوانند اما حافظهٔ بیشتری مصرف می‌کنند؛ وقتی متخصص‌ها از دیسک خوانده می‌شوند، گام خود Unsloth بیشینهٔ مقدار مورد استفاده است.",
+      mlxMicroBatchHint: "توکن‌های پرامپت که هر گام پیش‌پردازش می‌خواند. برای پیش‌فرض (2048) خالی بگذارید. مقدارهای بزرگ‌تر پرامپت‌های طولانی را سریع‌تر می‌خوانند اما حافظهٔ بیشتری مصرف می‌کنند؛ وقتی متخصص‌ها از دیسک خوانده می‌شوند، گام خود JrupertBAC بیشینهٔ مقدار مورد استفاده است.",
       batchSize: "اندازهٔ دسته",
       batchSizeAria: "اندازهٔ دستهٔ پرامپت",
       microBatchSize: "اندازهٔ ریزدسته",
@@ -8675,7 +8689,7 @@ export const fa = {
       label: "رمزگشایی حدسی",
       mlxHint: "تولید سریع‌تر. «خودکار» از نخستین پیش‌نویس‌ساز کش‌شده استفاده می‌کند (یک سر MTP یا دستیار، سپس DFlash2، DFlash، DSpark، EAGLE-3)، طول پیش‌نویس را برای این دستگاه تنظیم می‌کند و فقط وقتی پیش‌نویس می‌سازد که سریع‌تر باشد. برای اجبار، یک نوع را انتخاب کنید. هر پیش‌نویس‌سازی متن تکراری را هم کپی می‌کند؛ Ngram بدون پیش‌نویس‌ساز کپی می‌کند. پیش‌نویس‌سازها از کش محلی Hugging Face خوانده می‌شوند و هرگز دانلود نمی‌شوند.",
       draftTokens: "توکن‌های پیش‌نویس",
-      mlxDraftTokensHint: "توکن‌ها در هر پیش‌نویس: تا عمق پیش‌نویس‌ساز (3 برای سرهای MTP)، هر گام دقیقاً همین تعداد پیش‌نویس می‌سازد، حتی وقتی رمزگشایی ساده سریع‌تر باشد (کپی متن تکراری وقتی بازده بیشتری داشته باشد جای پیش‌نویس را می‌گیرد). بالاتر از آن عمق، یا برای Ngram، این عدد سقف است و Unsloth وقتی پیش‌نویس‌سازی کندتر باشد به‌صورت ساده رمزگشایی می‌کند. خالی بگذارید تا Unsloth آن را برای این دستگاه تنظیم کند.",
+      mlxDraftTokensHint: "توکن‌ها در هر پیش‌نویس: تا عمق پیش‌نویس‌ساز (3 برای سرهای MTP)، هر گام دقیقاً همین تعداد پیش‌نویس می‌سازد، حتی وقتی رمزگشایی ساده سریع‌تر باشد (کپی متن تکراری وقتی بازده بیشتری داشته باشد جای پیش‌نویس را می‌گیرد). بالاتر از آن عمق، یا برای Ngram، این عدد سقف است و JrupertBAC وقتی پیش‌نویس‌سازی کندتر باشد به‌صورت ساده رمزگشایی می‌کند. خالی بگذارید تا JrupertBAC آن را برای این دستگاه تنظیم کند.",
       draftTokensAria: "توکن‌های پیش‌نویس رمزگشایی حدسی",
       drafter: "پیش‌نویس‌ساز",
       drafterHint: "پیش‌نویس‌سازی از کش محلی Hugging Face که با این مدل سازگار است. «خودکار» از سر خود مدل یا نخستین پیش‌نویس‌ساز کش‌شده‌ای که برای آن نام‌گذاری شده استفاده می‌کند.",
@@ -8762,7 +8776,7 @@ export const fa = {
     extraArgs: {
       label: "آرگومان‌های اضافی",
       hint: "پس از تنظیمات بالا مستقیماً به llama-server داده می‌شوند، بنابراین هر چیزی که در هر دو تنظیم شده باشد از اینجا گرفته می‌شود.",
-      quotingHint: "مقدارهای دارای فاصله یا بک‌اسلش را داخل نقل‌قول بگذارید. هیچ پوسته‌ای اجرا نمی‌شود، بنابراین $HOME، ; و | نویسه‌های معمولی هستند. پرچم‌هایی که Unsloth مدیریت می‌کند، مانند مدل و پورت، پذیرفته نمی‌شوند.",
+      quotingHint: "مقدارهای دارای فاصله یا بک‌اسلش را داخل نقل‌قول بگذارید. هیچ پوسته‌ای اجرا نمی‌شود، بنابراین $HOME، ; و | نویسه‌های معمولی هستند. پرچم‌هایی که JrupertBAC مدیریت می‌کند، مانند مدل و پورت، پذیرفته نمی‌شوند.",
       aria: "آرگومان‌های اضافی llama-server",
       countOne: "1 آرگومان",
       countOther: "{count} آرگومان",
@@ -8794,7 +8808,7 @@ export const fa = {
         spacesAround: "فاصله‌های اطراف «{token}» را حذف کنید. llama-server آن‌ها را بخشی از پرچم می‌خواند.",
         equalsForm: "llama-server قالب «{flag}=value» را نمی‌خواند. {flag} و مقدار آن را به‌صورت دو آرگومان بنویسید.",
         setByControl: "{flag} با {control} در بالا تنظیم می‌شود و نمی‌توان آن را در اینجا داد.",
-        managed: "{flag} توسط Unsloth مدیریت می‌شود و نمی‌توان آن را در اینجا داد.",
+        managed: "{flag} توسط JrupertBAC مدیریت می‌شود و نمی‌توان آن را در اینجا داد.",
         requestScoped: "{flag} در اینجا فقط یک پیش‌فرض تعیین می‌کند. نمونه‌برداری هر گفتگو در تنظیمات همان گفتگو است.",
         requestScopedApi: "{flag} پیش‌فرض این مدل برای درخواست‌های API است که آن را مشخص نمی‌کنند. گفتگوها از تنظیمات گفتگوی خود استفاده می‌کنند.",
         strippedGpuSelection: "{flags} حذف خواهد شد: انتخاب GPU در بالا جای‌گذاری را تعیین می‌کند. برای دادن آن به‌دست خودتان، «حافظهٔ GPU» را روی «پیش‌فرض» بگذارید.",
@@ -8894,7 +8908,7 @@ export const fa = {
     },
     sections: {
       recommended: "پیشنهادی",
-      unsloth: "Unsloth",
+      unsloth: "JrupertBAC",
       other: "مدل‌های دیگر",
       npu: "NPU",
       exported: "خروجی‌گرفته",
@@ -9077,7 +9091,7 @@ export const fa = {
       effort: "میزان تلاش",
     },
     toasts: {
-      notAudioModel: "{model} هنوز مدل صوتی‌ای نیست که Unsloth بتواند اجرا کند. صفحهٔ صدا خانواده‌های پشتیبانی‌شده را فهرست می‌کند.",
+      notAudioModel: "{model} هنوز مدل صوتی‌ای نیست که JrupertBAC بتواند اجرا کند. صفحهٔ صدا خانواده‌های پشتیبانی‌شده را فهرست می‌کند.",
       npuLoadFailed: "این مدل روی NPU بارگذاری نمی‌شود",
       mlxMacOnly: "مدل‌های MLX فقط روی Macهای دارای Apple Silicon اجرا می‌شوند، بنابراین روی این رایانه بارگذاری نمی‌شود.",
       alreadyDownloaded: "{model} قبلاً دانلود شده است",
@@ -9248,9 +9262,9 @@ export const fa = {
     },
     folderStatus: {
       permissionMac: "در System Settings > Privacy & Security > Files and Folders دسترسی بدهید، سپس فهرست را تازه‌سازی کنید.",
-      permissionWindows: "مجوزهای امنیتی پوشه را بررسی کنید یا در Controlled Folder Access به Unsloth اجازه دهید، سپس فهرست را تازه‌سازی کنید.",
+      permissionWindows: "مجوزهای امنیتی پوشه را بررسی کنید یا در Controlled Folder Access به JrupertBAC اجازه دهید، سپس فهرست را تازه‌سازی کنید.",
       permission: "مجوزهای پوشه را بررسی کنید، سپس فهرست را تازه‌سازی کنید.",
-      denied: "Unsloth اجازهٔ خواندن این پوشه را ندارد",
+      denied: "JrupertBAC اجازهٔ خواندن این پوشه را ندارد",
       partial: "برخی از مدل‌های این پوشه خوانده نشدند",
       missing: "این پوشه دیگر وجود ندارد",
       missingHint: "جابه‌جا یا تغییر نام داده شده است، یا روی درایوی است که متصل نیست.",
@@ -9418,9 +9432,9 @@ export const fa = {
     workingFolder: {
       title: "پوشهٔ کاری",
       description: "جایی که ابزارهای کد و فایل برای هر گفتگو در این پروژه اجرا می‌شوند.",
-      managedFolder: "پوشهٔ مدیریت‌شده توسط Unsloth",
+      managedFolder: "پوشهٔ مدیریت‌شده توسط JrupertBAC",
       chosenHint: "ابزارها فایل‌ها را اینجا می‌خوانند و می‌نویسند.",
-      managedHint: "Unsloth فایل‌های این پروژه را در پوشه‌ای مخصوص خودش نگه می‌دارد.",
+      managedHint: "JrupertBAC فایل‌های این پروژه را در پوشه‌ای مخصوص خودش نگه می‌دارد.",
       branch: "شاخهٔ {name}",
       copyPath: "کپی مسیر پوشه",
       pathCopied: "مسیر پوشه کپی شد",
@@ -9430,7 +9444,7 @@ export const fa = {
       change: "تغییر پوشه",
       choose: "انتخاب پوشه",
       reselect: "برای تلاش دوباره، پوشه را دوباره انتخاب کنید یا از پوشهٔ مدیریت‌شده استفاده کنید.",
-      remoteHint: "انتخاب پوشه در اینجا روی همین رایانه و با دسترسی از راه دور خاموش کار می‌کند. در غیر این صورت از Unsloth Desktop یا پوشهٔ مدیریت‌شده استفاده کنید.",
+      remoteHint: "انتخاب پوشه در اینجا روی همین رایانه و با دسترسی از راه دور خاموش کار می‌کند. در غیر این صورت از JrupertBAC Desktop یا پوشهٔ مدیریت‌شده استفاده کنید.",
       ownerOnly: "فقط مالک می‌تواند پوشهٔ کاری محلی انتخاب کند.",
       unavailable: "انتخاب پوشه با این اتصال در دسترس نیست.",
       changeFailed: "تغییر پوشهٔ کاری انجام نشد",
@@ -9448,7 +9462,7 @@ export const fa = {
       chooseLocal: "انتخاب یک پوشهٔ محلی",
       description: "اسناد پشتیبانی‌شده را همگام نگه می‌دارد تا گفتگوها بتوانند در آن‌ها جستجو کنند. پیوند دادن اجازهٔ ویرایش فایل‌های اصلی را نمی‌دهد.",
       unavailableDesktop: "انتخاب پوشه با این اتصال در دسترس نیست. همچنان می‌توانید اسناد را بارگذاری کنید.",
-      unavailableWeb: "برای افزودن پوشهٔ منبع، Unsloth Desktop را باز کنید. همچنان می‌توانید اسناد را بارگذاری کنید.",
+      unavailableWeb: "برای افزودن پوشهٔ منبع، JrupertBAC Desktop را باز کنید. همچنان می‌توانید اسناد را بارگذاری کنید.",
     },
     sources: {
       title: "منابع",

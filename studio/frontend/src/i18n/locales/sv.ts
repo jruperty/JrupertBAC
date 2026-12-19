@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright 2026-present the Unsloth AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
+// Copyright 2026-present the JrupertBAC AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
 
 export const sv = {
   turns: {
@@ -70,7 +70,7 @@ export const sv = {
     materialLiquid3d: "Liquid Glass 3D",
     materialMacos: "macOS-systemglas",
     materialMacosNote: "Använder macOS genomskinliga fönstermaterial så att skrivbordet syns igenom.",
-    materialNativeFailed: "Den här versionen av Unsloth Desktop kan inte använda macOS-materialet. Uppdatera appen för att aktivera det.",
+    materialNativeFailed: "Den här versionen av JrupertBAC Desktop kan inte använda macOS-materialet. Uppdatera appen för att aktivera det.",
     glassTheme: "Glastema",
     materialStyle: "Stil",
     materialMenus: "Glasmenyer",
@@ -84,18 +84,18 @@ export const sv = {
   },
 
   linkMenu: {
-    openInBrowser: "Öppna i Unsloth-webbläsaren",
+    openInBrowser: "Öppna i JrupertBAC-webbläsaren",
     openExternal: "Öppna i extern webbläsare",
     copyLink: "Kopiera länk",
     saveLinkAs: "Spara länk som…",
-    alwaysInBrowser: "Öppna alltid länkar i Unsloth-webbläsaren",
+    alwaysInBrowser: "Öppna alltid länkar i JrupertBAC-webbläsaren",
     linkCopied: "Länken kopierades",
     copyFailed: "Det gick inte att kopiera.",
     saveFailed: "Det gick inte att spara filen.",
     openFile: "Öppna fil",
     openDefaultApp: "Öppna i standardappen",
     openWith: "Öppna med",
-    unslothBrowser: "Unsloth-webbläsaren",
+    unslothBrowser: "JrupertBAC-webbläsaren",
     newChat: "Ny chatt",
     browserTab: "Ny webbläsarflik",
     saveAs: "Spara som…",
@@ -180,21 +180,21 @@ export const sv = {
       siteInvalid: "Ange en webbplats som example.com eller *.example.com.",
     },
     agent: {
-      working: "Unsloth surfar i den här fliken",
-      waiting: "Unsloth behöver ditt svar i webbläsaren för {chat}",
+      working: "JrupertBAC surfar i den här fliken",
+      waiting: "JrupertBAC behöver ditt svar i webbläsaren för {chat}",
       otherChat: "en annan chatt",
       show: "Visa",
       stop: "Stoppa",
       allow: "Tillåt",
       deny: "Neka",
       ask: {
-        open: "Låta Unsloth öppna {host}?",
-        signIn: "Låta Unsloth logga in på {host}?",
-        submit: "Låta Unsloth skicka det här formuläret på {host}?",
-        click: "Låta Unsloth klicka på ”{name}” på {host}?",
-        history: "Låta Unsloth läsa din webbhistorik?",
-        script: "Låta Unsloth köra det här skriptet på {host}?",
-        pointer: "Låta Unsloth klicka på omärkta delar av {host}, till exempel en rityta?",
+        open: "Låta JrupertBAC öppna {host}?",
+        signIn: "Låta JrupertBAC logga in på {host}?",
+        submit: "Låta JrupertBAC skicka det här formuläret på {host}?",
+        click: "Låta JrupertBAC klicka på ”{name}” på {host}?",
+        history: "Låta JrupertBAC läsa din webbhistorik?",
+        script: "Låta JrupertBAC köra det här skriptet på {host}?",
+        pointer: "Låta JrupertBAC klicka på omärkta delar av {host}, till exempel en rityta?",
       },
       step: {
         open: "Öppnar {detail}",
@@ -300,7 +300,7 @@ export const sv = {
     openLinksSettingDescription:
       "Var länkar i chatten öppnas: i din standardwebbläsare eller i en flik i webbläsaren bredvid konversationen. Länkar till lokala adresser öppnas alltid i din standardwebbläsare.",
     linkDestinationDefault: "Standardwebbläsare",
-    linkDestinationPanel: "Unsloth-webbläsaren",
+    linkDestinationPanel: "JrupertBAC-webbläsaren",
     openFilesSetting: "Öppna filer i webbläsaren",
     openFilesSettingDescription:
       "Dokument som du bifogar, som PDF-filer, Office-filer, HTML och text, öppnas i en webbläsarflik bredvid konversationen i stället för i ett förhandsgranskningsfönster.",
@@ -351,7 +351,7 @@ export const sv = {
     importBookmarksDoneOne: "Importerade {count} bokmärke.",
     importBookmarksDoneMany: "Importerade {count} bokmärken.",
     importBookmarksNone: "Inga nya bokmärken i den filen.",
-    importBookmarksPartial: "Importerade {count}, men {leftOut} till fick inte plats: Unsloth sparar högst {max} bokmärken.",
+    importBookmarksPartial: "Importerade {count}, men {leftOut} till fick inte plats: JrupertBAC sparar högst {max} bokmärken.",
     importBookmarksFailed: "Det gick inte att läsa filen. Välj en HTML-fil med bokmärken som exporterats från en webbläsare.",
     downloadsTitle: "Hämtade filer",
     askWhereToSaveSetting: "Fråga var varje fil ska sparas",
@@ -394,7 +394,7 @@ export const sv = {
     importHistoryDoneOne: "{count} besök importerat.",
     importHistoryDoneMany: "{count} besök importerade.",
     importHistoryNone: "Inga nya besök i den filen.",
-    importHistoryPartial: "{count} importerade, men {leftOut} äldre besök utelämnades: de ligger utanför perioden eller antalet besök som Unsloth sparar.",
+    importHistoryPartial: "{count} importerade, men {leftOut} äldre besök utelämnades: de ligger utanför perioden eller antalet besök som JrupertBAC sparar.",
     importHistoryFailed: "Det gick inte att läsa filen. Välj en History.json-fil som exporterats från Safari eller Google Takeout.",
     downloadSiteAllow: "Tillåt alltid",
     downloadSiteAllowAll: "Tillåt även program",
@@ -435,7 +435,7 @@ export const sv = {
     annotationScreenshotsNever: "Ta aldrig med",
     clearDataSetting: "Rensa webbdata",
     clearDataSettingDescription:
-      "Rensa webbhistorik, hämtningshistorik och cachade sidor. Sidor sparar cookies och webbplatsdata bara tills Unsloth laddas om.",
+      "Rensa webbhistorik, hämtningshistorik och cachade sidor. Sidor sparar cookies och webbplatsdata bara tills JrupertBAC laddas om.",
     manage: "Hantera",
     fullView: {
       enter: "Öppna helvy",
@@ -550,7 +550,7 @@ export const sv = {
       pathCopied: "Sökvägen kopierad",
       openFailed: "Det gick inte att öppna {name}.",
       wrap: "Radbryt",
-      reactNeedsNode: "React-förhandsvisningar kräver Node.js 20.19 eller senare. Installera det om det saknas och kör sedan Unsloths installation igen.",
+      reactNeedsNode: "React-förhandsvisningar kräver Node.js 20.19 eller senare. Installera det om det saknas och kör sedan JrupertBACs installation igen.",
       reactFailed: "Det gick inte att förbereda förhandsvisningen. Kör den igen för att försöka på nytt.",
     },
     pages: {
@@ -638,7 +638,7 @@ export const sv = {
         "{host} ber besökare bevisa att de är människor, vilket appens inbyggda vy inte kan göra här. Öppna den i din webbläsare i stället.",
       botCheckDescriptionWeb:
         "{host} ber besökare bevisa att de är människor, vilket appens inbyggda vy inte kan göra här. Öppna den i din webbläsare eller i {app}, som kan öppna den.",
-      desktopApp: "Unsloth-skrivbordsappen",
+      desktopApp: "JrupertBAC-skrivbordsappen",
       resubmit:
         "Sidan kom från ett formulär. Om du läser in den igen skickas formuläret igen, vilket kan upprepa det som formuläret gjorde.",
       upload:
@@ -658,7 +658,7 @@ export const sv = {
       blocked:
         "Den här adressen kan inte öppnas i webbläsarpanelen. Den öppnar bara offentliga webbplatser.",
       blockedLocal: "Den här lokala adressen kan inte öppnas här. Skriv den i adressfältet för att öppna den.",
-      studioAddress: "Det här är Unsloths egen adress, så den kan inte öppnas i webbläsarpanelen.",
+      studioAddress: "Det här är JrupertBACs egen adress, så den kan inte öppnas i webbläsarpanelen.",
       clearDataSettingDescription:
         "Rensa webbhistorik, hämtningshistorik, cachade sidor samt de cookies och webbplatsdata som sidor sparar, vilket loggar ut dig från webbplatser.",
       clearDataDescription:
@@ -693,15 +693,15 @@ export const sv = {
       anyApp: "Datoranvändning",
       anyAppDescription: "Låt modeller se skärmen och styra <b>musen och tangentbordet</b>. Chattar frågar innan de börjar, inför en ny app och innan något riskabelt görs. Skärmbilder skickas till modellen du chattar med.",
       browser: "Webbläsare",
-      desktopOnlyDescription: "Datoranvändning fungerar i Unsloths skrivbordsapp. Öppna de här inställningarna där för att slå på den.",
-      browserDescription: "Låt modeller öppna sidor i Unsloths webbläsarpanel, läsa dem och klicka och skriva åt dig.",
+      desktopOnlyDescription: "Datoranvändning fungerar i JrupertBACs skrivbordsapp. Öppna de här inställningarna där för att slå på den.",
+      browserDescription: "Låt modeller öppna sidor i JrupertBACs webbläsarpanel, läsa dem och klicka och skriva åt dig.",
       screen: "Se skärmen",
       screenDescription: "macOS frågar om detta under ”Skärm- och systemljudinspelning”.",
       input: "Använda musen och tangentbordet",
       inputDescription: "macOS frågar om detta under ”Hjälpmedel”.",
       allowed: "Tillåtet",
       allow: "Tillåt",
-      restartNote: "Starta om Unsloth när du har tillåtit båda i Systeminställningar.",
+      restartNote: "Starta om JrupertBAC när du har tillåtit båda i Systeminställningar.",
       coordinates: "Hur modellen pekar",
       coordinatesDescription: "Automatiskt väljer efter modellfamilj. Ändra om klick hamnar på fel ställe.",
       coordinatesAuto: "Automatiskt",
@@ -730,7 +730,7 @@ export const sv = {
     },
   },
   managedEngines: {
-    strataFullInstall: "Strata kräver en fullständig installation av Unsloth.",
+    strataFullInstall: "Strata kräver en fullständig installation av JrupertBAC.",
     useLlamaCpp: "Använd llama.cpp",
     gpu: "GPU:er",
     gpuHelp: "Välj vilka GPU:er som ska användas.",
@@ -772,7 +772,7 @@ export const sv = {
     strataParallelHelp: "Hur många förfrågningar Strata besvarar samtidigt. Automatiskt anpassar det efter GPU:n. Vissa modeller svarar på en förfrågan i taget.",
     default: "Standard",
     installRequired: "installation krävs",
-    ownerRequired: "Be Unsloth-ägaren att installera den här motorn.",
+    ownerRequired: "Be JrupertBAC-ägaren att installera den här motorn.",
     cancelInstall: "Avbryt installationen",
     installed: "Installerad {version}",
     repair: "Reparera",
@@ -786,8 +786,8 @@ export const sv = {
     confirm: "Installera {engine} {version}? Detta kan hämta flera GB.",
     confirmSized: "Installera {engine} {version}? Cirka {size} att hämta.",
     wslSetup:
-      "I Windows körs {engine} i en privat WSL2-miljö som Unsloth konfigurerar. Räkna med en administratörsfråga och eventuellt en omstart.",
-    wslReady: "I Windows körs {engine} inuti Unsloths privata WSL2-miljö.",
+      "I Windows körs {engine} i en privat WSL2-miljö som JrupertBAC konfigurerar. Räkna med en administratörsfråga och eventuellt en omstart.",
+    wslReady: "I Windows körs {engine} inuti JrupertBACs privata WSL2-miljö.",
     wslRestart:
       "Starta om Windows för att slutföra aktiveringen av WSL2 och klicka sedan på Installera igen.",
     background: "Installeras i bakgrunden.",
@@ -811,10 +811,10 @@ export const sv = {
     copied: "Kommandot kopierat",
     copyFailed: "Det gick inte att kopiera kommandot",
     copiedRunIt:
-      "Kommandot kopierat. Kör det i en terminal på datorn som kör Unsloth och växla sedan till Hög.",
-    ownerOnly: "Endast ägaren kan installera den, från datorn som kör Unsloth.",
+      "Kommandot kopierat. Kör det i en terminal på datorn som kör JrupertBAC och växla sedan till Hög.",
+    ownerOnly: "Endast ägaren kan installera den, från datorn som kör JrupertBAC.",
     running:
-      "Konfigurerar. Godkänn lösenords- eller administratörsfrågan på datorn som kör Unsloth…",
+      "Konfigurerar. Godkänn lösenords- eller administratörsfrågan på datorn som kör JrupertBAC…",
     succeeded: "OS-sandlådan är klar. Sandlåda Hög är på.",
     stillUnavailable:
       "Konfigurationen slutfördes, men OS-sandlådan klarar fortfarande inte kontrollen.",
@@ -1017,7 +1017,7 @@ export const sv = {
     hideFromSidebar: "Dölj från sidofältet",
     christmasTitle: "God helg",
     winterTitle: "Låt det snöa",
-    christmasDescription: "Unsloth är pyntat för helgerna.",
+    christmasDescription: "JrupertBAC är pyntat för helgerna.",
     winterDescription: "En stillsam vinterlook för de kalla månaderna.",
     globeHint: "Klicka på snöglobben för att skaka den",
     chooseTheme: "Välj ett helgtema",
@@ -1078,7 +1078,7 @@ export const sv = {
   },
   picker: {
     unifiedTightFit: "Snäv passform",
-    unifiedTightFitHint: "Kan laddas med kortare kontext eller köras långsammare på den här Macen.",
+    unifiedTightFitHint: "Kan laddas med kortare kontext eller köras långsammare på den här datorn.",
     residentToRun: "för att köra",
     residentToRunHint: "GPU-minne som laddningskontrollen kräver under körning",
     onDevice: "På enheten",
@@ -1156,7 +1156,7 @@ export const sv = {
       troubleshooting: "Felsökning",
       systemStatus: "Systemstatus",
       sendFeedback: "Skicka feedback",
-      about: "Om Unsloth",
+      about: "Om JrupertBAC",
     },
     find: {
       label: "Sök på sidan",
@@ -1177,7 +1177,7 @@ export const sv = {
     alpha: "ALPHA",
     beta: "BETA",
     brand: "unsloth",
-    product: "Unsloth",
+    product: "JrupertBAC",
     accountMenu: "Kontomeny för {name}",
     updateAvailable: "Uppdatering tillgänglig",
     resize: {
@@ -1186,7 +1186,7 @@ export const sv = {
       drag: "Dra för att ändra storlek",
     },
     aria: {
-      home: "Unsloth-startsida",
+      home: "JrupertBAC-startsida",
       closeSidebar: "Stäng sidofält",
       openSidebar: "Öppna sidofält",
       resizeSidebar: "Ändra storlek på eller fäll ihop sidofältet",
@@ -1557,7 +1557,7 @@ export const sv = {
       signInNameSave: "Spara namn",
       title: "Konton",
       description:
-        "Skapa privata Unsloth-konton. Nya användare loggar in med en engångskod för konfiguration och väljer ett lösenord.",
+        "Skapa privata JrupertBAC-konton. Nya användare loggar in med en engångskod för konfiguration och väljer ett lösenord.",
       username: "Användarnamn",
       create: "Skapa konto",
       createDescription:
@@ -1616,7 +1616,7 @@ export const sv = {
     title: "Inställningar",
     dialog: {
       title: "Inställningar",
-      description: "Hantera dina Unsloth-inställningar.",
+      description: "Hantera dina JrupertBAC-inställningar.",
       closeAriaLabel: "Stäng inställningar",
       searchPlaceholder: "Sök inställningar …",
       searchNoResults: "Inga inställningar hittades.",
@@ -1737,7 +1737,7 @@ export const sv = {
       showGeneratedMediaDescription:
         "Bilder, videor och ljud från sidorna Bilder, Video och Ljud.",
       showFineTunesDescription:
-        "Modeller som du tränat eller exporterat i Unsloth.",
+        "Modeller som du tränat eller exporterat i JrupertBAC.",
       deletingSection: "Borttagning",
       confirmDelete: "Bekräfta före borttagning",
       confirmDeleteDescription:
@@ -1762,14 +1762,14 @@ export const sv = {
       storageError: "Det gick inte att läsa bibliotekets lagring.",
       locationsSection: "Filer på disk",
       locationsDescription:
-        "Var Unsloth sparar varje typ av fil. Biblioteksmappar är etiketter inuti Unsloth, inte mappar på disk. Finjusteringar och exporter ligger kvar där de är, eftersom träning och chattar refererar till dem via sökväg.",
+        "Var JrupertBAC sparar varje typ av fil. Biblioteksmappar är etiketter inuti JrupertBAC, inte mappar på disk. Finjusteringar och exporter ligger kvar där de är, eftersom träning och chattar refererar till dem via sökväg.",
       locationUploads: "Biblioteksuppladdningar",
       locationExports: "Exporter",
       revealFailed: "Det gick inte att öppna filhanteraren",
       locationReset: "Återställ",
       locationMoveTitle: "Flytta {name} till en ny mapp",
       locationMoveDescription:
-        "Välj valfri mapp. Om den redan innehåller filer skapar Unsloth en egen mapp i den. Allt som redan finns här flyttas också.",
+        "Välj valfri mapp. Om den redan innehåller filer skapar JrupertBAC en egen mapp i den. Allt som redan finns här flyttas också.",
       locationMoveAction: "Flytta hit",
       locationMoving: "Flyttar {name}…",
       locationMoved: "{name} har flyttats",
@@ -1802,11 +1802,11 @@ export const sv = {
     importExport: {
       title: "Import och export",
       description:
-        "Importera chattar och projekt från andra appar till Unsloth och exportera dina egna för att använda dem var du vill.",
+        "Importera chattar och projekt från andra appar till JrupertBAC och exportera dina egna för att använda dem var du vill.",
       syncSection: "Automatisk synkronisering",
       keepInSync: "Håll importerat innehåll synkroniserat",
       syncOn:
-        "Kontrollerar apparna du har importerat från med {minutes} minuters mellanrum och när Unsloth startar.",
+        "Kontrollerar apparna du har importerat från med {minutes} minuters mellanrum och när JrupertBAC startar.",
       syncPaused: "Synkroniseringen är pausad. Dina innehållsval har sparats.",
       syncSaveFailed: "Det gick inte att ändra den automatiska synkroniseringen.",
       contentToSync: "Innehåll att synkronisera",
@@ -1826,7 +1826,7 @@ export const sv = {
       chatCountOne: "1 chatt",
       nothingFound: "Inga konversationer från {source} hittades.",
       saveSelection: "Spara",
-      unslothRow: "En annan Unsloth-installation",
+      unslothRow: "En annan JrupertBAC-installation",
       otherApps: "Andra appar",
       selectTitle: "Välj objekt att importera",
       selectDescription:
@@ -1834,24 +1834,24 @@ export const sv = {
       toolsSetup: "Verktyg och konfiguration",
       mcpServersShort: "MCP-servrar",
       instructions: "Instruktioner",
-      instructionsDetail: "Lägg till {path} i minnet i Unsloth",
-      instructionsAlready: "Finns redan i minnet i Unsloth",
+      instructionsDetail: "Lägg till {path} i minnet i JrupertBAC",
+      instructionsAlready: "Finns redan i minnet i JrupertBAC",
       instructionsInfo:
-        "Instruktionerna läggs till i ditt minne under Inställningar > Anpassning, som Unsloth läser i varje chatt. Du kan redigera eller ta bort instruktionerna där.",
+        "Instruktionerna läggs till i ditt minne under Inställningar > Anpassning, som JrupertBAC läser i varje chatt. Du kan redigera eller ta bort instruktionerna där.",
       mcpServers: "MCP-servrar ({count})",
       mcpServersInfo:
-        "Servrarna läggs till bland MCP-servrarna i Unsloth i avstängt läge. Varje server körs först när du aktiverar den.",
+        "Servrarna läggs till bland MCP-servrarna i JrupertBAC i avstängt läge. Varje server körs först när du aktiverar den.",
       mcpAlready: "Redan tillagd",
       projects: "Projekt ({count})",
       projectsDetail: "Använd dina befintliga projektmappar",
       projectsInfo:
-        "Varje mapp som du har chattat i blir ett projekt i Unsloth. Projekt som inte är markerade undantas också från automatisk synkronisering.",
+        "Varje mapp som du har chattat i blir ett projekt i JrupertBAC. Projekt som inte är markerade undantas också från automatisk synkronisering.",
       chatSessions: "Chattsessioner ({count})",
       chatSessionsDetail: "Konversationer i projekten du valde",
       chatSessionsRecents: "Senaste chattar läggs till i ”Senaste”",
       chatSessionsInfo:
         "Innehåller meddelanden, verktygsanrop och deras resultat samt inklistrade bilder. Vid nästa import läggs bara nytt innehåll till.",
-      importToUnsloth: "Importera till Unsloth",
+      importToUnsloth: "Importera till JrupertBAC",
       setupImported: "Konfigurationen importerades från {source}.",
       addedInstructions: "Instruktionerna lades till i minnet.",
       addedMcpServer: "1 MCP-server lades till i avstängt läge.",
@@ -1880,7 +1880,7 @@ export const sv = {
       exportChooseDescription:
         "Välj projekt, arkiverade chattar, ett tidsintervall och ett format.",
       exportTitle: "Välj objekt att exportera",
-      exportDescription: "Välj vad som ska ingå i nedladdningen. Inget ändras i Unsloth.",
+      exportDescription: "Välj vad som ska ingå i nedladdningen. Inget ändras i JrupertBAC.",
       exportProjectsDetail: "Projekt och chattar utanför projekt",
       exportArchived: "Arkiverade chattar ({count})",
       exportArchivedDetail: "Inkludera chattar som du har arkiverat",
@@ -1994,7 +1994,7 @@ export const sv = {
         },
         logOut: {
           label: "Logga ut",
-          description: "Logga ut från Unsloth",
+          description: "Logga ut från JrupertBAC",
         },
         approveToolRequest: {
           label: "Godkänn begäran",
@@ -2219,14 +2219,14 @@ export const sv = {
       osIsolation: "OS-sandlåda ({backend})",
       softwareSafeguards: "Programvaruskydd",
       noReason:
-        "Ingen OS-sandlåda fungerar här ännu, så Unsloth kontrollerar varje anrop i stället.",
+        "Ingen OS-sandlåda fungerar här ännu, så JrupertBAC kontrollerar varje anrop i stället.",
       runsInCmd:
         "Körs i cmd.exe, eftersom Git Bash inte kan starta i Windows-sandlådan.",
       loadError: "Det gick inte att läsa in sandlådans status",
       saveError: "Det gick inte att spara sandlådeinställningen",
       prepareError: "Det gick inte att förbereda den här datorn",
       unsupported:
-        "Den här Unsloth-servern rapporterar ännu inte sandlådans status. Uppdatera Unsloth för att hantera den här.",
+        "Den här JrupertBAC-servern rapporterar ännu inte sandlådans status. Uppdatera JrupertBAC för att hantera den här.",
       windowsSection: "Windows-sandlåda (förhandsversion)",
       windowsDescription:
         "Microsofts MXC-sandlåda. Den använder containern som är inbyggd i Windows, eller en reservsandlåda på Windows-versioner utan den.",
@@ -2240,11 +2240,11 @@ export const sv = {
       optInNotNeeded:
         "Behövs inte på den här datorn, eftersom den inbyggda containern fungerar.",
       disclosure:
-        "Reservsandlådan kräver ett engångssteg som administratör, Förbered den här datorn, som måste upprepas efter varje omstart. Medan ett verktyg körs ger Unsloth det tillfällig åtkomst till de mappar det behöver. MXC är fortfarande en förhandsversion, inte en säkerhetsgräns.",
+        "Reservsandlådan kräver ett engångssteg som administratör, Förbered den här datorn, som måste upprepas efter varje omstart. Medan ett verktyg körs ger JrupertBAC det tillfällig åtkomst till de mappar det behöver. MXC är fortfarande en förhandsversion, inte en säkerhetsgräns.",
       lockedDacl: "Inställt av UNSLOTH_MXC_ALLOW_DACL_FALLBACK",
       grantsLabel: "Snabbare verktygsstarter",
       grantsDescription:
-        "Behåller läsåtkomst till Unsloths egna körmiljömappar mellan anrop. När det är av startar varje anrop några sekunder långsammare.",
+        "Behåller läsåtkomst till JrupertBACs egna körmiljömappar mellan anrop. När det är av startar varje anrop några sekunder långsammare.",
       lockedGrants: "Inställt av UNSLOTH_MXC_PERSISTENT_READ_GRANTS",
       memoryLabel: "Minnesgräns",
       memoryDescription: "Mest minne som ett Python- eller Terminal-anrop i sandlådan kan reservera. Gäller från nästa anrop. Standard är {defaultSize} GB.",
@@ -2266,7 +2266,7 @@ export const sv = {
       prepDeclined: "Administratörsfrågan avböjdes.",
       prepFailed: "Förberedelsen misslyckades.",
       setupLabel: "OS-sandlåda",
-      setupCommandHint: "Kör detta på datorn där Unsloth körs:",
+      setupCommandHint: "Kör detta på datorn där JrupertBAC körs:",
       macosBuiltIn:
         "macOS har en inbyggd sandlåda, så det finns inget att installera.",
       setupKeywords:
@@ -2299,12 +2299,12 @@ export const sv = {
       levelHigh: "Hög",
       levelLow: "Låg",
       levelHighShort: "Lägger till OS-isolering för Python och Terminal",
-      editorMcpWarning: "{name} MCP kör kod med appens behörigheter utanför Unsloths sandlåda, även när sandlådenivån Hög är vald. Koden kan komma åt filer utanför ditt projekt.",
+      editorMcpWarning: "{name} MCP kör kod med appens behörigheter utanför JrupertBACs sandlåda, även när sandlådenivån Hög är vald. Koden kan komma åt filer utanför ditt projekt.",
       levelLowShort: "Endast programvara. Riskabel kod frågar först",
       levelFullAccessNote:
         "Fullständig åtkomst stänger av sandlådan. Den här inställningen gäller igen när du väljer en annan nivå.",
       learnMore: "Läs mer",
-      managedNote: "Ägaren av den här Unsloth-servern konfigurerar OS-sandlådan.",
+      managedNote: "Ägaren av den här JrupertBAC-servern konfigurerar OS-sandlådan.",
       trustedFoldersTitle: "Betrodda mappar",
       trustedFoldersLabel: "Kör utan att fråga",
       trustedFoldersDescription: "Python och Terminal får läsa och köra filer i de här mapparna utan att be om godkännande, bara i dina egna chattar. Att skriva till dem frågar fortfarande. En mapp per rad.",
@@ -2316,7 +2316,7 @@ export const sv = {
       trustedFoldersInvalidPathError: "Mappar vars sökväg innehåller radbrytningar eller inledande eller avslutande mellanslag kan inte läggas till.",
     },
     debugging: {
-      description: "Läs Unsloths loggar utan att lämna appen.",
+      description: "Läs JrupertBACs loggar utan att lämna appen.",
       logSection: "Loggfil",
       source: "Loggfil",
       sourceHint:
@@ -2365,9 +2365,9 @@ export const sv = {
       openLogsFolderFailed: "Det gick inte att öppna loggmappen.",
       exportFailed: "Det gick inte att hämta loggarna.",
       exportTooOld:
-        "Den Unsloth-backend som körs är för gammal för att exportera loggar. Uppdatera den och starta om.",
+        "Den JrupertBAC-backend som körs är för gammal för att exportera loggar. Uppdatera den och starta om.",
       exportForbidden:
-        "För att hämta alla loggar krävs en inloggad Unsloth-session. En API-nyckel räcker inte.",
+        "För att hämta alla loggar krävs en inloggad JrupertBAC-session. En API-nyckel räcker inte.",
       keywords:
         "felsökning logg loggar fel krasch spårning stackspårning diagnostik misslyckades debug debugging log logs error errors crash traceback stack trace troubleshoot diagnostics failed",
     },
@@ -2377,15 +2377,15 @@ export const sv = {
       dictation: {
         audioUploadTitle: "Diktera med en inspelning",
         audioUploadDescription:
-          "Din webbläsare kräver en säker anslutning (HTTPS) för att spela in direkt i Unsloth. På den här HTTP-anslutningen kan du använda telefonens inspelningsapp eller välja en sparad inspelning i stället. Din Unsloth-server transkriberar ljudet och lägger till texten i ditt meddelande.",
+          "Din webbläsare kräver en säker anslutning (HTTPS) för att spela in direkt i JrupertBAC. På den här HTTP-anslutningen kan du använda telefonens inspelningsapp eller välja en sparad inspelning i stället. Din JrupertBAC-server transkriberar ljudet och lägger till texten i ditt meddelande.",
         audioUploadChooseFile: "Välj inspelning",
         audioUploadRecord: "Spela in ljud",
         audioUploadIphoneHint:
           "På iPhone sparar du en inspelning från Röstmemon eller en annan inspelningsapp och väljer den sedan här.",
         audioUploadServerModelNote:
-          "Den här inspelningen använder den lokala modellen som visas ovan på Unsloth-servern, även om vanlig diktering använder en annan motor.",
+          "Den här inspelningen använder den lokala modellen som visas ovan på JrupertBAC-servern, även om vanlig diktering använder en annan motor.",
         audioUploadAutomatic: "Automatisk",
-        audioUploadModelReady: "Redo på den här Unsloth-servern",
+        audioUploadModelReady: "Redo på den här JrupertBAC-servern",
         audioUploadRetryTitle: "Det gick inte att transkribera {file}",
         audioUploadRetry: "Försök transkribera igen",
         audioUploadChooseModel:
@@ -2489,7 +2489,7 @@ export const sv = {
           "Tillåt mikrofonåtkomst för att visa enhetsnamn",
         allowMicrophone: "Tillåt mikrofon",
         micAccessBlocked:
-          "Mikrofonåtkomsten blockerades. Tillåt mikrofonåtkomst för denna Unsloth-sida och försök sedan igen.",
+          "Mikrofonåtkomsten blockerades. Tillåt mikrofonåtkomst för denna JrupertBAC-sida och försök sedan igen.",
         micAccessBlockedDesktop:
           "Mikrofonåtkomsten blockerades. Försök igen och välj Tillåt, eller aktivera mikrofonen i systemets integritetsinställningar.",
         micAccessUnsupported:
@@ -2564,7 +2564,7 @@ export const sv = {
         engineSystemDescription: "Inbyggda enhetsröster",
         engineStudioDescription: "Talar med en modell som är inläst i Ljud › Text till tal",
         engineSystem: "Systemröster",
-        engineStudio: "Unsloth-modell",
+        engineStudio: "JrupertBAC-modell",
         engineCustom: "Anpassad slutpunkt",
         engineCustomDescription:
           "En OpenAI-kompatibel TTS-server från dina anslutningar (t.ex. Kokoro)",
@@ -2602,7 +2602,7 @@ export const sv = {
     },
     general: {
       title: "Allmänt",
-      description: "Globala inställningar för Unsloth.",
+      description: "Globala inställningar för JrupertBAC.",
       account: "Konto",
       huggingFaceToken: "Hugging Face-token",
       huggingFaceTokenDescription:
@@ -2613,7 +2613,7 @@ export const sv = {
       checkingToken: "Kontrollerar token ...",
       tokenValidated: "Token validerad",
       password: "Lösenord",
-      passwordDescription: "Byt lösenordet för detta Unsloth-konto.",
+      passwordDescription: "Byt lösenordet för detta JrupertBAC-konto.",
       passwordDialog: {
         trigger: "Byt lösenord",
         title: "Byt lösenord",
@@ -2622,7 +2622,7 @@ export const sv = {
         setTrigger: "Ange lösenord för fjärråtkomst",
         setTitle: "Ange lösenord för fjärråtkomst",
         setDescription:
-          "Välj lösenordet som fjärrwebbläsare använder för att logga in som unsloth (minst {minLength} tecken). Unsloth Desktop App fortsätter att logga in automatiskt.",
+          "Välj lösenordet som fjärrwebbläsare använder för att logga in som unsloth (minst {minLength} tecken). JrupertBAC Desktop App fortsätter att logga in automatiskt.",
         setSubmit: "Ange lösenord",
         setting: "Anger ...",
         setDone: "Lösenordet har angetts.",
@@ -2649,7 +2649,7 @@ export const sv = {
       mlWarmup: {
         sectionTitle: "Prestanda vid start",
         description: "Förbered valda funktioner för snabbare första användning. Alla är av som standard. Alternativen kan läsa in delade beroenden och använda mer RAM när appen är inaktiv.",
-        restartRequired: "Ändringarna tillämpas efter att Unsloth har startats om.",
+        restartRequired: "Ändringarna tillämpas efter att JrupertBAC har startats om.",
         hardwareLabel: "Identifiering av maskinvara",
         hardwareDescription: "Identifiera GPU och förbered PyTorch.",
         textLabel: "Textmodeller",
@@ -2733,27 +2733,33 @@ export const sv = {
           "kv cache kontext växling återuppta bild video context swap resume image",
         apiOnly: "Avlasta endast modeller som lästs in av API:et",
         apiOnlyDescription:
-          "Avlastning efter inaktivitet lämnar en modell som du läst in från Unsloth i minnet och frigör endast de som lästs in av en API-begäran.",
+          "Avlastning efter inaktivitet lämnar en modell som du läst in från JrupertBAC i minnet och frigör endast de som lästs in av en API-begäran.",
       },
       modelAliases: {
         sectionTitle: "Modellalias (OpenAI API)",
         description:
           "Korta namn som API-klienter kan använda i stället för modellens fullständiga namn.",
-        namePlaceholder: "fast-chat",
+        namePlaceholder: "Alias, t.ex. qwen",
         nameAriaLabel: "Aliasnamn",
         modelAriaLabel: "Modell som aliaset pekar på",
-        modelPlaceholder: "unsloth/Qwen3-4B-GGUF:Q4_K_M",
+        modelPlaceholder: "Välj en modell eller klistra in ett ID",
         removeAriaLabel: "Ta bort alias",
+        loadingModels: "Läser in modeller…",
+        noModels: "Inga nedladdade modeller ännu",
+        loadedModels: "Inlästa",
         add: "Lägg till alias",
         loadError: "Det gick inte att läsa in modellalias.",
         saveError: "Det gick inte att spara modellalias.",
         contextLength: "Kontextlängd",
+        contextLengthHint: "Hur många tokens modellen kan hålla. Auto använder dina sparade körinställningar för den här modellen om du har några; annars anpassar JrupertBAC kontexten efter ditt minne.",
         kvCacheType: "Typ av KV-cache",
+        kvCacheTypeHint: "Hur exakt uppmärksamhetscachen lagras. q8_0 eller q4_0 får plats med mer kontext i minnet mot en liten kvalitetsförlust. Auto använder dina sparade inställningar för den här modellen om du har några; annars väljer JrupertBAC standardvärdet.",
         speculativeDecoding: "Spekulativ avkodning",
-        savedSetting: "Sparad inställning",
+        speculativeDecodingHint: "Skissar tokens i förväg för att snabba upp genereringen. Auto använder dina sparade inställningar för den här modellen om du har några; annars väljer JrupertBAC standardvärdet.",
+        savedSetting: "Auto",
         loadSettings: "Inläsningsinställningar",
-        loadSettingsHint:
-          "Endast GGUF-modeller. Tomma fält använder modellens sparade inställningar.",
+        fillFromSaved: "Fyll i från sparad inställning",
+        fillFromSavedLabel: "Kopierar kontext, KV-cache och spekulativ avkodning",
       },
       previewSharing: {
         sectionTitle: "Delning av förhandsvisning",
@@ -2815,7 +2821,7 @@ export const sv = {
         fahrenheit: "Temperaturer i Fahrenheit",
         fahrenheitDescription: "Visa CPU- och GPU-temperaturer i °F i stället för °C.",
         time: "Tid",
-        timeDescription: "Klockformat och tidszon för alla tider som visas i Unsloth.",
+        timeDescription: "Klockformat och tidszon för alla tider som visas i JrupertBAC.",
         timeZoneSystem: "Systemstandard",
         timeZoneSearch: "Sök tidszoner",
         timeZoneNoResults: "Inga matchande tidszoner",
@@ -2839,18 +2845,18 @@ export const sv = {
       },
       startup: {
         sectionTitle: "Start",
-        launchAtLogin: "Kör Unsloth vid inloggning",
+        launchAtLogin: "Kör JrupertBAC vid inloggning",
         launchAtLoginDescription:
-          "Starta Unsloth i bakgrunden när du loggar in. Programmet ligger kvar i menyraden eller systemfältet tills du öppnar det.",
+          "Starta JrupertBAC i bakgrunden när du loggar in. Programmet ligger kvar i menyraden eller systemfältet tills du öppnar det.",
         closeToTray: "Stäng till systemfältet",
         closeToTrayDescription:
-          "Låt Unsloth och dess server fortsätta köra i bakgrunden när du stänger huvudfönstret.",
+          "Låt JrupertBAC och dess server fortsätta köra i bakgrunden när du stänger huvudfönstret.",
         closeToTraySaveError:
           "Det gick inte att uppdatera inställningen för att stänga till systemfältet.",
 
         menuBarIcon: "Visa i menyraden",
         menuBarIconDescription:
-          "Visa Unsloth-ikonen i menyraden i macOS. När den är dold ligger Unsloth kvar i Dock i stället, även när programmet startar vid inloggning.",
+          "Visa JrupertBAC-ikonen i menyraden i macOS. När den är dold ligger JrupertBAC kvar i Dock i stället, även när programmet startar vid inloggning.",
         menuBarIconSaveError:
           "Det gick inte att uppdatera inställningen för menyradsikonen.",
         loadError:
@@ -2872,7 +2878,7 @@ export const sv = {
         sectionTitle: "Energi",
         keepAwake: "Håll datorn vaken",
         keepAwakeDescription:
-          "Hindrar datorn från att gå i viloläge av sig själv medan Unsloth körs. Skärmen kan fortfarande stängas av.",
+          "Hindrar datorn från att gå i viloläge av sig själv medan JrupertBAC körs. Skärmen kan fortfarande stängas av.",
         keepAwakeKeywords: "viloläge sömn vänteläge strömsparläge energi sleep caffeinate",
         loadError: "Det gick inte att läsa in inställningen för att hålla datorn vaken.",
         saveError: "Det gick inte att uppdatera inställningen för att hålla datorn vaken.",
@@ -2882,10 +2888,10 @@ export const sv = {
         sourceDescription:
           "Var modellhubben söker och hämtar. Välj ModelScope om Hugging Face är blockerat eller långsamt i ditt nätverk.",
         sourceFallback:
-          "ModelScope kunde inte startas, så Hugging Face används. Kontrollera Unsloth-loggarna.",
+          "ModelScope kunde inte startas, så Hugging Face används. Kontrollera JrupertBAC-loggarna.",
         autoSourceTitle: "Modellkällan har bytts till ModelScope",
         autoSourceDescription:
-          "Hugging Face är ofta långsamt eller blockerat i din region, så Unsloth hämtar nu modeller från ModelScope.",
+          "Hugging Face är ofta långsamt eller blockerat i din region, så JrupertBAC hämtar nu modeller från ModelScope.",
         autoSourceAction: "Öppna inställningar för modellkälla",
         sectionTitle: "Modellhubb",
         endpoint: "Hugging Face-slutpunkt",
@@ -3007,7 +3013,7 @@ export const sv = {
         menuSubtitle: "Används för filsökning",
         device: "Enhet för inbäddning",
         deviceDescription:
-          "Var inbäddningsmodellen körs, för alla modeller. GPU indexerar stora dokumentmängder snabbare men håller en del VRAM upptaget tills Unsloth startas om.",
+          "Var inbäddningsmodellen körs, för alla modeller. GPU indexerar stora dokumentmängder snabbare men håller en del VRAM upptaget tills JrupertBAC startas om.",
         deviceAuto: "Automatiskt",
         deviceCpu: "CPU",
         deviceGpu: "GPU",
@@ -3070,19 +3076,19 @@ export const sv = {
         action: "Återställ inställningar",
         confirmTitle: "Återställa alla lokala inställningar?",
         confirmDescription:
-          "Rensar enbart lokala inställningar och läser in Unsloth igen. Chattar, API-åtkomst och databasbaserade inställningar behålls.",
+          "Rensar enbart lokala inställningar och läser in JrupertBAC igen. Chattar, API-åtkomst och databasbaserade inställningar behålls.",
         confirmAction: "Återställ och läs in igen",
       },
     },
     profile: {
       title: "Konto",
-      description: "Hur din profil visas i Unsloth.",
+      description: "Hur din profil visas i JrupertBAC.",
       changePicture: "Byt profilbild",
       uploadPhoto: "Ladda upp foto",
       removePhoto: "Ta bort",
       pictureOptions: "Alternativ för profilbild",
       displayName: "Visningsnamn",
-      nickname: "Vad ska Unsloth kalla dig?",
+      nickname: "Vad ska JrupertBAC kalla dig?",
       nicknamePlaceholder: "Smeknamn",
       nicknameSaved: "Föredraget namn har sparats",
       avatarShape: "Avatarform",
@@ -3113,12 +3119,12 @@ export const sv = {
       stats: {
         title: "Din statistik",
         subtitle:
-          "Allt nedan räknas från din egen historik. Ingenting samlas in eller skickas till Unsloth.",
+          "Allt nedan räknas från din egen historik. Ingenting samlas in eller skickas till JrupertBAC.",
         retry: "Försök igen",
         exportCsv: "Exportera CSV",
         exportError: "Det gick inte att exportera tokenanvändningen",
         privacyNote:
-          "Statistiken beräknas från lokal chatt, API-användning och träningshistorik som lagras av din Unsloth-installation. API-uppmaningar, svar och nycklar lagras aldrig för statistik. Ingenting skickas till Unsloth eller tredje part.",
+          "Statistiken beräknas från lokal chatt, API-användning och träningshistorik som lagras av din JrupertBAC-installation. API-uppmaningar, svar och nycklar lagras aldrig för statistik. Ingenting skickas till JrupertBAC eller tredje part.",
         emptyChats:
           "Ingen chatt- eller API-användning ännu. Starta en konversation eller gör en autentiserad lokal API-begäran så fylls statistiken i här.",
         lifetimeTokens: "Totalt antal token",
@@ -3150,7 +3156,7 @@ export const sv = {
         tokensIn: "Skickade token",
         tokensOut: "Genererade token",
         totalTokens: "Totalt antal token",
-        studioChatTokens: "Unsloth Chat-token",
+        studioChatTokens: "JrupertBAC Chat-token",
         apiTokens: "API-token",
         cachedTokens: "Cachade token",
         cachedValue: "{tokens} ({percent} % av indata)",
@@ -3185,7 +3191,7 @@ export const sv = {
         description: "Visar helgraden i sidofältet den här säsongen.",
       },
       title: "Utseende",
-      description: "Hur Unsloth ser ut på den här enheten.",
+      description: "Hur JrupertBAC ser ut på den här enheten.",
       themeFile: {
         title: "Temafil",
         importLabel: "Importera ett tema",
@@ -3213,7 +3219,7 @@ export const sv = {
         undone: "Tidigare utseende återställt",
         undoneWithoutBackground: "Det tidigare utseendet har återställts, men bakgrundsbilden kunde inte återställas.",
         fileTooLarge: "Den här filen är för stor för att vara ett tema.",
-        fileInvalid: "Den här filen är inte ett giltigt Unsloth-tema.",
+        fileInvalid: "Den här filen är inte ett giltigt JrupertBAC-tema.",
         copyCode: "Kopiera eller exportera anpassat tema",
         copyAction: "Kopiera",
         copyNeedsFile: "Typsnitt och bakgrundsbild får bara plats i en exporterad fil.",
@@ -3221,10 +3227,10 @@ export const sv = {
         copied: "Temat har kopierats. Klistra in det i Importera tema för att få tillbaka det.",
         copyFailed: "Temat kunde inte kopieras.",
         importCode: "Importera tema",
-        pasteDescription: "Klistra in ett tema som kopierats från Unsloth, eller välj en temafil.",
+        pasteDescription: "Klistra in ett tema som kopierats från JrupertBAC, eller välj en temafil.",
         pastePlaceholder: "unsloth-theme-v1:{...}",
         pasteContinue: "Fortsätt",
-        codeInvalid: "Det där är inte ett tema som kopierats från Unsloth.",
+        codeInvalid: "Det där är inte ett tema som kopierats från JrupertBAC.",
         change: {
           palette: "Färgtema",
           colors: "Färger och kontrast",
@@ -3237,7 +3243,7 @@ export const sv = {
           background: "Bakgrundsbild",
         },
         warning: {
-          newerVersion: "Skapat med en nyare version av Unsloth. Inställningar som den här versionen inte känner till hoppades över.",
+          newerVersion: "Skapat med en nyare version av JrupertBAC. Inställningar som den här versionen inte känner till hoppades över.",
           unknownPalette: "Okänt färgtema \"{palette}\", Standard används i stället.",
           unknown: "Hoppade över okänd inställning: {path}",
           invalid: "Ersatte ett ogiltigt värde: {path}",
@@ -3248,22 +3254,22 @@ export const sv = {
       gpuRendering: {
         sectionTitle: "Rendering",
         label: "GPU-rendering",
-        description: "Rita Unsloth med grafikkortet. Auto använder det där det är känt att fungera. Ändringar gäller efter att Unsloth har startats om.",
+        description: "Rita JrupertBAC med grafikkortet. Auto använder det där det är känt att fungera. Ändringar gäller efter att JrupertBAC har startats om.",
         auto: "Auto",
         on: "På",
         off: "Av",
-        oldWebkitWarning: "WebKitGTK {version} på Wayland: GPU-rendering kan krascha vid start på NVIDIA med skalning i bråkdelar (WebKit bug 280210). Om det händer byter Unsloth själv tillbaka till CPU-rendering. På WebKitGTK 2.50.4 gav det ingen mätbar förbättring (8 fps i båda fallen), så På rekommenderas inte här.",
+        oldWebkitWarning: "WebKitGTK {version} på Wayland: GPU-rendering kan krascha vid start på NVIDIA med skalning i bråkdelar (WebKit bug 280210). Om det händer byter JrupertBAC själv tillbaka till CPU-rendering. På WebKitGTK 2.50.4 gav det ingen mätbar förbättring (8 fps i båda fallen), så På rekommenderas inte här.",
         oldDriverWarning:
-          "NVIDIA-drivrutin {version} på X11: Unsloth håller GPU-rendering avstängd tills drivrutinen är 590 eller nyare. Äldre drivrutiner läcker en filbeskrivare per bildruta, och fönstret slutar ritas inom några minuter.",
-        fallbackNote: "GPU-rendering kraschade vid start på det här systemet, så Unsloth använder CPU-rendering.",
+          "NVIDIA-drivrutin {version} på X11: JrupertBAC håller GPU-rendering avstängd tills drivrutinen är 590 eller nyare. Äldre drivrutiner läcker en filbeskrivare per bildruta, och fönstret slutar ritas inom några minuter.",
+        fallbackNote: "GPU-rendering kraschade vid start på det här systemet, så JrupertBAC använder CPU-rendering.",
         tryAgain: "Försök med GPU igen",
         envOverride: "Anges av miljövariabeln {name}. Den här inställningen har ingen effekt förrän den tas bort.",
         macNote: "macOS renderar alltid med GPU:n. WebKit har inget stött sätt att stänga av det.",
-        restartPending: "Starta om Unsloth för att tillämpa.",
+        restartPending: "Starta om JrupertBAC för att tillämpa.",
         restartNow: "Starta om nu",
         loadError: "Det gick inte att läsa in inställningen för GPU-rendering.",
         saveError: "Det gick inte att spara inställningen för GPU-rendering.",
-        restartError: "Det gick inte att starta om Unsloth.",
+        restartError: "Det gick inte att starta om JrupertBAC.",
       },
       theme: {
         title: "Visuell stil",
@@ -3275,7 +3281,7 @@ export const sv = {
       },
       palette: {
         label: "Tema",
-        description: "Färger som används i Unsloth, i ljust och mörkt läge.",
+        description: "Färger som används i JrupertBAC, i ljust och mörkt läge.",
         standard: "Standard",
         moreThemes: "Fler teman",
         christmas: "God helg",
@@ -3370,7 +3376,7 @@ export const sv = {
         },
         uiFontSize: {
           label: "Storlek på gränssnittsteckensnitt",
-          description: "Justera grundstorleken för Unsloths gränssnitt.",
+          description: "Justera grundstorleken för JrupertBACs gränssnitt.",
         },
         codeFontSize: {
           label: "Storlek på kodteckensnitt",
@@ -3403,7 +3409,7 @@ export const sv = {
       language: {
         title: "Språk",
         label: "Visningsspråk",
-        description: "Språket som används av Unsloth.",
+        description: "Språket som används av JrupertBAC.",
         autoDetect: "Identifiera automatiskt",
         search: "Sök språk",
         noResults: "Inga matchande språk",
@@ -3435,7 +3441,7 @@ export const sv = {
     },
     resources: {
       title: "System och motor",
-      description: "Övervaka maskinvara och lagring på denna Unsloth-server.",
+      description: "Övervaka maskinvara och lagring på denna JrupertBAC-server.",
       liveUpdates: "Direktuppdateringar",
       floatingWindow: "Flytande fönster",
       monitorPage: "Sidan Övervakning",
@@ -3446,7 +3452,7 @@ export const sv = {
       monitorRefreshDescription: "Lägre frekvens använder mindre CPU och nätverk över en fjärranslutning.",
       monitorWindowUnit: "min",
       showFloatingWindow: "Visa flytande fönster",
-      showFloatingWindowDescription: "Håll CPU-, RAM- och GPU-användning synlig ovanpå Unsloth.",
+      showFloatingWindowDescription: "Håll CPU-, RAM- och GPU-användning synlig ovanpå JrupertBAC.",
       liveMonitor: {
         title: "Direktövervakning",
         apiTitle: "API-övervakning",
@@ -3490,15 +3496,15 @@ export const sv = {
         refreshRate: "Uppdateringsfrekvens",
         refreshRateDescription: "Hur ofta den flytande monitorn läser minnes- och GPU-användning medan den är öppen.",
         refreshEvery: "Var {seconds} s",
-        unsloth: "Unsloth",
+        unsloth: "JrupertBAC",
         otherApps: "Andra appar",
         otherInUse: "Övrig användning",
         freeLabel: "Ledigt",
-        unslothApp: "Unsloth-appen",
-        unslothShare: "Visa Unsloths andel",
-        unslothShareDescription: "Delar upp minnet i det Unsloth använder, det andra appar använder och det lediga.",
+        unslothApp: "JrupertBAC-appen",
+        unslothShare: "Visa JrupertBACs andel",
+        unslothShareDescription: "Delar upp minnet i det JrupertBAC använder, det andra appar använder och det lediga.",
         modelBreakdown: "Dela upp per modell",
-        modelBreakdownDescription: "Delar upp Unsloths del av minnesstapeln i varje inläst modell och resten av appen.",
+        modelBreakdownDescription: "Delar upp JrupertBACs del av minnesstapeln i varje inläst modell och resten av appen.",
       },
       gpu: {
         title: "GPU-enheter",
@@ -3573,7 +3579,7 @@ export const sv = {
           description: "Använd ditt eget llama-server-bygge.",
           hint: "Välj llama.cpp-katalogen som innehåller llama-server, eller ett bygge där den finns under build/bin. Den anpassade körmiljön används för GGUF-chatt, inbäddningar och röstmodeller som stöds. Miljövariabler har fortfarande företräde.",
           automatic: "Automatiskt (medföljande)",
-          bundled: "Använder llama.cpp-körmiljön som installerats av Unsloth.",
+          bundled: "Använder llama.cpp-körmiljön som installerats av JrupertBAC.",
           active:
             "Din anpassade llama-server används vid nästa modellinläsning.",
           environmentManaged: "Hanteras av miljövariabeln {variable}.",
@@ -3601,7 +3607,7 @@ export const sv = {
           notInstalled:
             "Ingen hanterad llama.cpp-installation hittades, så det finns ingen bakände att byta.",
           localLink:
-            "llama.cpp är en lokal katalog som du själv har länkat, så Unsloth ersätter den inte.",
+            "llama.cpp är en lokal katalog som du själv har länkat, så JrupertBAC ersätter den inte.",
           sourceBuild:
             "Denna llama.cpp byggdes från källkod, så dess bakände kan inte bytas härifrån.",
           customPath:
@@ -3636,10 +3642,10 @@ export const sv = {
         multiModelDescriptionAlways:
           "När en modell läses in avlastas aldrig en annan. En modell som inte får plats läses inte in. Avlastning efter inaktivitet och träning frigör fortfarande minne.",
         multiModelHint:
-          "Gäller chatt-, tal-, bild- och videomodeller. Varje inläst chattmodell besvarar de förfrågningar som anger den. Med flera GPU:er försöker Unsloth placera en ny modell på en GPU som ingen annan modell använder. ”När de får plats” lämnar ungefär 1 GB ledigt. ”När de får plats” och ”Alltid” avlastar aldrig en modell på en annan GPU.",
+          "Gäller chatt-, tal-, bild- och videomodeller. Varje inläst chattmodell besvarar de förfrågningar som anger den. Med flera GPU:er försöker JrupertBAC placera en ny modell på en GPU som ingen annan modell använder. ”När de får plats” lämnar ungefär 1 GB ledigt. ”När de får plats” och ”Alltid” avlastar aldrig en modell på en annan GPU.",
         allowOversizedLoad: "Tillåt inläsning av för stora modeller",
         allowOversizedLoadDescription: "Läs in bild- och videomodeller även när minneskontrollen säger att de inte får plats.",
-        allowOversizedLoadHint: "Gäller när CPU och GPU delar ett minne (Apple Silicon, integrerade GPU:er). Unsloth vägrar en inläsning när uppskattningen av modellvikterna är större än minnet som finns kvar efter reserven för operativsystemet. Med detta påslaget görs inläsningen ändå. Uppskattningen kan fela åt båda hållen: en för stor inläsning kan misslyckas, ta slut på minnet, få datorn att swappa kraftigt eller sluta svara, eller stoppa Unsloth. Av som standard.",
+        allowOversizedLoadHint: "Gäller när CPU och GPU delar ett minne (Apple Silicon, integrerade GPU:er). JrupertBAC vägrar en inläsning när uppskattningen av modellvikterna är större än minnet som finns kvar efter reserven för operativsystemet. Med detta påslaget görs inläsningen ändå. Uppskattningen kan fela åt båda hållen: en för stor inläsning kan misslyckas, ta slut på minnet, få datorn att swappa kraftigt eller sluta svara, eller stoppa JrupertBAC. Av som standard.",
         mediaIdleUnloadDescription:
           "Frigör VRAM genom att avlasta bild- och videomodeller efter så många inaktiva sekunder. 0 behåller dem inlästa; minst 60.",
         mlockVetoed:
@@ -3708,7 +3714,7 @@ export const sv = {
           label: "Cachefiler",
           description:
             "{size} i cacheminnen, varav {reclaimable} kan rensas nu.",
-          hint: "Pakethämtningar, kompilerade kärnor och överföringscacheminnen som Unsloth bygger om när de behövs. Hämtade modeller, projekt, chattar, inställningar och din Hugging Face-token rensas aldrig här.",
+          hint: "Pakethämtningar, kompilerade kärnor och överföringscacheminnen som JrupertBAC bygger om när de behövs. Hämtade modeller, projekt, chattar, inställningar och din Hugging Face-token rensas aldrig här.",
           keywords:
             "cache cacheminne rensa töm ledigt utrymme disk caches purge prune clear clean free space uv pip npm bun triton inductor cuda numba matplotlib vllm compiled kompilerad xet temporär temporary",
           measuring: "Mäter cachestorlekar...",
@@ -3728,7 +3734,7 @@ export const sv = {
           confirmDescription: "Detta frigör ungefär {size}.",
           confirmOneTitle: "Rensa {name}?",
           safety:
-            "Unsloth bygger om ett cacheminne nästa gång det behövs. Hämtade modeller, projekt, chattar, inställningar och din Hugging Face-token påverkas inte.",
+            "JrupertBAC bygger om ett cacheminne nästa gång det behövs. Hämtade modeller, projekt, chattar, inställningar och din Hugging Face-token påverkas inte.",
           hubCost:
             "Det här är modellcachen. Om du rensar den hämtas modellerna igen nästa gång du använder dem.",
           datasetsCost:
@@ -3751,7 +3757,7 @@ export const sv = {
             numba: "Kompileringscache för Numba",
             matplotlib: "Teckensnittscache för Matplotlib",
             vllm: "vLLM-cache",
-            unslothCompiled: "Kompilerade Unsloth-moduler",
+            unslothCompiled: "Kompilerade JrupertBAC-moduler",
             hfXet: "Hugging Face-överföringscache",
             hfAssets: "Hugging Face-resurscache",
             hfDatasets: "Hugging Face-datauppsättningscache",
@@ -3790,7 +3796,7 @@ export const sv = {
       vscodeNote:
         "VS Code är undantaget: kommandot lägger till den betjänade modellen i Copilot Chats modellista i VS Code (chatLanguageModels.json).",
       intro:
-        "ansluter Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode och andra agenter till en modell som Unsloth kör lokalt, helt offline. Den kör en OpenAI-kompatibel server och ändrar aldrig agentens konfigurationsfiler.",
+        "ansluter Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode och andra agenter till en modell som JrupertBAC kör lokalt, helt offline. Den kör en OpenAI-kompatibel server och ändrar aldrig agentens konfigurationsfiler.",
       readDocs: "Läs dokumentationen",
       copy: "Kopiera",
       copied: "Kopierat",
@@ -3815,17 +3821,17 @@ export const sv = {
       agentDocs: "Öppna installationsdokumentation för {agent}",
       copyGeneratedCommand: "Kopiera genererat kommando",
       automaticSettingsNote:
-        "Unsloth tillämpar automatiskt modellens rekommenderade inställningar om du inte har angett några flaggor.",
+        "JrupertBAC tillämpar automatiskt modellens rekommenderade inställningar om du inte har angett några flaggor.",
       configurationNote:
         "Du kan också justera valfria inställningar. Se längre ned eller",
       configurationDocs: "dokumentationen",
       configurationFlagsSuffix: "för flaggor.",
       modelNote:
-        "Claude Code och Codex kräver en GGUF-modell som körs av llama-server, eller en MLX-modell. Andra agenter kan även använda transformerbaserade modeller; ta bort --model för att använda modellen som redan är inläst i Unsloth.",
+        "Claude Code och Codex kräver en GGUF-modell som körs av llama-server, eller en MLX-modell. Andra agenter kan även använda transformerbaserade modeller; ta bort --model för att använda modellen som redan är inläst i JrupertBAC.",
       subagent: {
         title: "Använd en lokal modell som underagent",
         description:
-          "Låt {agent} behålla sin nuvarande modell och delegera utvalda uppgifter till denna lokala Unsloth-modell.",
+          "Låt {agent} behålla sin nuvarande modell och delegera utvalda uppgifter till denna lokala JrupertBAC-modell.",
         setupCommand: "Installationskommando",
         copySetupCommand: "Kopiera installationskommando för underagent",
         usagePrompt: "Skriv sedan i {agent}:",
@@ -3837,7 +3843,7 @@ export const sv = {
       quickstart: {
         title: "Bygg ett kommando",
         description:
-          "Starta en agent mot modellen som för närvarande är inläst i Unsloth. Läs först in en modell och byt sedan ut claude mot en agent som stöds nedan.",
+          "Starta en agent mot modellen som för närvarande är inläst i JrupertBAC. Läs först in en modell och byt sedan ut claude mot en agent som stöds nedan.",
         noneDetected:
           "Inga CLI-program för agenter som stöds hittades i din PATH.",
         installed: "Installerad",
@@ -3857,9 +3863,9 @@ export const sv = {
       options: {
         title: "Vanliga alternativ",
         description:
-          "Unsloths flaggor tolkas först; allt som inte känns igen skickas direkt vidare till agenten.",
+          "JrupertBACs flaggor tolkas först; allt som inte känns igen skickas direkt vidare till agenten.",
         model:
-          "Välj en modell. Utan --model använder unsloth start modellen som för närvarande är inläst i Unsloth och ger fel om ingen modell är inläst.",
+          "Välj en modell. Utan --model använder unsloth start modellen som för närvarande är inläst i JrupertBAC och ger fel om ingen modell är inläst.",
         contextLength:
           "Ställ in begärd kontextlängd (alias: --max-seq-length).",
         ggufVariant: "Välj GGUF-kvantiseringsvariant.",
@@ -3867,10 +3873,10 @@ export const sv = {
         tensorParallel: "Växla tensorparallell körning över flera GPU:er.",
         serve: "Aktivera eller inaktivera den automatiska lokala servern.",
         launch: "Starta agenten eller skriv bara ut kommandot och miljön.",
-        persist: "Behåll Unsloth-hanterad agentlagring mellan körningar.",
+        persist: "Behåll JrupertBAC-hanterad agentlagring mellan körningar.",
         asSubagent:
-          "Låt föräldraagenten behålla sin nuvarande modell och registrera Unsloth som en lokal underagent (Claude Code, Codex, OpenCode och Pi).",
-        apiKey: "Ange din Unsloth-API-nyckel (eller ställ in UNSLOTH_API_KEY).",
+          "Låt föräldraagenten behålla sin nuvarande modell och registrera JrupertBAC som en lokal underagent (Claude Code, Codex, OpenCode och Pi).",
+        apiKey: "Ange din JrupertBAC-API-nyckel (eller ställ in UNSLOTH_API_KEY).",
         reasoning:
           "Använd resonemang i chatten: på, av eller automatiskt. Automatiskt följer modellens chattmall, vilket vanligtvis innebär på.",
         reasoningEffort:
@@ -3878,14 +3884,14 @@ export const sv = {
         yolo: "Hoppa över godkännandefrågor. Använd endast i betrodda miljöer.",
       },
       remote: {
-        title: "Anslut till Unsloth på en fjärrdator",
+        title: "Anslut till JrupertBAC på en fjärrdator",
         description:
-          "Rikta unsloth start mot en Unsloth-instans som körs någon annanstans genom att ange dessa innan du startar (eller skicka --api-key direkt):",
+          "Rikta unsloth start mot en JrupertBAC-instans som körs någon annanstans genom att ange dessa innan du startar (eller skicka --api-key direkt):",
       },
       passthrough: {
         title: "Skicka argument till agenten",
         description:
-          "Argument efter Unsloth-flaggorna vidarebefordras till själva agenten, så inbyggda kommandon som resume fungerar fortfarande:",
+          "Argument efter JrupertBAC-flaggorna vidarebefordras till själva agenten, så inbyggda kommandon som resume fungerar fortfarande:",
       },
       dryRun: {
         title: "Förhandsgranska utan att starta",
@@ -4011,9 +4017,9 @@ export const sv = {
         "rulla automatisk rullning autoscroll följ fäst botten hoppa strömning generering visningsområde lås håll auto manuell scroll auto-scroll follow stick bottom jump streaming generating viewport lock hold manual",
       replyNotification: "Avisera när ett svar är klart",
       replyNotificationDescription:
-        "Visa en systemavisering när ett svar blir klart medan Unsloth är minimerat eller i bakgrunden.",
+        "Visa en systemavisering när ett svar blir klart medan JrupertBAC är minimerat eller i bakgrunden.",
       replyNotificationBlocked:
-        "Aviseringar är blockerade. Tillåt dem för Unsloth i webbläsarens eller systemets inställningar och försök igen.",
+        "Aviseringar är blockerade. Tillåt dem för JrupertBAC i webbläsarens eller systemets inställningar och försök igen.",
       replyNotificationKeywords:
         "avisering notis meddelande klar färdig svar bakgrund minimerad notify notification alert done finished reply background",
       showLinkPreviews: "Länkförhandsvisningar",
@@ -4078,7 +4084,7 @@ export const sv = {
       firstTokenKeywords: "tidsgräns första token promptbearbetning långsam CPU över natten obegränsad väntegräns timeout first token prefill slow CPU overnight unlimited waiting limit",
       toolResultLimit: "Längd på verktygsutdata",
       toolResultLimitDescription: "Tecken i ett Python-, Terminal- eller MCP-resultat som modellen läser. Standard är {count}.",
-      toolResultLimitHint: "Längre utdata från Python och Terminal sparas i en fil som modellen kan läsa i delar. En högre gräns gäller modeller som körs i Unsloth, och små kontextfönster får fortfarande mindre. API-modeller behåller standardvärdet om du inte sänker det.",
+      toolResultLimitHint: "Längre utdata från Python och Terminal sparas i en fil som modellen kan läsa i delar. En högre gräns gäller modeller som körs i JrupertBAC, och små kontextfönster får fortfarande mindre. API-modeller behåller standardvärdet om du inte sänker det.",
       toolResultLimitDefault: "{count} (standard)",
       toolResultLimitLocked: "Anges av UNSLOTH_TOOL_RESULT_MAX_CHARS",
       toolResultLimitLoadError: "Det gick inte att läsa in längden på verktygsutdata.",
@@ -4206,19 +4212,19 @@ export const sv = {
       importFailed: "Importen misslyckades.",
       importFromSource: "Importera från {source}",
       importFromSourceDescription:
-        "Kopiera dina {source}-konversationer till Unsloth, grupperade efter projektet de hör till.",
+        "Kopiera dina {source}-konversationer till JrupertBAC, grupperade efter projektet de hör till.",
       importingAction: "Importerar...",
       importedSourceOneChat: "Importerade 1 konversation från {source}.",
       importedSourceChatCount: "Importerade {count} konversationer från {source}.",
       sourceUpdated: "Lade till {count} nya meddelanden från {source}.",
       sourceUpToDate: "{source}-konversationerna är redan uppdaterade.",
       importedSourcePartial: "Vissa {source}-konversationer kunde inte importeras.",
-      importFromUnsloth: "Importera från en annan Unsloth-installation",
+      importFromUnsloth: "Importera från en annan JrupertBAC-installation",
       importFromUnslothDescription:
-        "Slå ihop chattar och projekt från en annan Unsloth-installation, till exempel en äldre eller en kopia från en annan dator.",
+        "Slå ihop chattar och projekt från en annan JrupertBAC-installation, till exempel en äldre eller en kopia från en annan dator.",
       importFromUnslothDialogDescription:
         "Chattar och projekt kopieras in bredvid dina egna. Om du importerar samma mapp igen läggs bara det som är nytt till.",
-      importFromUnslothFolder: "Unsloth-mapp",
+      importFromUnslothFolder: "JrupertBAC-mapp",
       importFromUnslothFolderHint:
         "Mappen som innehåller studio.db, vanligtvis .unsloth/studio i den andra installationens hemmapp.",
       importFromUnslothFound: "Hittades på den här datorn",
@@ -4436,28 +4442,28 @@ export const sv = {
       description: "Hantera leverantörer och externa anslutningar.",
     },
     remoteLan: {
-      toolsPaused: "Verktyg och anslutna appar i Unsloth är pausade för den här fjärråtkomstlänken.",
+      toolsPaused: "Verktyg och anslutna appar i JrupertBAC är pausade för den här fjärråtkomstlänken.",
       imagePaused: "Skapa bild är också pausat.",
       allowToolCalls: "Tillåt verktygsanrop",
       title: "Fjärråtkomst och LAN",
       description:
-        "Anslut till denna Unsloth från andra enheter, via ditt lokala nätverk eller en tillfällig offentlig URL.",
+        "Anslut till denna JrupertBAC från andra enheter, via ditt lokala nätverk eller en tillfällig offentlig URL.",
     },
     mcp: {
-      title: "Unsloth MCP",
-      keyHint: "Agenter loggar in med en API-nyckel för Unsloth.",
+      title: "JrupertBAC MCP",
+      keyHint: "Agenter loggar in med en API-nyckel för JrupertBAC.",
       createKey: "Skapa en API-nyckel",
       tools: {
         title: "Verktyg",
         count: "{on} av {total} på",
         choose: "Välj verktyg",
-        dialogTitle: "Unsloth MCP-verktyg",
+        dialogTitle: "JrupertBAC MCP-verktyg",
         allTools: "Alla verktyg",
         selectAll: "Markera alla",
         selectNone: "Markera inga",
         description:
           "Varje verktyg som är på läggs till det agenter läser innan de börjar, så stäng av dem du inte behöver. Agenter ser aldrig ett avstängt verktyg, och anrop till det nekas. Redan anslutna agenter ser ändringen när de ansluter igen.",
-        saveError: "Det gick inte att spara inställningen för verktyget i Unsloth MCP.",
+        saveError: "Det gick inte att spara inställningen för verktyget i JrupertBAC MCP.",
         groups: {
           models: "Modeller",
           generate: "Generera",
@@ -4536,7 +4542,7 @@ export const sv = {
         description: "Hur länge den här anslutningen får vänta på sin första token. Gränsen från inställningar använder appens gemensamma väntegräns från Inställningar.",
       },
       title: "API",
-      description: "Anslut till Unsloth via det OpenAI-kompatibla API:et.",
+      description: "Anslut till JrupertBAC via det OpenAI-kompatibla API:et.",
       readDocs: "Läs API-dokumentationen",
       noAccess: "Ingen API-åtkomst ännu.",
       accessTokens: "Åtkomsttoken",
@@ -4557,7 +4563,7 @@ export const sv = {
       expiresInDaysHint: "Upphör om {n} dagar",
       accessFull: "Full åtkomst",
       accessInference: "Endast inferens",
-      accessFullHint: "Kan använda hela Unsloth API, inklusive att läsa in, ladda ned och ta bort modeller",
+      accessFullHint: "Kan använda hela JrupertBAC API, inklusive att läsa in, ladda ned och ta bort modeller",
       accessInferenceHint: "Kan chatta med inlästa modeller och lista dem, men kan inte läsa in, ta ur minnet eller ladda ned modeller eller ändra inställningar",
       accessInferenceBadge: "Inferens",
       accessError: "Det gick inte att ändra nyckelns åtkomst",
@@ -4583,7 +4589,7 @@ export const sv = {
       osWindows: "Windows",
       secureHttps: "Säker HTTPS",
       secureHttpsHint:
-        "Porten 0.0.0.0 är fortfarande globalt åtkomlig. Starta Unsloth med --secure för full säkerhet, så att endast denna HTTPS-länk exponeras.",
+        "Porten 0.0.0.0 är fortfarande globalt åtkomlig. Starta JrupertBAC med --secure för full säkerhet, så att endast denna HTTPS-länk exponeras.",
       copyTunnelUrl: "Kopiera tunnel-URL",
       copySnippet: "Kopiera kodstycke",
       copy: "Kopiera",
@@ -4717,14 +4723,14 @@ export const sv = {
       },
       mcp: {
         title: "Agentåtkomst (MCP)",
-        description: "Låt kodagenter som Claude Code och Codex använda Unsloth via MCP.",
+        description: "Låt kodagenter som Claude Code och Codex använda JrupertBAC via MCP.",
         enable: "Tillåt agentanslutningar",
-        enableDescription: "Betjänar /mcp/ för förfrågningar som har en API-nyckel för Unsloth.",
+        enableDescription: "Betjänar /mcp/ för förfrågningar som har en API-nyckel för JrupertBAC.",
         lockedByEnv: "Angiven av {name}.",
         loadError: "Det gick inte att läsa in inställningarna för agentåtkomst.",
         saveError: "Det gick inte att spara inställningen för agentåtkomst.",
         agent: "Agent",
-        exportKeyHint: "Sätt {name} till en API-nyckel för Unsloth innan du startar agenten.",
+        exportKeyHint: "Sätt {name} till en API-nyckel för JrupertBAC innan du startar agenten.",
         configFileHint: "Lägg till det här i {path}.",
         keywords: "mcp model context protocol agents claude codex tools agenter agent verktyg modellkontextprotokoll",
       },
@@ -4733,7 +4739,7 @@ export const sv = {
       title: "Om",
       description:
         "Dokumentation, versionsnyheter, återkoppling och bygginformation.",
-      studioVersion: "Unsloth-version",
+      studioVersion: "JrupertBAC-version",
       packageVersion: "Paketversion",
       backendVersion: "Backendversion",
       desktopAppVersionUnavailable: "Inte tillgänglig",
@@ -4745,7 +4751,7 @@ export const sv = {
       whisperCppVersion: "whisper.cpp-version",
       engines: {
         title: "Motorer",
-        description: "Körmiljöerna som Unsloth använder för att köra modeller. Uppdateringar installeras i bakgrunden, utan omstart.",
+        description: "Körmiljöerna som JrupertBAC använder för att köra modeller. Uppdateringar installeras i bakgrunden, utan omstart.",
         updatesLabel: "Motoruppdateringar",
         notInstalled: "Inte installerad",
         available: "{version} tillgänglig",
@@ -4753,7 +4759,7 @@ export const sv = {
         updatesAvailable: "Uppdateringar tillgängliga",
         checking: "Söker efter uppdateringar...",
         checkFailed: "Det gick inte att söka efter uppdateringar. Försök igen senare.",
-        unsupported: "Den här installationens motorer hanteras utanför Unsloth.",
+        unsupported: "Den här installationens motorer hanteras utanför JrupertBAC.",
         checkForUpdates: "Sök efter uppdateringar",
         update: "Uppdatera",
         updating: "Uppdaterar...",
@@ -4775,27 +4781,27 @@ export const sv = {
       reportIssue: "Rapportera problem",
       license: {
         sectionTitle: "Licens",
-        studioLabel: "Unsloth",
+        studioLabel: "JrupertBAC",
         studioLicense: "AGPL-3.0",
         studioDescription: "Öppen källkod under GNU AGPL v3.0.",
-        libraryLabel: "Unsloth Core",
+        libraryLabel: "JrupertBAC Core",
         libraryLicense: "Apache-2.0",
         libraryDescription: "Licensierad under Apache 2.0.",
       },
       dangerZone: "Riskzon",
-      shutDownStudio: "Stäng av Unsloth",
+      shutDownStudio: "Stäng av JrupertBAC",
       shutDownStudioDescription:
-        "Stoppar Unsloth-servern och avslutar din session.",
+        "Stoppar JrupertBAC-servern och avslutar din session.",
       shutDown: "Stäng av",
       update: {
-        title: "Uppdatera Unsloth",
+        title: "Uppdatera JrupertBAC",
         commandText: "Text för {label}",
         copied: "Kopierat",
         copyCommand: "Kopiera kommando",
         commandCopied: "{label} har kopierats",
         copyNamedCommand: "Kopiera {label}",
-        checkingInstall: "Kontrollerar hur Unsloth installerades ...",
-        installIntro: "Så här installerar eller uppdaterar du Unsloth:",
+        checkingInstall: "Kontrollerar hur JrupertBAC installerades ...",
+        installIntro: "Så här installerar eller uppdaterar du JrupertBAC:",
         localUpdateHeading: "Lokal uppdatering",
         installCommandUnix: "Installationskommando för macOS/Linux",
         installCommandWindows: "Installationskommando för Windows",
@@ -4809,11 +4815,11 @@ export const sv = {
           "Installation från källkod eller VCS-paket upptäcktes. Installera om från den ursprungliga lokala sökvägen eller Git-URL:en.",
         repoCheckoutFallback:
           "Om du fortfarande har arkivets checkout kör du det lokala installationsprogrammet därifrån:",
-        restartAfterUpdate: "Starta om Unsloth efter uppdateringen.",
+        restartAfterUpdate: "Starta om JrupertBAC efter uppdateringen.",
         dockerInstallDetected: "Docker-installation upptäckt. Kör de här kommandona på värden, inte i containern.",
-        dockerUpdateInPlace: "Uppdatera på plats, med <container> ersatt av containerns namn eller ID. Unsloth startar om av sig själv, och uppdateringen finns kvar tills containern tas bort:",
+        dockerUpdateInPlace: "Uppdatera på plats, med <container> ersatt av containerns namn eller ID. JrupertBAC startar om av sig själv, och uppdateringen finns kvar tills containern tas bort:",
         dockerUpdateCommand: "Docker-uppdateringskommando",
-        dockerPullThenRecreate: "För att byta till den senaste imagen, hämta den, ta sedan bort containern och starta den igen med samma docker run-kommando och samma volymer. Volymerna behåller Unsloths data:",
+        dockerPullThenRecreate: "För att byta till den senaste imagen, hämta den, ta sedan bort containern och starta den igen med samma docker run-kommando och samma volymer. Volymerna behåller JrupertBACs data:",
         dockerPullCommand: "docker pull-kommando",
         desktopReady: "Uppdateringar för skrivbordsappen",
         desktopReadyDescription:
@@ -4824,7 +4830,7 @@ export const sv = {
         desktopAvailableDescription:
           "Uppdatera nu så startar skrivbordsappen om när den är klar.",
         desktopExternalServer:
-          "Ansluten till en Unsloth-server på port {port} som den här appen inte har startat, till exempel `unsloth studio` i en terminal. Uppdateringen stoppar först den servern.",
+          "Ansluten till en JrupertBAC-server på port {port} som den här appen inte har startat, till exempel `unsloth studio` i en terminal. Uppdateringen stoppar först den servern.",
         desktopManualInstall:
           "Öppna utgåvesidan för att installera det senaste Linux-paketet.",
         desktopCheckFailed: "Det gick inte att kontrollera uppdateringar",
@@ -4832,7 +4838,7 @@ export const sv = {
           "Kontrollera anslutningen och försök igen.",
         desktopCurrent: "Skrivbordsappen är uppdaterad",
         desktopCurrentDescription:
-          "Unsloth fortsätter att kontrollera automatiskt.",
+          "JrupertBAC fortsätter att kontrollera automatiskt.",
         checkForUpdates: "Kontrollera uppdateringar",
         checkAgain: "Kontrollera igen",
         retryCheck: "Försök igen",
@@ -4841,7 +4847,7 @@ export const sv = {
         stopServerAndUpdate: "Stoppa servern och uppdatera",
         openReleasePage: "Öppna utgåvesida",
         unknownInstall:
-          "Det gick inte att identifiera hur Unsloth installerades. För installationer via installationsprogram eller PyPI använder du kommandona ovan.",
+          "Det gick inte att identifiera hur JrupertBAC installerades. För installationer via installationsprogram eller PyPI använder du kommandona ovan.",
         localCheckout:
           "För lokala checkout-installationer kör du det lokala installationsprogrammet från den checkouten:",
         docs: "Installationsdokumentation:",
@@ -5366,7 +5372,7 @@ export const sv = {
       grpoTemperature: "Temperatur",
       grpoBeta: "KL-koefficient (beta)",
       grpoLossType: "Förlusttyp",
-      grpoUnslothDefault: "Unsloths standard",
+      grpoUnslothDefault: "JrupertBACs standard",
       grpoUseVllm: "Generera med vLLM",
       grpoUseVllmTooltip: "Snabbare generering när vLLM är installerat. Av använder Hugging Face generate.",
       grpoVllmMemory: "vLLM:s andel av GPU-minnet",
@@ -5474,7 +5480,7 @@ export const sv = {
         adamwTorch: "AdamW (PyTorch)",
         adamwTorchFused: "AdamW (PyTorch Fused)",
         adamwTorch8bit: "AdamW 8-bit (torchao)",
-        adamw4bitUnsloth: "AdamW 4-bit (Unsloth)",
+        adamw4bitUnsloth: "AdamW 4-bit (JrupertBAC)",
         lion8bit: "Lion 8-bit",
         pagedLion8bit: "Paged Lion 8-bit",
         ademamix8bit: "AdEMAMix 8-bit",
@@ -5606,7 +5612,7 @@ export const sv = {
         decisionColumnsMissing:
           "Beslutsmodeller behöver kolumnerna state, questions och gold (eller answers). Saknas: {columns}.",
         decisionOwnerOnly:
-          "Endast ägaren av Unsloth kan finjustera beslutsmodeller.",
+          "Endast ägaren av JrupertBAC kan finjustera beslutsmodeller.",
         hfDatasetRequired: "Välj först en Hugging Face-datauppsättning.",
         hfDatasetSplitRequired: "Välj eller ange först en träningsdelning.",
         localDatasetRequired: "Välj först en lokal datauppsättning.",
@@ -5614,7 +5620,7 @@ export const sv = {
       },
       startFailed: "Det gick inte att starta träningen",
       startUnconfirmed:
-        "Unsloth kunde inte bekräfta om träningen startade. Kontrollerar status i bakgrunden.",
+        "JrupertBAC kunde inte bekräfta om träningen startade. Kontrollerar status i bakgrunden.",
       stopFailed: "Det gick inte att stoppa träningen",
       trainingStillActiveTitle: "Träningen är fortfarande aktiv",
       stopBeforeConfig:
@@ -5919,7 +5925,7 @@ export const sv = {
     clearSearch: "Rensa sökning",
     readOnlyClaude:
       "Skrivskyddad: finns i ~/.claude/skills. Redigera filen där.",
-    readOnlyBundled: "Skrivskyddad: medföljer Unsloth.",
+    readOnlyBundled: "Skrivskyddad: medföljer JrupertBAC.",
     readOnlyLinked:
       "Skrivskyddad: denna post är en länk. Redigera filerna där de finns.",
     characters: "{count} tecken",
@@ -5936,7 +5942,7 @@ export const sv = {
     sectionClaudeHint:
       "Finns i ~/.claude/skills. Skrivskyddade här; redigera filerna där.",
     sectionBundled: "Medföljande",
-    sectionBundledHint: "Levereras med Unsloth. Skrivskyddade.",
+    sectionBundledHint: "Levereras med JrupertBAC. Skrivskyddade.",
     linked: "Länk",
     agentOnly: "Endast agent",
     agentOnlyHint: "user-invocable: false. Modellen kan läsa in den här färdigheten, men den visas inte i @-menyn.",
@@ -6182,8 +6188,8 @@ export const sv = {
       mcpNoServers: "Inga MCP-servrar är på. Lägg till en via MCP i +-menyn i meddelanderutan.",
       thinking: "Resonemang",
       chatDefault: "Chattens standard",
-      preferredModel: "Föredragen modell",
-      preferredModelHint: "Föreslås i nya chattar när en annan modell är inläst. Den läses aldrig in av sig själv.",
+      preferredModel: "Modell",
+      preferredModelHint: "Svarar i den här assistentens chattar och läses in när en chatt behöver den.",
       useLoadedModel: "Använd inläst modell",
       suggestModel: "Fungerar bäst med {model}",
       suggestModelHint: "Den här assistenten föredrar {model}. Öppna modellväljaren för att byta.",
@@ -6311,7 +6317,7 @@ export const sv = {
       examplesHint: "Exempelrepliker som visar karaktärens röst. Börja varje exempel med <START>.",
       promptSection: "Åsidosätt prompten",
       systemPrompt: "Instruktioner",
-      systemPromptHint: "Ersätter Unsloths rollspelsinstruktioner för den här karaktären. Skriv {{original}} för att behålla dem och lägga till egna. Används inte i gruppchattar.",
+      systemPromptHint: "Ersätter JrupertBACs rollspelsinstruktioner för den här karaktären. Skriv {{original}} för att behålla dem och lägga till egna. Används inte i gruppchattar.",
       postHistory: "Slutinstruktioner",
       postHistoryHint: "Skickas efter chatten, precis före varje svar från karaktären.",
       characterNote: "Karaktärsanteckning",
@@ -6338,7 +6344,7 @@ export const sv = {
       discard: "Ignorera",
       keepEditing: "Fortsätt redigera",
       macrosHint: "{{char}} och {{user}} ersätts med karaktärens namn och ditt.",
-      importedNote: "Importerad från ett {spec}-kort. Fält som Unsloth inte redigerar behålls vid export.",
+      importedNote: "Importerad från ett {spec}-kort. Fält som JrupertBAC inte redigerar behålls vid export.",
     },
     lorebook: {
       hint: "Fakta som läggs till i prompten bara när deras nyckelord dyker upp i de senaste meddelandena.",
@@ -6454,7 +6460,7 @@ export const sv = {
       viewPrompt: "Visa prompt",
       promptTitle: "Vad modellen får",
       promptHint: "Skickas före chatten för nästa svar från {name}. Under varje del står var den ställs in.",
-      sourceBuiltIn: "Inbyggt i Unsloth",
+      sourceBuiltIn: "Inbyggt i JrupertBAC",
       sourceCard: "Karaktärskort",
       sourceChat: "Den här chatten",
       lorebookInUse: "Lore som används",
@@ -6479,13 +6485,8 @@ export const sv = {
       section: "Modell",
       hint: "Modellen som svarar som den här karaktären. I en gruppchatt kan varje karaktär använda sin egen, så att ett samtal kan blanda modeller.",
       chatDefault: "Chattens modell",
-      loaded: "Inlästa modeller",
-      connections: "Anslutningar",
-      empty: "Ingen chattmodell är inläst och ingen anslutning är på. Läs in en från en chatts modellväljare och välj den sedan här.",
-      unavailable: "{model} (inte tillgänglig)",
-      notAvailable: "{model} är inte inläst eller så är anslutningen avstängd, så chattens modell svarar tills vidare. Den läses aldrig in av sig själv.",
       fallbackTitle: "{name}s modell är inte tillgänglig",
-      fallbackBody: "Chattens modell svarade i stället. Läs in {model} eller slå på dess anslutning för att använda den.",
+      fallbackBody: "Chattens modell svarade i stället. {model} kunde inte läsas in, eller så är dess anslutning avstängd.",
       fallbackTip: "Den här karaktärens modell var inte tillgänglig, så chattens modell svarade.",
     },
     voice: {
@@ -6680,14 +6681,14 @@ export const sv = {
       projectNone: "Inget",
       model: "Modell",
       modelLoaded: "Den modell som är inläst",
-      modelNote: "Om modellen inte är inläst när uppgiften körs frågar Unsloth först.",
-      modelNoteAllowed: "Byter till den här modellen bara när du inte använder Unsloth och sedan tillbaka.",
+      modelNote: "Om modellen inte är inläst när uppgiften körs frågar JrupertBAC först.",
+      modelNoteAllowed: "Byter till den här modellen bara när du inte använder JrupertBAC och sedan tillbaka.",
       modelMissing: "{model} (finns inte på den här enheten)",
       modelIncompatible: "{model} (stöder inte textutdata)",
       modelAdapter: "{model} är en adapter. Välj modellen du slog ihop eller exporterade den till.",
       allowLoad: "Byt automatiskt när jag är borta",
       allowLoadHint:
-        "När uppgiften ska köras och du inte har använt Unsloth på 5 minuter läser den in den här modellen utan att fråga, kör uppgiften och byter sedan tillbaka till modellen du hade. Om du använder Unsloth eller tränar just då hoppas körningen över och din modell lämnas orörd. Avstängt frågar Unsloth innan modellen läses in.",
+        "När uppgiften ska köras och du inte har använt JrupertBAC på 5 minuter läser den in den här modellen utan att fråga, kör uppgiften och byter sedan tillbaka till modellen du hade. Om du använder JrupertBAC eller tränar just då hoppas körningen över och din modell lämnas orörd. Avstängt frågar JrupertBAC innan modellen läses in.",
       reasoning: "Tankeinsats",
       reasoningDefault: "Standard",
       reasoningLowest: "Lägsta",
@@ -6702,11 +6703,11 @@ export const sv = {
       noModel: "Ingen modell var inläst. Läs in en modell i chatten och kör sedan uppgiften igen.",
       modelNotLoaded: "Uppgiftens modell var inte inläst. Läs in den i chatten och kör uppgiften igen.",
       modelLoadFailed: "Det gick inte att läsa in uppgiftens modell. Kontrollera att den fortfarande är nedladdad i Model Hub.",
-      modelBusy: "Hoppades över medan du använde Unsloth, så din modell lämnades ifred.",
+      modelBusy: "Hoppades över medan du använde JrupertBAC, så din modell lämnades ifred.",
       connectionUnavailable: "Uppgiftens anslutning saknas eller är avstängd. Kontrollera den under Anslutningar.",
       timeout: "Modellen tog för lång tid på sig att svara.",
       cancelled: "Körningen stoppades innan den var klar.",
-      interrupted: "Unsloth stängdes innan körningen var klar.",
+      interrupted: "JrupertBAC stängdes innan körningen var klar.",
       empty: "Modellen returnerade ett tomt svar.",
       timeLimit: "Körningen nådde sin tidsgräns.",
       toolsDisabled: "Verktyg är avstängda på den här servern, så uppgiften kunde inte köras.",
@@ -6721,7 +6722,7 @@ export const sv = {
     loadPrompt: {
       title: "Läsa in {model}?",
       description: "”{title}” körs med {model}, som inte är inläst. Att köra den byter chatten till {model} tills den är klar och sedan tillbaka.",
-      always: "Fråga inte igen. Byt bara när jag inte använder Unsloth.",
+      always: "Fråga inte igen. Byt bara när jag inte använder JrupertBAC.",
       notNow: "Inte nu",
       load: "Läs in och kör",
     },
@@ -6732,7 +6733,7 @@ export const sv = {
       open: "Öppna",
       view: "Visa",
     },
-    notificationBody: "Din schemalagda uppgift är klar. Öppna Unsloth för att läsa svaret.",
+    notificationBody: "Din schemalagda uppgift är klar. Öppna JrupertBAC för att läsa svaret.",
   },
   library: {
     tabs: {
@@ -6892,7 +6893,7 @@ export const sv = {
       audioDescription: "Tal som du genererar på sidan Ljud visas här.",
       modelsTitle: "Inga finjusterade modeller än",
       modelsDescription:
-        "Modeller som du tränar eller exporterar i Unsloth visas här.",
+        "Modeller som du tränar eller exporterar i JrupertBAC visas här.",
       createFolder: "Skapa mapp",
       generateImage: "Generera en bild",
       generateVideo: "Generera en video",
@@ -7383,7 +7384,7 @@ export const sv = {
     signInToChange:
       "Logga in en gång med de förinställda inloggningsuppgifterna för att byta lösenord.",
     alreadyUpdated: "Lösenordet är redan uppdaterat. Använd inloggningsskärmen.",
-    busy: "Unsloth är upptaget. Försök igen om en stund.",
+    busy: "JrupertBAC är upptaget. Försök igen om en stund.",
     updateFailed: "Det gick inte att uppdatera lösenordet.",
     loadFailed: "Det gick inte att läsa in.",
     failed: "Autentiseringen misslyckades.",
@@ -7469,7 +7470,7 @@ export const sv = {
   },
   desktopStartup: {
     checking: "Kontrollerar...",
-    installPrompt: "Klicka på Kom igång för att installera Unsloth.",
+    installPrompt: "Klicka på Kom igång för att installera JrupertBAC.",
     getStarted: "Kom igång",
     chatOnly: "Endast chatt: mindre installation, ingen träning",
     installLocation: "Installationsplats:",
@@ -7488,7 +7489,7 @@ export const sv = {
       preparingDetail: "Kontrollerar vad den här datorn behöver.",
       downloading: "Laddar ned nödvändiga komponenter...",
       downloadingDetail: "Skapar din lokala miljö.",
-      installing: "Installerar Unsloth...",
+      installing: "Installerar JrupertBAC...",
       installingDetail: "Konfigurerar lokala AI-verktyg...",
       finishing: "Slutför konfigurationen...",
       finishingDetail: "Gör allt klart.",
@@ -7513,7 +7514,7 @@ export const sv = {
       upgradeFailed: "Det gick inte att uppgradera till den fullständiga installationen",
       updateFailed: "Uppdateringen misslyckades",
     },
-    closing: "Stänger Unsloth Desktop...",
+    closing: "Stänger JrupertBAC Desktop...",
     closingDetail: "Stänger av bakänden.",
     diskFull: "Inte tillräckligt med diskutrymme",
     setupFailed: "Konfigurationen stötte på ett problem",
@@ -7524,7 +7525,7 @@ export const sv = {
       packages: "Följande systempaket måste installeras:",
       allow: "Tillåt",
     },
-    starting: "Startar Unsloth...",
+    starting: "Startar JrupertBAC...",
     loadingProjects: "Läser in projekt...",
     loadingModels: "Läser in modeller...",
     nearlyDone: "Nästan klart...",
@@ -7542,7 +7543,7 @@ export const sv = {
   },
   desktopUpdate: {
     updatingBackend: "Uppdaterar bakänden...",
-    updatingUnslothAndBackend: "Uppdaterar Unsloth och bakänden...",
+    updatingUnslothAndBackend: "Uppdaterar JrupertBAC och bakänden...",
     downloadingApp: "Laddar ned appuppdatering...",
     installing: "Installerar uppdatering...",
     failed: "Uppdateringen misslyckades",
@@ -7557,7 +7558,7 @@ export const sv = {
     banner: {
       dismiss: "Stäng aviseringen om appuppdatering",
       failedTitle: "Appuppdateringen misslyckades",
-      newVersion: "Ny version av Unsloth",
+      newVersion: "Ny version av JrupertBAC",
       backendRecovered: "Bakänden har återställts. Diagnostiken är fortfarande tillgänglig.",
       linuxManual: "Öppna versionssidan på GitHub för att installera Linux-paketet",
       available: "En ny appuppdatering är tillgänglig",
@@ -7613,8 +7614,8 @@ export const sv = {
     bundleTitle: "{count} körmiljöuppdateringar",
     newBackend: "Ny bakände för körmiljön",
     newUpdate: "Ny uppdatering av körmiljön",
-    hideUpdate: "Dölj uppdateringen av {component} tills Unsloth öppnas igen",
-    hideUpdates: "Dölj uppdateringarna av {components} tills Unsloth öppnas igen",
+    hideUpdate: "Dölj uppdateringen av {component} tills JrupertBAC öppnas igen",
+    hideUpdates: "Dölj uppdateringarna av {components} tills JrupertBAC öppnas igen",
     whatsNew: "Nyheter",
     hideWhatsNew: "Dölj nyheter",
     later: "Senare",
@@ -7678,7 +7679,7 @@ export const sv = {
     },
   },
   onboarding: {
-    dialogTitle: "Konfigurera Unsloth",
+    dialogTitle: "Konfigurera JrupertBAC",
     close: "Stäng",
     back: "Tillbaka",
     continue: "Fortsätt",
@@ -7686,7 +7687,7 @@ export const sv = {
     getStarted: "Kom igång",
     progress: "Steg {current} av {total}",
     welcome: {
-      title: "Välkommen till Unsloth",
+      title: "Välkommen till JrupertBAC",
       titleName: "Välkommen, {name}",
       body: "Kör och träna öppna modeller, direkt på din dator.",
     },
@@ -7763,6 +7764,19 @@ export const sv = {
     dropFiles: "Släpp filer här",
     removeAttachment: "Ta bort bilaga",
     removeAudio: "Ta bort ljud",
+    quotes: {
+      toolbar: "Åtgärder för markerad text",
+      addToChat: "Lägg till i chatten",
+      commentPlaceholder: "Lägg till en valfri kommentar…",
+      remove: "Ta bort citat",
+      removeAll: "Ta bort alla",
+      viewAll: "Visa alla",
+      more: "Fler citatåtgärder",
+      selectedText: "Markerad text:",
+      editComment: "Redigera kommentar",
+      editQuote: "Redigera citat {index}",
+      userComment: "Kommentar:",
+    },
     toolsAndAttachments: "Verktyg och bilagor",
     addConnectors: "Anslut appar",
     addSkill: "Ny färdighet",
@@ -8023,7 +8037,7 @@ export const sv = {
     },
     context: {
       aboveFreeMemory:
-        "Kontextfönstret är större än Unsloths uppskattning av ledigt minne ({count} token). Modellen kan ändå gå att läsa in, men macOS kan behöva komprimera eller växla ut andra appar och genereringen kan bli långsammare. Minska kontexten, låt den stå på Auto eller ställ in KV-cachen på q8_0.",
+        "Kontextfönstret är större än JrupertBACs uppskattning av ledigt minne ({count} token). Modellen kan ändå gå att läsa in, men macOS kan behöva komprimera eller växla ut andra appar och genereringen kan bli långsammare. Minska kontexten, låt den stå på Auto eller ställ in KV-cachen på q8_0.",
       aboveVram:
         "Kontextfönstret överskrider den uppskattade VRAM-kapaciteten ({count} token). Modellen kan komma att använda systemets RAM.",
     },
@@ -8116,7 +8130,7 @@ export const sv = {
       minutes: "{count} minuter",
       autoHeal: "Självläkande verktygsanrop",
       autoHealInfo:
-        "Unsloth rättar trasiga verktygsanrop automatiskt så att inferensutdata aldrig blir trasiga.",
+        "JrupertBAC rättar trasiga verktygsanrop automatiskt så att inferensutdata aldrig blir trasiga.",
       nudge: "Påminn om verktygsanrop",
       nudgeInfo:
         "När ett verktygsanrop inte går att reparera tillfrågas modellen en gång till så att det avsedda verktyget ändå körs. För API-begäranden måste detta aktiveras uttryckligen.",
@@ -8125,11 +8139,11 @@ export const sv = {
         "Hoppar över ett verktygsanrop som är identiskt med ett som redan lyckats i det här svaret och talar om för modellen att det var en dubblett. Stäng av för att låta ett upprepat anrop köras igen.",
       confirm: "Bekräfta verktygsanrop",
       confirmInfo:
-        "När detta är på pausas varje lokalt Unsloth-verktygsanrop tills du godkänner det (nivån ”Be om godkännande”). När det är av körs verktygsanrop utan frågor i sandlådan (nivån ”Kör automatiskt”); på en dator utan fungerande OS-sandlåda frågar riskabla Python- och Terminal-anrop fortfarande. Verktyg som leverantören står värd för styrs inte här.",
+        "När detta är på pausas varje lokalt JrupertBAC-verktygsanrop tills du godkänner det (nivån ”Be om godkännande”). När det är av körs verktygsanrop utan frågor i sandlådan (nivån ”Kör automatiskt”); på en dator utan fungerande OS-sandlåda frågar riskabla Python- och Terminal-anrop fortfarande. Verktyg som leverantören står värd för styrs inte här.",
       overriddenByFullAccess: "Åsidosätts av Fullständig åtkomst",
       permissions: "Verktygsbehörigheter",
       permissionsInfo:
-        "Välj hur Unsloth godkänner verktygsanrop innan de körs. Fullständig åtkomst stänger av bekräftelser och kodsandlådan.",
+        "Välj hur JrupertBAC godkänner verktygsanrop innan de körs. Fullständig åtkomst stänger av bekräftelser och kodsandlådan.",
       fullAccessNote: "Verktygsanrop körs utan bekräftelse och utan sandlåda.",
     },
   },
@@ -8245,7 +8259,7 @@ export const sv = {
   },
   notifications: {
     replyFinished: "Svaret är klart",
-    replyFinishedBody: "Ditt svar i Unsloth är klart.",
+    replyFinishedBody: "Ditt svar i JrupertBAC är klart.",
     trainingFinished: "Träningen är klar",
     trainingFinishedBody: "{model} är klar.",
     trainingFailed: "Träningen misslyckades",
@@ -8362,7 +8376,7 @@ export const sv = {
       saveFailed: "Det gick inte att spara VRAM-budgeten",
       resetFailed: "Det gick inte att återställa VRAM-budgeten",
       infoShared: "Delas mellan modeller. Ändringar gäller vid nästa modellinläsning. Standard {percent} %.",
-      infoGpu: "Anger hur mycket GPU-minne Unsloth får använda. Varje motor reserverar också minne för att köra modellen, så 100 % garanterar inte att hela modellen ligger kvar på GPU:n.",
+      infoGpu: "Anger hur mycket GPU-minne JrupertBAC får använda. Varje motor reserverar också minne för att köra modellen, så 100 % garanterar inte att hela modellen ligger kvar på GPU:n.",
       imageNote: "Delas mellan modeller. Gäller vid nästa inläsning eller Tillämpa igen. Bildmodeller behåller extra minnesmarginal.",
       above: "Över standard: minnet kan ta slut.",
       below: "Under standard: kan gå långsammare.",
@@ -8386,7 +8400,7 @@ export const sv = {
       loadingClears: "Inläsning rensar dina sparade inställningar för den här modellen. Stäng utan att läsa in för att behålla dem.",
       tickRemember: "Markera ”Kom ihåg för den här modellen” för att behålla de här inställningarna till nästa gång.",
       requested: "{value} begärdes, justerat för den här enheten eller modellen.",
-      summaryFailed: "Sammanfattningen av länkens inställningar kunde inte läsas in. Läs in Unsloth igen och öppna länken på nytt för att granska den.",
+      summaryFailed: "Sammanfattningen av länkens inställningar kunde inte läsas in. Läs in JrupertBAC igen och öppna länken på nytt för att granska den.",
       variantUnresolved: "GGUF-varianten kunde inte fastställas. Du kan redigera och dela de här inställningarna offline. Öppna länken igen när Hugging Face-modellen är tillgänglig innan du läser in. Kopiera en ny länk med Dela först för att behålla dina ändringar.",
       importCancelled: "Import av körningsinställningar avbröts",
       importCancelledDescription: "Redigeraren stängdes innan inställningarna importerades. Öppna länken igen för att försöka på nytt.",
@@ -8440,7 +8454,7 @@ export const sv = {
       replacedByKeepResident: "Detta ersätts av mmap+mlock: Behåll modellen i GPU-minnet, i Inställningar, styr hur vikterna hålls.",
       removedByNoRamReserve: "Detta tas bort: Reservera inte system-RAM, i Inställningar, väljer inläsningsprincipen. Windows-versioner som stöds hoppar över mappningen vid full GPU-avlastning; andra placeringar använder standardsökvägen för mmap.",
       label: "Mmap/Mlock",
-      hint: "Hur vikterna läses från disken (--load-mode). Auto är standard och låter Unsloth välja. mmap mappar filen, mlock håller modellen i RAM, DirectIO strömmar den och Inget begär inget särskilt läge. Modellinläsning, i Inställningar, åsidosätter detta när den är på.",
+      hint: "Hur vikterna läses från disken (--load-mode). Auto är standard och låter JrupertBAC välja. mmap mappar filen, mlock håller modellen i RAM, DirectIO strömmar den och Inget begär inget särskilt läge. Modellinläsning, i Inställningar, åsidosätter detta när den är på.",
     },
     chatTemplate: {
       label: "Chattmall",
@@ -8465,14 +8479,14 @@ export const sv = {
       tokens: "{tokens} token",
       autoCurrently: "Auto, för närvarande {tokens} token",
       diffusionNotApplied: "DiffusionGemma tillämpade inte det här värdet. Den anpassade kontexten efter minnet och körs med {tokens} token.",
-      aboveUnifiedEstimate: "Över Unsloths uppskattning av ledigt minne ({tokens} token). Den kan ändå läsas in, men macOS kan behöva komprimera eller växla ut andra appar och genereringen kan bli långsammare.",
+      aboveUnifiedEstimate: "Över JrupertBACs uppskattning av ledigt minne ({tokens} token). Den kan ändå läsas in, men macOS kan behöva komprimera eller växla ut andra appar och genereringen kan bli långsammare.",
       exceedsVram: "Överskrider uppskattad VRAM-kapacitet ({tokens} token). Modellen kan använda systemets RAM.",
       npuHint: "Kontexten som NPU:n läser in modellen med. Auto anpassar den efter ledigt RAM vid inläsning, upp till 65 536 token eller modellens gräns.",
       npuExceedsEstimate: "Det här fönstret överskrider uppskattningen av ledigt minne vid inläsning ({tokens} token).",
     },
     gpuMemory: {
       label: "GPU-minne",
-      defaultHint: "Unsloth anpassar modellen och kontexten till dina GPU:er.",
+      defaultHint: "JrupertBAC anpassar modellen och kontexten till dina GPU:er.",
       manualHint: "ange GPU-lager själv.",
       gpuLayers: "GPU-lager",
       gpuLayersHint: "Lager som ska ligga på GPU:n (--gpu-layers); resten körs på CPU:n. Auto väljer fördelningen så att den får plats i VRAM.",
@@ -8481,7 +8495,7 @@ export const sv = {
     },
     gpus: {
       label: "GPU:er",
-      hint: "Unsloth väljer GPU:er automatiskt. Markerar du dem här begränsas det till dessa.",
+      hint: "JrupertBAC väljer GPU:er automatiskt. Markerar du dem här begränsas det till dessa.",
       orderHint: "Ordningen här är den ordning modellen får dem i.",
       keepOne: "Behåll minst en vald.",
       splitPercentHint: "Talet bredvid varje är dess andel av varje lager, i procent (--tensor-split).",
@@ -8497,16 +8511,16 @@ export const sv = {
     },
     diskOffload: {
       experts: "Experter på disk",
-      expertsHint: "Andel av MoE-experterna som läses från disk när de behövs i stället för att hållas i minnet. Sparar minne men gör genereringen mycket långsammare. 0 % behåller alla experter i minnet; Auto överlåter det till Unsloth.",
+      expertsHint: "Andel av MoE-experterna som läses från disk när de behövs i stället för att hållas i minnet. Sparar minne men gör genereringen mycket långsammare. 0 % behåller alla experter i minnet; Auto överlåter det till JrupertBAC.",
       ple: "PLE på disk",
-      pleHint: "Andel av inbäddningstabellerna per lager som läses från disk i stället för att hållas i minnet. Sparar minne till en liten kostnad i genereringshastighet. 0 % behåller alla i minnet; Auto överlåter det till Unsloth.",
+      pleHint: "Andel av inbäddningstabellerna per lager som läses från disk i stället för att hållas i minnet. Sparar minne till en liten kostnad i genereringshastighet. 0 % behåller alla i minnet; Auto överlåter det till JrupertBAC.",
       label: "Diskavlastning",
-      defaultHint: "Unsloth läser delar av modellen från disk endast när den annars inte skulle få plats i minnet.",
+      defaultHint: "JrupertBAC läser delar av modellen från disk endast när den annars inte skulle få plats i minnet.",
       manualHint: "ange hur mycket av varje del som ligger kvar på disk.",
     },
     advanced: {
       label: "Avancerade inställningar",
-      hint: "Extra alternativ för hur modellen läses in. Unsloth väljer redan de bästa inställningarna för din enhet, så de flesta behöver inte dessa.",
+      hint: "Extra alternativ för hur modellen läses in. JrupertBAC väljer redan de bästa inställningarna för din enhet, så de flesta behöver inte dessa.",
       showAria: "Visa avancerade inställningar",
     },
     vision: {
@@ -8526,7 +8540,7 @@ export const sv = {
     batch: {
       mlxBatchHint: "Högsta antal prompttoken som ett prefill-steg läser för svar som startats samtidigt. Lämna tomt för att läsa alla väntande svar på en gång. Lägre värden håller mindre minne åt gången; under mikrobatchstorleken läses svaren ett i taget.",
       mlxCacheRamHint: "Minne i MiB som behålls för att återanvända tidigare prompter, så att en återkommande konversation inte läses igen. Lämna tomt för standard (15 % av minnet som GPU:n får använda); 0 stänger av det. Det tas från minnet som modellen och dess kontext kan använda.",
-      mlxMicroBatchHint: "Prompttoken som varje prefill-steg läser. Lämna tomt för standard (2048). Större värden läser långa prompter snabbare men använder mer minne; när experter läses från disk är Unsloths eget steg det mesta som används.",
+      mlxMicroBatchHint: "Prompttoken som varje prefill-steg läser. Lämna tomt för standard (2048). Större värden läser långa prompter snabbare men använder mer minne; när experter läses från disk är JrupertBACs eget steg det mesta som används.",
       batchSize: "Batchstorlek",
       batchSizeAria: "Batchstorlek för prompt",
       microBatchSize: "Mikrobatchstorlek",
@@ -8552,7 +8566,7 @@ export const sv = {
       label: "Spekulativ avkodning",
       mlxHint: "Snabbare generering. Auto använder den första cachelagrade utkastmodellen (ett MTP-huvud eller en assistent, sedan DFlash2, DFlash, DSpark, EAGLE-3), anpassar utkastlängden till den här datorn och skapar utkast endast när det går snabbare. Välj en typ för att tvinga fram den. Varje utkastmodell kopierar också upprepad text; Ngram kopierar utan någon. Utkastmodeller läses från den lokala Hugging Face-cachen och laddas aldrig ned.",
       draftTokens: "Utkasttoken",
-      mlxDraftTokensHint: "Token per utkast: upp till utkastmodellens djup (3 för MTP-huvuden) skapar varje steg exakt så många, även när vanlig avkodning vore snabbare (en kopia av upprepad text ersätter ett utkast när den bör ge mer). Över det djupet, eller för Ngram, är det ett tak och Unsloth avkodar vanligt när utkast skulle gå långsammare. Lämna tomt för att låta Unsloth anpassa det för den här datorn.",
+      mlxDraftTokensHint: "Token per utkast: upp till utkastmodellens djup (3 för MTP-huvuden) skapar varje steg exakt så många, även när vanlig avkodning vore snabbare (en kopia av upprepad text ersätter ett utkast när den bör ge mer). Över det djupet, eller för Ngram, är det ett tak och JrupertBAC avkodar vanligt när utkast skulle gå långsammare. Lämna tomt för att låta JrupertBAC anpassa det för den här datorn.",
       draftTokensAria: "Utkasttoken för spekulativ avkodning",
       drafter: "Utkastmodell",
       drafterHint: "En utkastmodell från den lokala Hugging Face-cachen som passar den här modellen. Auto använder modellens eget huvud eller den första cachelagrade utkastmodellen som är avsedd för den.",
@@ -8639,7 +8653,7 @@ export const sv = {
     extraArgs: {
       label: "Extra argument",
       hint: "Skickas direkt till llama-server efter inställningarna ovan, så allt som anges på båda ställena hämtas härifrån.",
-      quotingHint: "Citera värden med mellanslag eller omvända snedstreck. Inget körs i ett skal, så $HOME, ; och | är vanliga tecken. Flaggor som Unsloth hanterar, som modellen och porten, avvisas.",
+      quotingHint: "Citera värden med mellanslag eller omvända snedstreck. Inget körs i ett skal, så $HOME, ; och | är vanliga tecken. Flaggor som JrupertBAC hanterar, som modellen och porten, avvisas.",
       aria: "Extra argument för llama-server",
       countOne: "1 argument",
       countOther: "{count} argument",
@@ -8671,7 +8685,7 @@ export const sv = {
         spacesAround: "Ta bort mellanslagen runt ”{token}”. llama-server läser dem som en del av flaggan.",
         equalsForm: "llama-server läser inte ”{flag}=värde”. Skriv {flag} och dess värde som två argument.",
         setByControl: "{flag} anges av {control} ovan och kan inte skickas här.",
-        managed: "{flag} hanteras av Unsloth och kan inte skickas här.",
+        managed: "{flag} hanteras av JrupertBAC och kan inte skickas här.",
         requestScoped: "{flag} anger bara en standard här. Sampling för en konversation finns i dess chattinställningar.",
         requestScopedApi: "{flag} är modellens standard för API-anrop som utelämnar värdet. Chattar använder sina chattinställningar.",
         strippedGpuSelection: "{flags} tas bort: GPU-valet ovan styr placeringen. Ställ in GPU-minne på Standard för att skicka det själv.",
@@ -8771,7 +8785,7 @@ export const sv = {
     },
     sections: {
       recommended: "Rekommenderade",
-      unsloth: "Unsloth",
+      unsloth: "JrupertBAC",
       other: "Andra modeller",
       npu: "NPU",
       exported: "Exporterade",
@@ -8954,7 +8968,7 @@ export const sv = {
       effort: "Ansträngning",
     },
     toasts: {
-      notAudioModel: "{model} är ännu inte en ljudmodell som Unsloth kan köra. Sidan Ljud listar de familjer som stöds.",
+      notAudioModel: "{model} är ännu inte en ljudmodell som JrupertBAC kan köra. Sidan Ljud listar de familjer som stöds.",
       npuLoadFailed: "Det går inte att läsa in den här modellen på NPU:n",
       mlxMacOnly: "MLX-modeller körs endast på Mac-datorer med Apple Silicon, så den kan inte läsas in på den här datorn.",
       alreadyDownloaded: "{model} är redan nedladdad",
@@ -9125,9 +9139,9 @@ export const sv = {
     },
     folderStatus: {
       permissionMac: "Ge åtkomst i Systeminställningar > Integritet och säkerhet > Filer och mappar och uppdatera sedan listan.",
-      permissionWindows: "Kontrollera mappens säkerhetsbehörigheter eller tillåt Unsloth i Kontrollerad mappåtkomst och uppdatera sedan listan.",
+      permissionWindows: "Kontrollera mappens säkerhetsbehörigheter eller tillåt JrupertBAC i Kontrollerad mappåtkomst och uppdatera sedan listan.",
       permission: "Kontrollera mappens behörigheter och uppdatera sedan listan.",
-      denied: "Unsloth får inte läsa den här mappen",
+      denied: "JrupertBAC får inte läsa den här mappen",
       partial: "Vissa modeller i den här mappen kunde inte läsas",
       missing: "Den här mappen finns inte längre",
       missingHint: "Den har flyttats, bytt namn eller finns på en enhet som inte är ansluten.",
@@ -9295,9 +9309,9 @@ export const sv = {
     workingFolder: {
       title: "Arbetsmapp",
       description: "Där kod- och filverktyg körs för varje chatt i det här projektet.",
-      managedFolder: "Unsloth-hanterad mapp",
+      managedFolder: "JrupertBAC-hanterad mapp",
       chosenHint: "Verktygen läser och skriver filer här.",
-      managedHint: "Unsloth sparar projektets filer i en egen mapp.",
+      managedHint: "JrupertBAC sparar projektets filer i en egen mapp.",
       branch: "Gren {name}",
       copyPath: "Kopiera mappens sökväg",
       pathCopied: "Mappens sökväg kopierad",
@@ -9307,7 +9321,7 @@ export const sv = {
       change: "Byt mapp",
       choose: "Välj mapp",
       reselect: "Välj mappen igen för att försöka på nytt, eller använd den hanterade mappen.",
-      remoteHint: "Att välja en mapp här fungerar på den här datorn med fjärråtkomst avstängd. Använd annars Unsloth Desktop eller den hanterade mappen.",
+      remoteHint: "Att välja en mapp här fungerar på den här datorn med fjärråtkomst avstängd. Använd annars JrupertBAC Desktop eller den hanterade mappen.",
       ownerOnly: "Endast ägaren kan välja en lokal arbetsmapp.",
       unavailable: "Mappval är inte tillgängligt med den här anslutningen.",
       changeFailed: "Det gick inte att byta arbetsmapp",
@@ -9325,7 +9339,7 @@ export const sv = {
       chooseLocal: "Välj en lokal mapp",
       description: "Håll dokument som stöds synkroniserade så att chattar kan söka i dem. Länkning ger inte åtkomst att redigera originalfilerna.",
       unavailableDesktop: "Mappval är inte tillgängligt med den här anslutningen. Du kan fortfarande ladda upp dokument.",
-      unavailableWeb: "Öppna Unsloth Desktop för att lägga till en källmapp. Du kan fortfarande ladda upp dokument.",
+      unavailableWeb: "Öppna JrupertBAC Desktop för att lägga till en källmapp. Du kan fortfarande ladda upp dokument.",
     },
     sources: {
       title: "Källor",

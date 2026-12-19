@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright 2026-present the Unsloth AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
+// Copyright 2026-present the JrupertBAC AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
 
 import type { DeepPartialMessageTree } from "../types";
 import type { en } from "./en.ts";
@@ -73,7 +73,7 @@ export const id = {
     materialLiquid3d: "Liquid Glass 3D",
     materialMacos: "Kaca sistem macOS",
     materialMacosNote: "Menggunakan material jendela tembus cahaya macOS, sehingga desktop Anda terlihat di baliknya.",
-    materialNativeFailed: "Versi Unsloth Desktop ini tidak dapat menggunakan material macOS. Perbarui aplikasi untuk mengaktifkannya.",
+    materialNativeFailed: "Versi JrupertBAC Desktop ini tidak dapat menggunakan material macOS. Perbarui aplikasi untuk mengaktifkannya.",
     glassTheme: "Tema kaca",
     materialStyle: "Gaya",
     materialMenus: "Menu kaca",
@@ -86,18 +86,18 @@ export const id = {
     lensShrink: "Perkecil",
   },
   linkMenu: {
-    openInBrowser: "Buka di browser Unsloth",
+    openInBrowser: "Buka di browser JrupertBAC",
     openExternal: "Buka di browser eksternal",
     copyLink: "Salin tautan",
     saveLinkAs: "Simpan tautan sebagai…",
-    alwaysInBrowser: "Selalu buka tautan di browser Unsloth",
+    alwaysInBrowser: "Selalu buka tautan di browser JrupertBAC",
     linkCopied: "Tautan disalin",
     copyFailed: "Tidak dapat menyalin.",
     saveFailed: "Tidak dapat menyimpan file.",
     openFile: "Buka file",
     openDefaultApp: "Buka di aplikasi default",
     openWith: "Buka dengan",
-    unslothBrowser: "Browser Unsloth",
+    unslothBrowser: "Browser JrupertBAC",
     newChat: "Chat baru",
     browserTab: "Tab browser baru",
     saveAs: "Simpan sebagai…",
@@ -189,22 +189,22 @@ export const id = {
       siteInvalid: "Masukkan situs seperti example.com atau *.example.com.",
     },
     agent: {
-      working: "Unsloth sedang menjelajah di tab ini",
-      waiting: "Unsloth memerlukan jawaban Anda di browser untuk {chat}",
+      working: "JrupertBAC sedang menjelajah di tab ini",
+      waiting: "JrupertBAC memerlukan jawaban Anda di browser untuk {chat}",
       otherChat: "chat lain",
       show: "Tampilkan",
       stop: "Hentikan",
       allow: "Izinkan",
       deny: "Tolak",
       ask: {
-        open: "Izinkan Unsloth membuka {host}?",
-        signIn: "Izinkan Unsloth masuk di {host}?",
-        submit: "Izinkan Unsloth mengirim formulir ini di {host}?",
-        click: "Izinkan Unsloth mengklik “{name}” di {host}?",
-        history: "Izinkan Unsloth membaca riwayat penjelajahan Anda?",
-        script: "Izinkan Unsloth menjalankan skrip ini di {host}?",
+        open: "Izinkan JrupertBAC membuka {host}?",
+        signIn: "Izinkan JrupertBAC masuk di {host}?",
+        submit: "Izinkan JrupertBAC mengirim formulir ini di {host}?",
+        click: "Izinkan JrupertBAC mengklik “{name}” di {host}?",
+        history: "Izinkan JrupertBAC membaca riwayat penjelajahan Anda?",
+        script: "Izinkan JrupertBAC menjalankan skrip ini di {host}?",
         pointer:
-          "Izinkan Unsloth mengklik bagian tanpa label di {host}, seperti kanvas?",
+          "Izinkan JrupertBAC mengklik bagian tanpa label di {host}, seperti kanvas?",
       },
       step: {
         open: "Membuka {detail}",
@@ -310,7 +310,7 @@ export const id = {
     openLinksSettingDescription:
       "Tempat tautan di chat dibuka: browser default Anda, atau tab di browser di samping percakapan. Tautan ke alamat lokal selalu dibuka di browser default Anda.",
     linkDestinationDefault: "Browser default",
-    linkDestinationPanel: "Browser Unsloth",
+    linkDestinationPanel: "Browser JrupertBAC",
     openFilesSetting: "Buka file di browser",
     openFilesSettingDescription:
       "Dokumen yang Anda lampirkan, seperti PDF, file Office, HTML, dan teks, dibuka di tab browser di samping percakapan, bukan di jendela pratinjau.",
@@ -370,7 +370,7 @@ export const id = {
     importBookmarksDoneMany: "{count} bookmark diimpor.",
     importBookmarksNone: "Tidak ada bookmark baru di file tersebut.",
     importBookmarksPartial:
-      "{count} diimpor, tetapi {leftOut} lainnya tidak muat: Unsloth menyimpan hingga {max} bookmark.",
+      "{count} diimpor, tetapi {leftOut} lainnya tidak muat: JrupertBAC menyimpan hingga {max} bookmark.",
     importBookmarksFailed:
       "Tidak dapat membaca file tersebut. Pilih file HTML bookmark yang diekspor dari browser.",
     downloadsTitle: "Unduhan",
@@ -419,7 +419,7 @@ export const id = {
     importHistoryDoneOne: "{count} kunjungan diimpor.",
     importHistoryDoneMany: "{count} kunjungan diimpor.",
     importHistoryNone: "Tidak ada kunjungan baru di file itu.",
-    importHistoryPartial: "{count} diimpor, tetapi {leftOut} kunjungan lama dilewati: melewati periode atau jumlah kunjungan yang disimpan Unsloth.",
+    importHistoryPartial: "{count} diimpor, tetapi {leftOut} kunjungan lama dilewati: melewati periode atau jumlah kunjungan yang disimpan JrupertBAC.",
     importHistoryFailed: "File itu tidak dapat dibaca. Pilih file History.json yang diekspor dari Safari atau Google Takeout.",
     downloadSiteAllow: "Selalu izinkan",
     downloadSiteAllowAll: "Izinkan program juga",
@@ -467,7 +467,7 @@ export const id = {
     annotationScreenshotsNever: "Jangan pernah sertakan",
     clearDataSetting: "Hapus data penjelajahan",
     clearDataSettingDescription:
-      "Hapus riwayat penjelajahan, riwayat unduhan, dan halaman yang di-cache. Halaman menyimpan cookie dan data situs hanya sampai Unsloth dimuat ulang.",
+      "Hapus riwayat penjelajahan, riwayat unduhan, dan halaman yang di-cache. Halaman menyimpan cookie dan data situs hanya sampai JrupertBAC dimuat ulang.",
     manage: "Kelola",
     fullView: {
       enter: "Masuk ke tampilan penuh",
@@ -562,7 +562,7 @@ export const id = {
       openFailed: "Tidak dapat membuka {name}.",
       wrap: "Bungkus baris",
       reactNeedsNode:
-        "Pratinjau React memerlukan Node.js 20.19 atau yang lebih baru. Instal jika belum ada, lalu jalankan ulang penyiapan Unsloth.",
+        "Pratinjau React memerlukan Node.js 20.19 atau yang lebih baru. Instal jika belum ada, lalu jalankan ulang penyiapan JrupertBAC.",
       reactFailed:
         "Tidak dapat menyiapkan pratinjau ini. Jalankan lagi untuk mencoba ulang.",
     },
@@ -671,7 +671,7 @@ export const id = {
         "{host} meminta pengunjung membuktikan bahwa mereka manusia, yang tidak dapat dilakukan tampilan dalam aplikasi di sini. Buka di browser Anda.",
       botCheckDescriptionWeb:
         "{host} meminta pengunjung membuktikan bahwa mereka manusia, yang tidak dapat dilakukan tampilan dalam aplikasi di sini. Buka di browser Anda, atau di {app}, yang dapat membukanya.",
-      desktopApp: "Unsloth Desktop",
+      desktopApp: "JrupertBAC Desktop",
       resubmit:
         "Halaman ini berasal dari formulir. Memuatnya lagi akan mengirim formulir lagi, yang dapat mengulangi tindakannya.",
       upload:
@@ -694,7 +694,7 @@ export const id = {
       blockedLocal:
         "Alamat lokal ini tidak dapat dibuka di sini. Ketik di bilah alamat untuk membukanya.",
       studioAddress:
-        "Ini adalah alamat Unsloth sendiri, sehingga tidak dapat dibuka di panel browser.",
+        "Ini adalah alamat JrupertBAC sendiri, sehingga tidak dapat dibuka di panel browser.",
       clearDataSettingDescription:
         "Hapus riwayat penjelajahan, riwayat unduhan, halaman yang di-cache, serta cookie dan data situs yang disimpan halaman, sehingga Anda akan keluar dari situs.",
       clearDataDescription:
@@ -729,15 +729,15 @@ export const id = {
       anyApp: "Penggunaan komputer",
       anyAppDescription: "Izinkan model melihat layar dan mengendalikan <b>mouse serta keyboard</b>. Obrolan meminta izin sebelum mulai, sebelum menggunakan aplikasi baru, dan sebelum tindakan berisiko. Tangkapan layar dikirim ke model yang Anda ajak mengobrol.",
       browser: "Browser",
-      desktopOnlyDescription: "Penggunaan komputer berjalan di aplikasi desktop Unsloth. Buka pengaturan ini di sana untuk menyalakannya.",
-      browserDescription: "Izinkan model membuka halaman di panel browser Unsloth, membacanya, serta mengklik dan mengetik untuk Anda.",
+      desktopOnlyDescription: "Penggunaan komputer berjalan di aplikasi desktop JrupertBAC. Buka pengaturan ini di sana untuk menyalakannya.",
+      browserDescription: "Izinkan model membuka halaman di panel browser JrupertBAC, membacanya, serta mengklik dan mengetik untuk Anda.",
       screen: "Melihat layar",
       screenDescription: "macOS memintanya di \"Screen & System Audio Recording\".",
       input: "Menggunakan mouse dan keyboard",
       inputDescription: "macOS memintanya di \"Aksesibilitas\".",
       allowed: "Diizinkan",
       allow: "Izinkan",
-      restartNote: "Setelah mengizinkan keduanya di Pengaturan Sistem, mulai ulang Unsloth.",
+      restartNote: "Setelah mengizinkan keduanya di Pengaturan Sistem, mulai ulang JrupertBAC.",
       coordinates: "Cara model menunjuk",
       coordinatesDescription: "Otomatis memilih berdasarkan keluarga model. Ubah jika klik mengenai tempat yang salah.",
       coordinatesAuto: "Otomatis",
@@ -766,7 +766,7 @@ export const id = {
     },
   },
   managedEngines: {
-    strataFullInstall: "Strata memerlukan instalasi lengkap Unsloth.",
+    strataFullInstall: "Strata memerlukan instalasi lengkap JrupertBAC.",
     useLlamaCpp: "Gunakan llama.cpp",
     gpu: "GPU",
     gpuHelp: "Pilih GPU yang akan digunakan.",
@@ -810,7 +810,7 @@ export const id = {
     strataParallelHelp: "Berapa banyak permintaan yang dijawab Strata sekaligus. Otomatis menyesuaikannya dengan GPU. Beberapa model menjawab satu per satu.",
     default: "Default",
     installRequired: "perlu diinstal",
-    ownerRequired: "Minta pemilik Unsloth untuk menginstal engine ini.",
+    ownerRequired: "Minta pemilik JrupertBAC untuk menginstal engine ini.",
     cancelInstall: "Batalkan instalasi",
     installed: "{version} terinstal",
     repair: "Perbaiki",
@@ -824,9 +824,9 @@ export const id = {
     confirm: "Instal {engine} {version}? Ini dapat mengunduh beberapa GB.",
     confirmSized: "Instal {engine} {version}? Sekitar {size} untuk diunduh.",
     wslSetup:
-      "Di Windows, {engine} berjalan di lingkungan WSL2 pribadi yang disiapkan Unsloth. Akan ada satu permintaan izin administrator dan mungkin perlu memulai ulang.",
+      "Di Windows, {engine} berjalan di lingkungan WSL2 pribadi yang disiapkan JrupertBAC. Akan ada satu permintaan izin administrator dan mungkin perlu memulai ulang.",
     wslReady:
-      "Di Windows, {engine} berjalan di dalam lingkungan WSL2 pribadi Unsloth.",
+      "Di Windows, {engine} berjalan di dalam lingkungan WSL2 pribadi JrupertBAC.",
     wslRestart:
       "Mulai ulang Windows untuk menyelesaikan pengaktifan WSL2, lalu klik Instal lagi.",
     background: "Diinstal di latar belakang.",
@@ -849,11 +849,11 @@ export const id = {
     copied: "Perintah disalin",
     copyFailed: "Tidak dapat menyalin perintah",
     copiedRunIt:
-      "Perintah disalin. Jalankan di terminal pada komputer yang menjalankan Unsloth, lalu beralih ke Tinggi.",
+      "Perintah disalin. Jalankan di terminal pada komputer yang menjalankan JrupertBAC, lalu beralih ke Tinggi.",
     ownerOnly:
-      "Hanya pemilik yang dapat menginstalnya, dari komputer yang menjalankan Unsloth.",
+      "Hanya pemilik yang dapat menginstalnya, dari komputer yang menjalankan JrupertBAC.",
     running:
-      "Menyiapkan. Setujui permintaan kata sandi atau izin administrator di komputer yang menjalankan Unsloth…",
+      "Menyiapkan. Setujui permintaan kata sandi atau izin administrator di komputer yang menjalankan JrupertBAC…",
     succeeded: "Sandbox OS siap. Sandbox Tinggi aktif.",
     stillUnavailable:
       "Penyiapan selesai, tetapi sandbox OS masih belum lolos pemeriksaan.",
@@ -1061,7 +1061,7 @@ export const id = {
     hideFromSidebar: "Sembunyikan dari bilah sisi",
     christmasTitle: "Selamat berlibur",
     winterTitle: "Biarkan salju turun",
-    christmasDescription: "Unsloth berdandan untuk musim liburan.",
+    christmasDescription: "JrupertBAC berdandan untuk musim liburan.",
     winterDescription: "Tampilan musim dingin yang tenang untuk bulan-bulan dingin.",
     globeHint: "Klik bola salju untuk mengguncangnya",
     chooseTheme: "Pilih tema liburan",
@@ -1123,7 +1123,7 @@ export const id = {
   picker: {
     unifiedTightFit: "Pas-pasan",
     unifiedTightFitHint:
-      "Mungkin dimuat dengan konteks lebih pendek atau berjalan lebih lambat di Mac ini.",
+      "Mungkin dimuat dengan konteks lebih pendek atau berjalan lebih lambat di komputer ini.",
     residentToRun: "untuk menjalankan",
     residentToRunHint:
       "Memori GPU yang dibutuhkan pemeriksaan pemuatan saat berjalan",
@@ -1204,7 +1204,7 @@ export const id = {
       troubleshooting: "Pemecahan Masalah",
       systemStatus: "Status Sistem",
       sendFeedback: "Kirim Masukan",
-      about: "Tentang Unsloth",
+      about: "Tentang JrupertBAC",
     },
     find: {
       label: "Cari di halaman",
@@ -1225,7 +1225,7 @@ export const id = {
     alpha: "ALPHA",
     beta: "BETA",
     brand: "unsloth",
-    product: "Unsloth",
+    product: "JrupertBAC",
     accountMenu: "Menu akun {name}",
     updateAvailable: "Pembaruan tersedia",
     resize: {
@@ -1234,7 +1234,7 @@ export const id = {
       drag: "Seret untuk mengubah ukuran",
     },
     aria: {
-      home: "Beranda Unsloth",
+      home: "Beranda JrupertBAC",
       closeSidebar: "Tutup bilah sisi",
       openSidebar: "Buka bilah sisi",
       resizeSidebar: "Ubah ukuran atau ciutkan bilah sisi",
@@ -1607,7 +1607,7 @@ export const id = {
       signInNameSave: "Simpan nama",
       title: "Akun",
       description:
-        "Buat akun Unsloth pribadi. Pengguna baru masuk dengan kode penyiapan sekali pakai dan memilih kata sandi.",
+        "Buat akun JrupertBAC pribadi. Pengguna baru masuk dengan kode penyiapan sekali pakai dan memilih kata sandi.",
       username: "Nama pengguna",
       create: "Buat akun",
       createDescription:
@@ -1668,7 +1668,7 @@ export const id = {
     title: "Pengaturan",
     dialog: {
       title: "Pengaturan",
-      description: "Kelola preferensi Unsloth Anda.",
+      description: "Kelola preferensi JrupertBAC Anda.",
       closeAriaLabel: "Tutup pengaturan",
       searchPlaceholder: "Cari pengaturan…",
       searchNoResults: "Pengaturan tidak ditemukan.",
@@ -1789,7 +1789,7 @@ export const id = {
       showGeneratedMedia: "Media yang dihasilkan",
       showGeneratedMediaDescription:
         "Gambar, video, dan audio dari halaman Gambar, Video, dan Audio.",
-      showFineTunesDescription: "Model yang Anda latih atau ekspor di Unsloth.",
+      showFineTunesDescription: "Model yang Anda latih atau ekspor di JrupertBAC.",
       deletingSection: "Penghapusan",
       confirmDelete: "Konfirmasi sebelum menghapus",
       confirmDeleteDescription:
@@ -1815,14 +1815,14 @@ export const id = {
       storageError: "Tidak dapat membaca penyimpanan Pustaka.",
       locationsSection: "File di disk",
       locationsDescription:
-        "Tempat Unsloth menyimpan setiap jenis file. Folder Pustaka adalah label di dalam Unsloth, bukan folder di disk. Hasil fine-tune dan ekspor tetap berada di tempatnya, karena pelatihan dan chat merujuknya melalui jalur.",
+        "Tempat JrupertBAC menyimpan setiap jenis file. Folder Pustaka adalah label di dalam JrupertBAC, bukan folder di disk. Hasil fine-tune dan ekspor tetap berada di tempatnya, karena pelatihan dan chat merujuknya melalui jalur.",
       locationUploads: "Unggahan Pustaka",
       locationExports: "Ekspor",
       revealFailed: "Tidak dapat membuka pengelola file",
       locationReset: "Atur ulang",
       locationMoveTitle: "Pindahkan {name} ke folder baru",
       locationMoveDescription:
-        "Pilih folder mana pun. Jika folder tersebut sudah berisi file, Unsloth akan membuat foldernya sendiri di dalamnya. Semua yang sudah ada di sini juga akan dipindahkan.",
+        "Pilih folder mana pun. Jika folder tersebut sudah berisi file, JrupertBAC akan membuat foldernya sendiri di dalamnya. Semua yang sudah ada di sini juga akan dipindahkan.",
       locationMoveAction: "Pindahkan ke sini",
       locationMoving: "Memindahkan {name}…",
       locationMoved: "{name} dipindahkan",
@@ -1855,10 +1855,10 @@ export const id = {
     importExport: {
       title: "Impor dan ekspor",
       description:
-        "Impor chat dan proyek dari aplikasi lain ke Unsloth, lalu ekspor chat dan proyekmu untuk digunakan di mana saja.",
+        "Impor chat dan proyek dari aplikasi lain ke JrupertBAC, lalu ekspor chat dan proyekmu untuk digunakan di mana saja.",
       syncSection: "Sinkronisasi otomatis",
       keepInSync: "Sinkronkan konten yang diimpor",
-      syncOn: "Memeriksa aplikasi sumber setiap {minutes} menit dan saat Unsloth dimulai.",
+      syncOn: "Memeriksa aplikasi sumber setiap {minutes} menit dan saat JrupertBAC dimulai.",
       syncPaused: "Sinkronisasi dijeda. Pilihan kontenmu sudah disimpan.",
       syncSaveFailed: "Sinkronisasi otomatis tidak dapat diubah.",
       contentToSync: "Konten yang akan disinkronkan",
@@ -1878,7 +1878,7 @@ export const id = {
       chatCountOne: "1 chat",
       nothingFound: "Tidak ditemukan percakapan dari {source}.",
       saveSelection: "Simpan",
-      unslothRow: "Instalasi Unsloth lain",
+      unslothRow: "Instalasi JrupertBAC lain",
       otherApps: "Aplikasi lain",
       selectTitle: "Pilih item yang akan diimpor",
       selectDescription:
@@ -1886,24 +1886,24 @@ export const id = {
       toolsSetup: "Alat dan konfigurasi",
       mcpServersShort: "Server MCP",
       instructions: "Instruksi",
-      instructionsDetail: "Tambahkan {path} ke memori Unsloth",
-      instructionsAlready: "Sudah ada di memori Unsloth",
+      instructionsDetail: "Tambahkan {path} ke memori JrupertBAC",
+      instructionsAlready: "Sudah ada di memori JrupertBAC",
       instructionsInfo:
-        "Instruksi ditambahkan ke memorimu di Pengaturan > Personalisasi. Unsloth membacanya di setiap chat. Kamu dapat mengedit atau menghapus instruksi di sana.",
+        "Instruksi ditambahkan ke memorimu di Pengaturan > Personalisasi. JrupertBAC membacanya di setiap chat. Kamu dapat mengedit atau menghapus instruksi di sana.",
       mcpServers: "Server MCP ({count})",
       mcpServersInfo:
-        "Server ditambahkan ke daftar server MCP di Unsloth dalam keadaan nonaktif. Setiap server hanya berjalan setelah kamu mengaktifkannya.",
+        "Server ditambahkan ke daftar server MCP di JrupertBAC dalam keadaan nonaktif. Setiap server hanya berjalan setelah kamu mengaktifkannya.",
       mcpAlready: "Sudah ditambahkan",
       projects: "Proyek ({count})",
       projectsDetail: "Gunakan folder proyek yang sudah ada",
       projectsInfo:
-        "Setiap folder yang digunakan untuk chat menjadi proyek Unsloth. Proyek yang tidak dicentang juga tidak akan disinkronkan secara otomatis.",
+        "Setiap folder yang digunakan untuk chat menjadi proyek JrupertBAC. Proyek yang tidak dicentang juga tidak akan disinkronkan secara otomatis.",
       chatSessions: "Sesi chat ({count})",
       chatSessionsDetail: "Percakapan dalam proyek yang kamu pilih",
       chatSessionsRecents: "Chat terbaru ditambahkan ke “Terbaru”",
       chatSessionsInfo:
         "Mencakup pesan, pemanggilan alat beserta hasilnya, dan gambar yang ditempelkan. Impor ulang hanya menambahkan konten baru.",
-      importToUnsloth: "Impor ke Unsloth",
+      importToUnsloth: "Impor ke JrupertBAC",
       setupImported: "Konfigurasi dari {source} telah diimpor.",
       addedInstructions: "Instruksi ditambahkan ke memori.",
       addedMcpServer: "1 server MCP ditambahkan dalam keadaan nonaktif.",
@@ -1931,7 +1931,7 @@ export const id = {
       exportChoose: "Pilih konten yang akan diekspor",
       exportChooseDescription: "Pilih proyek, chat yang diarsipkan, rentang waktu, dan format.",
       exportTitle: "Pilih item yang akan diekspor",
-      exportDescription: "Pilih yang ingin disertakan dalam unduhan. Isi Unsloth tidak berubah.",
+      exportDescription: "Pilih yang ingin disertakan dalam unduhan. Isi JrupertBAC tidak berubah.",
       exportProjectsDetail: "Proyek dan chat di luar proyek",
       exportArchived: "Chat yang diarsipkan ({count})",
       exportArchivedDetail: "Sertakan chat yang kamu arsipkan",
@@ -2047,7 +2047,7 @@ export const id = {
         },
         logOut: {
           label: "Keluar",
-          description: "Keluar dari Unsloth",
+          description: "Keluar dari JrupertBAC",
         },
         approveToolRequest: {
           label: "Setujui permintaan",
@@ -2276,14 +2276,14 @@ export const id = {
       osIsolation: "Sandbox OS ({backend})",
       softwareSafeguards: "Pengaman perangkat lunak",
       noReason:
-        "Belum ada sandbox OS yang berfungsi di sini, jadi Unsloth memeriksa setiap panggilan sebagai gantinya.",
+        "Belum ada sandbox OS yang berfungsi di sini, jadi JrupertBAC memeriksa setiap panggilan sebagai gantinya.",
       runsInCmd:
         "Berjalan di cmd.exe, karena Git Bash tidak dapat dimulai di sandbox Windows.",
       loadError: "Gagal memuat status sandbox",
       saveError: "Gagal menyimpan pengaturan sandbox",
       prepareError: "Gagal menyiapkan PC ini",
       unsupported:
-        "Server Unsloth ini belum melaporkan status sandbox. Perbarui Unsloth untuk mengelolanya di sini.",
+        "Server JrupertBAC ini belum melaporkan status sandbox. Perbarui JrupertBAC untuk mengelolanya di sini.",
       windowsSection: "Sandbox Windows (pratinjau)",
       windowsDescription:
         "Sandbox MXC dari Microsoft. Sandbox ini menggunakan kontainer bawaan Windows, atau cadangan pada versi Windows yang tidak memilikinya.",
@@ -2297,11 +2297,11 @@ export const id = {
       optInNotNeeded:
         "Tidak diperlukan di PC ini, karena kontainer bawaan berfungsi.",
       disclosure:
-        "Sandbox cadangan memerlukan langkah administrator satu kali, Siapkan PC ini, yang harus diulangi setiap kali komputer dimulai ulang. Saat alat berjalan, Unsloth memberinya akses sementara ke folder yang diperlukannya. MXC masih berupa pratinjau, bukan batas keamanan.",
+        "Sandbox cadangan memerlukan langkah administrator satu kali, Siapkan PC ini, yang harus diulangi setiap kali komputer dimulai ulang. Saat alat berjalan, JrupertBAC memberinya akses sementara ke folder yang diperlukannya. MXC masih berupa pratinjau, bukan batas keamanan.",
       lockedDacl: "Diatur oleh UNSLOTH_MXC_ALLOW_DACL_FALLBACK",
       grantsLabel: "Alat dimulai lebih cepat",
       grantsDescription:
-        "Mempertahankan akses hanya-baca ke folder runtime milik Unsloth di antara panggilan. Jika nonaktif, setiap panggilan dimulai beberapa detik lebih lambat.",
+        "Mempertahankan akses hanya-baca ke folder runtime milik JrupertBAC di antara panggilan. Jika nonaktif, setiap panggilan dimulai beberapa detik lebih lambat.",
       lockedGrants: "Diatur oleh UNSLOTH_MXC_PERSISTENT_READ_GRANTS",
       memoryLabel: "Batas memori",
       memoryDescription:
@@ -2324,7 +2324,7 @@ export const id = {
       prepDeclined: "Permintaan izin administrator ditolak.",
       prepFailed: "Penyiapan gagal.",
       setupLabel: "Sandbox OS",
-      setupCommandHint: "Jalankan ini di komputer yang menjalankan Unsloth:",
+      setupCommandHint: "Jalankan ini di komputer yang menjalankan JrupertBAC:",
       macosBuiltIn:
         "macOS memiliki sandbox bawaan, jadi tidak ada yang perlu diinstal.",
       setupKeywords:
@@ -2356,13 +2356,13 @@ export const id = {
       levelHigh: "Tinggi",
       levelLow: "Rendah",
       levelHighShort: "Menambahkan isolasi OS ke Python dan Terminal",
-      editorMcpWarning: "{name} MCP menjalankan kode dengan izin aplikasi di luar sandbox Unsloth, meski tingkat sandbox Tinggi aktif. Kode itu dapat mengakses berkas di luar proyek Anda.",
+      editorMcpWarning: "{name} MCP menjalankan kode dengan izin aplikasi di luar sandbox JrupertBAC, meski tingkat sandbox Tinggi aktif. Kode itu dapat mengakses berkas di luar proyek Anda.",
       levelLowShort:
         "Hanya perangkat lunak. Kode berisiko meminta izin terlebih dahulu",
       levelFullAccessNote:
         "Akses penuh menonaktifkan sandbox. Pengaturan ini berlaku lagi saat Anda memilih tingkat lain.",
       learnMore: "Pelajari lebih lanjut",
-      managedNote: "Pemilik server Unsloth ini yang menyiapkan sandbox OS.",
+      managedNote: "Pemilik server JrupertBAC ini yang menyiapkan sandbox OS.",
       trustedFoldersTitle: "Folder tepercaya",
       trustedFoldersLabel: "Jalankan tanpa bertanya",
       trustedFoldersDescription: "Python dan Terminal dapat membaca dan menjalankan file di folder ini tanpa meminta persetujuan, hanya di chat Anda sendiri. Menulis ke folder ini tetap meminta persetujuan. Satu folder per baris.",
@@ -2374,7 +2374,7 @@ export const id = {
       trustedFoldersInvalidPathError: "Folder yang jalurnya berisi jeda baris atau spasi di awal maupun akhir tidak dapat ditambahkan.",
     },
     debugging: {
-      description: "Baca log Unsloth tanpa meninggalkan aplikasi.",
+      description: "Baca log JrupertBAC tanpa meninggalkan aplikasi.",
       logSection: "File log",
       source: "File log",
       sourceHint:
@@ -2425,9 +2425,9 @@ export const id = {
       openLogsFolderFailed: "Tidak dapat membuka folder log.",
       exportFailed: "Tidak dapat mengunduh log.",
       exportTooOld:
-        "Backend Unsloth yang berjalan terlalu lama untuk mengekspor log. Perbarui backend tersebut dan mulai ulang.",
+        "Backend JrupertBAC yang berjalan terlalu lama untuk mengekspor log. Perbarui backend tersebut dan mulai ulang.",
       exportForbidden:
-        "Mengunduh semua log memerlukan sesi Unsloth yang sudah masuk. Kunci API saja tidak cukup.",
+        "Mengunduh semua log memerlukan sesi JrupertBAC yang sudah masuk. Kunci API saja tidak cukup.",
       keywords:
         "debug debugging log logs error errors crash traceback stack trace troubleshoot diagnostics failed kesalahan galat mogok diagnostik gagal pemecahan masalah",
     },
@@ -2437,15 +2437,15 @@ export const id = {
       dictation: {
         audioUploadTitle: "Dikte dengan rekaman",
         audioUploadDescription:
-          "Browser Anda memerlukan koneksi aman (HTTPS) untuk merekam langsung di Unsloth. Pada koneksi HTTP ini, gunakan perekam di ponsel Anda atau pilih rekaman yang tersimpan. Server Unsloth Anda akan mentranskripsikan audio dan menambahkan teksnya ke pesan Anda.",
+          "Browser Anda memerlukan koneksi aman (HTTPS) untuk merekam langsung di JrupertBAC. Pada koneksi HTTP ini, gunakan perekam di ponsel Anda atau pilih rekaman yang tersimpan. Server JrupertBAC Anda akan mentranskripsikan audio dan menambahkan teksnya ke pesan Anda.",
         audioUploadChooseFile: "Pilih rekaman",
         audioUploadRecord: "Rekam audio",
         audioUploadIphoneHint:
           "Di iPhone, simpan rekaman dari Memo Suara atau aplikasi perekam lain, lalu pilih di sini.",
         audioUploadServerModelNote:
-          "Rekaman ini menggunakan model lokal yang ditampilkan di atas pada server Unsloth, meskipun dikte biasa menggunakan engine yang berbeda.",
+          "Rekaman ini menggunakan model lokal yang ditampilkan di atas pada server JrupertBAC, meskipun dikte biasa menggunakan engine yang berbeda.",
         audioUploadAutomatic: "Otomatis",
-        audioUploadModelReady: "Siap di server Unsloth ini",
+        audioUploadModelReady: "Siap di server JrupertBAC ini",
         audioUploadRetryTitle: "Tidak dapat mentranskripsikan {file}",
         audioUploadRetry: "Coba lagi transkripsi",
         audioUploadChooseModel:
@@ -2549,7 +2549,7 @@ export const id = {
           "Izinkan akses mikrofon untuk menampilkan nama perangkat",
         allowMicrophone: "Izinkan mikrofon",
         micAccessBlocked:
-          "Akses mikrofon diblokir. Izinkan akses mikrofon untuk halaman Unsloth ini, lalu coba lagi.",
+          "Akses mikrofon diblokir. Izinkan akses mikrofon untuk halaman JrupertBAC ini, lalu coba lagi.",
         micAccessBlockedDesktop:
           "Akses mikrofon diblokir. Coba lagi dan pilih Izinkan, atau aktifkan mikrofon di pengaturan privasi sistem Anda.",
         micAccessUnsupported:
@@ -2624,7 +2624,7 @@ export const id = {
         engineStudioDescription:
           "Berbicara dengan model yang dimuat di Audio › Teks ke Ucapan",
         engineSystem: "Suara sistem",
-        engineStudio: "Model Unsloth",
+        engineStudio: "Model JrupertBAC",
         engineCustom: "Endpoint kustom",
         engineCustomDescription:
           "Server TTS yang kompatibel dengan OpenAI dari koneksi Anda (mis. Kokoro)",
@@ -2665,7 +2665,7 @@ export const id = {
     },
     general: {
       title: "Umum",
-      description: "Preferensi global untuk Unsloth.",
+      description: "Preferensi global untuk JrupertBAC.",
       account: "Akun",
       huggingFaceToken: "Token Hugging Face",
       huggingFaceTokenDescription:
@@ -2676,7 +2676,7 @@ export const id = {
       checkingToken: "Memeriksa token...",
       tokenValidated: "Token tervalidasi",
       password: "Kata sandi",
-      passwordDescription: "Ubah kata sandi untuk akun Unsloth ini.",
+      passwordDescription: "Ubah kata sandi untuk akun JrupertBAC ini.",
       passwordDialog: {
         trigger: "Ubah kata sandi",
         title: "Ubah kata sandi",
@@ -2685,7 +2685,7 @@ export const id = {
         setTrigger: "Atur kata sandi jarak jauh",
         setTitle: "Atur kata sandi jarak jauh",
         setDescription:
-          "Pilih kata sandi yang digunakan browser jarak jauh untuk masuk sebagai unsloth (minimal {minLength} karakter). Aplikasi Unsloth Desktop tetap masuk secara otomatis.",
+          "Pilih kata sandi yang digunakan browser jarak jauh untuk masuk sebagai unsloth (minimal {minLength} karakter). Aplikasi JrupertBAC Desktop tetap masuk secara otomatis.",
         setSubmit: "Atur kata sandi",
         setting: "Mengatur...",
         setDone: "Kata sandi telah diatur.",
@@ -2709,7 +2709,7 @@ export const id = {
       mlWarmup: {
         sectionTitle: "Performa startup",
         description: "Siapkan fitur yang dipilih agar lebih cepat saat pertama kali digunakan. Semua opsi nonaktif secara default. Mengaktifkannya dapat memuat dependensi bersama dan menambah penggunaan RAM saat tidak ada aktivitas.",
-        restartRequired: "Perubahan berlaku setelah Unsloth dimulai ulang.",
+        restartRequired: "Perubahan berlaku setelah JrupertBAC dimulai ulang.",
         hardwareLabel: "Deteksi perangkat keras",
         hardwareDescription: "Deteksi GPU dan siapkan PyTorch.",
         textLabel: "Model teks",
@@ -2798,27 +2798,33 @@ export const id = {
           "kv cache context swap resume image video konteks lanjutkan gambar",
         apiOnly: "Hanya lepas model yang dimuat oleh API",
         apiOnlyDescription:
-          "Pelepasan saat tidak aktif membiarkan model yang Anda muat dari Unsloth tetap di memori, dan hanya membebaskan model yang dimuat oleh permintaan API.",
+          "Pelepasan saat tidak aktif membiarkan model yang Anda muat dari JrupertBAC tetap di memori, dan hanya membebaskan model yang dimuat oleh permintaan API.",
       },
       modelAliases: {
         sectionTitle: "Alias model (API OpenAI)",
         description:
           "Nama pendek yang dapat digunakan klien API sebagai pengganti nama lengkap model.",
-        namePlaceholder: "fast-chat",
+        namePlaceholder: "Alias, mis. qwen",
         nameAriaLabel: "Nama alias",
         modelAriaLabel: "Model yang dituju alias",
-        modelPlaceholder: "unsloth/Qwen3-4B-GGUF:Q4_K_M",
+        modelPlaceholder: "Pilih model atau tempel ID",
         removeAriaLabel: "Hapus alias",
+        loadingModels: "Memuat model…",
+        noModels: "Belum ada model yang diunduh",
+        loadedModels: "Dimuat",
         add: "Tambah alias",
         loadError: "Gagal memuat alias model.",
         saveError: "Gagal menyimpan alias model.",
         contextLength: "Panjang konteks",
+        contextLengthHint: "Berapa banyak token yang dapat ditampung model. Otomatis memakai pengaturan jalan tersimpan Anda untuk model ini jika ada; jika tidak, JrupertBAC menyesuaikan konteks dengan memori Anda.",
         kvCacheType: "Jenis cache KV",
+        kvCacheTypeHint: "Seberapa presisi cache atensi disimpan. q8_0 atau q4_0 memuat konteks lebih banyak di memori dengan sedikit penurunan kualitas. Otomatis memakai pengaturan tersimpan Anda untuk model ini jika ada; jika tidak, JrupertBAC memilih bawaan.",
         speculativeDecoding: "Decoding spekulatif",
-        savedSetting: "Pengaturan tersimpan",
+        speculativeDecodingHint: "Menyusun token lebih dulu untuk mempercepat pembuatan. Otomatis memakai pengaturan tersimpan Anda untuk model ini jika ada; jika tidak, JrupertBAC memilih bawaan.",
+        savedSetting: "Otomatis",
         loadSettings: "Pengaturan pemuatan",
-        loadSettingsHint:
-          "Hanya untuk model GGUF. Kolom kosong memakai pengaturan tersimpan milik model.",
+        fillFromSaved: "Isi dari pengaturan tersimpan",
+        fillFromSavedLabel: "Menyalin konteks, cache KV, dan decoding spekulatif",
       },
       previewSharing: {
         sectionTitle: "Berbagi pratinjau",
@@ -2876,7 +2882,7 @@ export const id = {
         fahrenheit: "Suhu dalam Fahrenheit",
         fahrenheitDescription: "Tampilkan suhu CPU dan GPU dalam °F, bukan °C.",
         time: "Waktu",
-        timeDescription: "Format jam dan zona waktu untuk semua waktu yang ditampilkan di Unsloth.",
+        timeDescription: "Format jam dan zona waktu untuk semua waktu yang ditampilkan di JrupertBAC.",
         timeZoneSystem: "Default sistem",
         timeZoneSearch: "Cari zona waktu",
         timeZoneNoResults: "Tidak ada zona waktu yang cocok",
@@ -2901,17 +2907,17 @@ export const id = {
       },
       startup: {
         sectionTitle: "Startup",
-        launchAtLogin: "Jalankan Unsloth saat masuk",
+        launchAtLogin: "Jalankan JrupertBAC saat masuk",
         launchAtLoginDescription:
-          "Mulai Unsloth di latar belakang saat Anda masuk. Unsloth tetap berada di bilah menu atau baki sistem hingga Anda membukanya.",
+          "Mulai JrupertBAC di latar belakang saat Anda masuk. JrupertBAC tetap berada di bilah menu atau baki sistem hingga Anda membukanya.",
         closeToTray: "Tutup ke baki sistem",
         closeToTrayDescription:
-          "Biarkan Unsloth dan servernya tetap berjalan di latar belakang saat Anda menutup jendela utama.",
+          "Biarkan JrupertBAC dan servernya tetap berjalan di latar belakang saat Anda menutup jendela utama.",
         closeToTraySaveError:
           "Gagal memperbarui pengaturan tutup ke baki sistem.",
         menuBarIcon: "Tampilkan di bilah menu",
         menuBarIconDescription:
-          "Tampilkan ikon Unsloth di bilah menu macOS. Jika disembunyikan, Unsloth tetap berada di Dock, termasuk saat dimulai ketika masuk.",
+          "Tampilkan ikon JrupertBAC di bilah menu macOS. Jika disembunyikan, JrupertBAC tetap berada di Dock, termasuk saat dimulai ketika masuk.",
         menuBarIconSaveError: "Gagal memperbarui pengaturan ikon bilah menu.",
         loadError: "Gagal memuat pengaturan jalankan saat masuk.",
         saveError: "Gagal memperbarui pengaturan jalankan saat masuk.",
@@ -2930,7 +2936,7 @@ export const id = {
         sectionTitle: "Daya",
         keepAwake: "Biarkan komputer tetap aktif",
         keepAwakeDescription:
-          "Mencegah komputer ini masuk mode tidur dengan sendirinya selama Unsloth berjalan. Layar tetap bisa mati.",
+          "Mencegah komputer ini masuk mode tidur dengan sendirinya selama JrupertBAC berjalan. Layar tetap bisa mati.",
         keepAwakeKeywords: "tidur suspend siaga hibernasi daya sleep caffeinate",
         loadError: "Gagal memuat pengaturan biarkan komputer tetap aktif.",
         saveError: "Gagal memperbarui pengaturan biarkan komputer tetap aktif.",
@@ -2940,10 +2946,10 @@ export const id = {
         sourceDescription:
           "Tempat hub model mencari dan mengunduh. Pilih ModelScope jika Hugging Face diblokir atau lambat di jaringan Anda.",
         sourceFallback:
-          "ModelScope tidak dapat dimulai, jadi Hugging Face yang digunakan. Periksa log Unsloth.",
+          "ModelScope tidak dapat dimulai, jadi Hugging Face yang digunakan. Periksa log JrupertBAC.",
         autoSourceTitle: "Sumber model dialihkan ke ModelScope",
         autoSourceDescription:
-          "Hugging Face sering lambat atau diblokir di wilayah Anda, jadi Unsloth sekarang mengunduh model dari ModelScope.",
+          "Hugging Face sering lambat atau diblokir di wilayah Anda, jadi JrupertBAC sekarang mengunduh model dari ModelScope.",
         autoSourceAction: "Buka pengaturan Sumber model",
         sectionTitle: "Hub model",
         endpoint: "Endpoint Hugging Face",
@@ -3068,7 +3074,7 @@ export const id = {
         menuSubtitle: "Mendukung pencarian file",
         device: "Perangkat embedding",
         deviceDescription:
-          "Tempat model embedding berjalan, untuk setiap model. GPU mengindeks kumpulan dokumen besar lebih cepat tetapi tetap menggunakan sebagian VRAM hingga Unsloth dimulai ulang.",
+          "Tempat model embedding berjalan, untuk setiap model. GPU mengindeks kumpulan dokumen besar lebih cepat tetapi tetap menggunakan sebagian VRAM hingga JrupertBAC dimulai ulang.",
         deviceAuto: "Otomatis",
         deviceCpu: "CPU",
         deviceGpu: "GPU",
@@ -3131,19 +3137,19 @@ export const id = {
         action: "Atur ulang preferensi",
         confirmTitle: "Atur ulang semua preferensi lokal?",
         confirmDescription:
-          "Menghapus preferensi yang hanya tersimpan lokal dan memuat ulang Unsloth. Chat, akses API, dan pengaturan yang tersimpan di DB tetap dipertahankan.",
+          "Menghapus preferensi yang hanya tersimpan lokal dan memuat ulang JrupertBAC. Chat, akses API, dan pengaturan yang tersimpan di DB tetap dipertahankan.",
         confirmAction: "Atur ulang dan muat ulang",
       },
     },
     profile: {
       title: "Akun",
-      description: "Tampilan profil Anda di Unsloth.",
+      description: "Tampilan profil Anda di JrupertBAC.",
       changePicture: "Ubah foto profil",
       uploadPhoto: "Unggah foto",
       removePhoto: "Hapus",
       pictureOptions: "Opsi foto profil",
       displayName: "Nama tampilan",
-      nickname: "Unsloth harus memanggil Anda apa?",
+      nickname: "JrupertBAC harus memanggil Anda apa?",
       nicknamePlaceholder: "Nama panggilan",
       nicknameSaved: "Nama panggilan disimpan",
       avatarShape: "Bentuk avatar",
@@ -3176,12 +3182,12 @@ export const id = {
       stats: {
         title: "Statistik Anda",
         subtitle:
-          "Semua yang di bawah ini dihitung dari riwayat Anda sendiri. Tidak ada yang dikumpulkan atau dikirim ke Unsloth.",
+          "Semua yang di bawah ini dihitung dari riwayat Anda sendiri. Tidak ada yang dikumpulkan atau dikirim ke JrupertBAC.",
         retry: "Coba lagi",
         exportCsv: "Ekspor CSV",
         exportError: "Tidak dapat mengekspor penggunaan token Anda",
         privacyNote:
-          "Statistik dihitung dari riwayat chat, penggunaan API, dan pelatihan lokal yang disimpan oleh instalasi Unsloth Anda. Prompt, respons, dan kunci API tidak pernah disimpan untuk statistik. Tidak ada yang dikirim ke Unsloth atau pihak ketiga mana pun.",
+          "Statistik dihitung dari riwayat chat, penggunaan API, dan pelatihan lokal yang disimpan oleh instalasi JrupertBAC Anda. Prompt, respons, dan kunci API tidak pernah disimpan untuk statistik. Tidak ada yang dikirim ke JrupertBAC atau pihak ketiga mana pun.",
         emptyChats:
           "Belum ada penggunaan chat atau API. Mulai percakapan atau buat permintaan API lokal yang diautentikasi, dan statistik Anda akan muncul di sini.",
         lifetimeTokens: "Total token sepanjang waktu",
@@ -3213,7 +3219,7 @@ export const id = {
         tokensIn: "Token dikirim",
         tokensOut: "Token dihasilkan",
         totalTokens: "Total token",
-        studioChatTokens: "Token Chat Unsloth",
+        studioChatTokens: "Token Chat JrupertBAC",
         apiTokens: "Token API",
         cachedTokens: "Token yang di-cache",
         cachedValue: "{tokens} ({percent}% dari input)",
@@ -3248,7 +3254,7 @@ export const id = {
         description: "Menampilkan baris liburan di bilah sisi musim ini.",
       },
       title: "Tampilan",
-      description: "Tampilan Unsloth di perangkat ini.",
+      description: "Tampilan JrupertBAC di perangkat ini.",
       themeFile: {
         title: "File tema",
         importLabel: "Impor tema",
@@ -3276,7 +3282,7 @@ export const id = {
         undone: "Tampilan sebelumnya dipulihkan",
         undoneWithoutBackground: "Tampilan sebelumnya dipulihkan, tetapi gambar latar tidak dapat dikembalikan.",
         fileTooLarge: "File ini terlalu besar untuk menjadi tema.",
-        fileInvalid: "File ini bukan tema Unsloth yang valid.",
+        fileInvalid: "File ini bukan tema JrupertBAC yang valid.",
         copyCode: "Salin atau ekspor tema kustom",
         copyAction: "Salin",
         copyNeedsFile: "Font dan gambar latar hanya dapat disertakan dalam file ekspor.",
@@ -3284,10 +3290,10 @@ export const id = {
         copied: "Tema disalin. Tempel ke Impor tema untuk memulihkannya.",
         copyFailed: "Tema tidak dapat disalin.",
         importCode: "Impor tema",
-        pasteDescription: "Tempel tema yang disalin dari Unsloth, atau pilih file tema.",
+        pasteDescription: "Tempel tema yang disalin dari JrupertBAC, atau pilih file tema.",
         pastePlaceholder: "unsloth-theme-v1:{...}",
         pasteContinue: "Lanjutkan",
-        codeInvalid: "Itu bukan tema yang disalin dari Unsloth.",
+        codeInvalid: "Itu bukan tema yang disalin dari JrupertBAC.",
         change: {
           palette: "Tema warna",
           colors: "Warna dan kontras",
@@ -3300,7 +3306,7 @@ export const id = {
           background: "Gambar latar",
         },
         warning: {
-          newerVersion: "Dibuat dengan versi Unsloth yang lebih baru. Pengaturan yang tidak dikenali versi ini dilewati.",
+          newerVersion: "Dibuat dengan versi JrupertBAC yang lebih baru. Pengaturan yang tidak dikenali versi ini dilewati.",
           unknownPalette: "Tema warna “{palette}” tidak dikenal, menggunakan Standar sebagai gantinya.",
           unknown: "Melewati pengaturan yang tidak dikenal: {path}",
           invalid: "Mengganti nilai yang tidak valid: {path}",
@@ -3312,26 +3318,26 @@ export const id = {
         sectionTitle: "Rendering",
         label: "Rendering GPU",
         description:
-          "Gambar Unsloth dengan kartu grafis Anda. Otomatis menggunakannya jika diketahui berfungsi. Perubahan berlaku setelah Unsloth dimulai ulang.",
+          "Gambar JrupertBAC dengan kartu grafis Anda. Otomatis menggunakannya jika diketahui berfungsi. Perubahan berlaku setelah JrupertBAC dimulai ulang.",
         auto: "Otomatis",
         on: "Aktif",
         off: "Nonaktif",
         oldWebkitWarning:
-          "WebKitGTK {version} di Wayland: rendering GPU dapat mogok saat diluncurkan di NVIDIA dengan penskalaan pecahan (bug WebKit 280210). Jika terjadi, Unsloth akan kembali ke rendering CPU dengan sendirinya. Di WebKitGTK 2.50.4, tidak ada peningkatan kecepatan yang terukur (8 fps dalam kedua kasus), jadi Aktif tidak disarankan di sini.",
+          "WebKitGTK {version} di Wayland: rendering GPU dapat mogok saat diluncurkan di NVIDIA dengan penskalaan pecahan (bug WebKit 280210). Jika terjadi, JrupertBAC akan kembali ke rendering CPU dengan sendirinya. Di WebKitGTK 2.50.4, tidak ada peningkatan kecepatan yang terukur (8 fps dalam kedua kasus), jadi Aktif tidak disarankan di sini.",
         oldDriverWarning:
-          "Driver NVIDIA {version} di X11: Unsloth menonaktifkan rendering GPU hingga driver versi 590 atau yang lebih baru. Driver lama membocorkan satu file descriptor per frame, dan jendela berhenti menggambar dalam hitungan menit.",
+          "Driver NVIDIA {version} di X11: JrupertBAC menonaktifkan rendering GPU hingga driver versi 590 atau yang lebih baru. Driver lama membocorkan satu file descriptor per frame, dan jendela berhenti menggambar dalam hitungan menit.",
         fallbackNote:
-          "Rendering GPU mogok saat diluncurkan di sistem ini, jadi Unsloth menggunakan rendering CPU.",
+          "Rendering GPU mogok saat diluncurkan di sistem ini, jadi JrupertBAC menggunakan rendering CPU.",
         tryAgain: "Coba GPU lagi",
         envOverride:
           "Diatur oleh variabel lingkungan {name}. Pengaturan ini tidak berpengaruh hingga variabel tersebut dihapus.",
         macNote:
           "macOS selalu merender dengan GPU. WebKit tidak memiliki opsi yang didukung untuk menonaktifkannya.",
-        restartPending: "Mulai ulang Unsloth untuk menerapkan.",
+        restartPending: "Mulai ulang JrupertBAC untuk menerapkan.",
         restartNow: "Mulai ulang sekarang",
         loadError: "Tidak dapat memuat pengaturan rendering GPU.",
         saveError: "Tidak dapat menyimpan pengaturan rendering GPU.",
-        restartError: "Tidak dapat memulai ulang Unsloth.",
+        restartError: "Tidak dapat memulai ulang JrupertBAC.",
       },
       theme: {
         title: "Gaya visual",
@@ -3344,7 +3350,7 @@ export const id = {
       palette: {
         label: "Tema",
         description:
-          "Warna yang digunakan di seluruh Unsloth, dalam mode terang dan gelap.",
+          "Warna yang digunakan di seluruh JrupertBAC, dalam mode terang dan gelap.",
         standard: "Standar",
         moreThemes: "Tema lainnya",
         christmas: "Selamat berlibur",
@@ -3440,7 +3446,7 @@ export const id = {
         uiFontSize: {
           label: "Ukuran font UI",
           description:
-            "Sesuaikan ukuran dasar yang digunakan untuk UI Unsloth.",
+            "Sesuaikan ukuran dasar yang digunakan untuk UI JrupertBAC.",
         },
         codeFontSize: {
           label: "Ukuran font kode",
@@ -3473,7 +3479,7 @@ export const id = {
       language: {
         title: "Bahasa",
         label: "Bahasa tampilan",
-        description: "Bahasa yang digunakan oleh Unsloth.",
+        description: "Bahasa yang digunakan oleh JrupertBAC.",
         autoDetect: "Deteksi otomatis",
         search: "Cari bahasa",
         noResults: "Tidak ada bahasa yang cocok",
@@ -3506,7 +3512,7 @@ export const id = {
     },
     resources: {
       title: "Sistem dan Engine",
-      description: "Pantau perangkat keras dan penyimpanan server Unsloth ini.",
+      description: "Pantau perangkat keras dan penyimpanan server JrupertBAC ini.",
       liveUpdates: "Pembaruan langsung",
       floatingWindow: "Jendela mengambang",
       monitorPage: "Halaman Monitor",
@@ -3518,7 +3524,7 @@ export const id = {
       monitorWindowUnit: "mnt",
       showFloatingWindow: "Tampilkan jendela mengambang",
       showFloatingWindowDescription:
-        "Tampilkan penggunaan CPU, RAM, dan GPU di layar di atas Unsloth.",
+        "Tampilkan penggunaan CPU, RAM, dan GPU di layar di atas JrupertBAC.",
       liveMonitor: {
         title: "Pemantau langsung",
         apiTitle: "Pemantau API",
@@ -3533,15 +3539,15 @@ export const id = {
         refreshRate: "Laju penyegaran",
         refreshRateDescription: "Seberapa sering monitor mengambang membaca penggunaan memori dan GPU saat terbuka.",
         refreshEvery: "Setiap {seconds} dtk",
-        unsloth: "Unsloth",
+        unsloth: "JrupertBAC",
         otherApps: "Aplikasi lain",
         otherInUse: "Penggunaan lain",
         freeLabel: "Kosong",
-        unslothApp: "Aplikasi Unsloth",
-        unslothShare: "Tampilkan bagian Unsloth",
-        unslothShareDescription: "Bagi memori menjadi yang dipakai Unsloth, yang dipakai aplikasi lain, dan yang kosong.",
+        unslothApp: "Aplikasi JrupertBAC",
+        unslothShare: "Tampilkan bagian JrupertBAC",
+        unslothShareDescription: "Bagi memori menjadi yang dipakai JrupertBAC, yang dipakai aplikasi lain, dan yang kosong.",
         modelBreakdown: "Rinci per model",
-        modelBreakdownDescription: "Bagi bagian Unsloth di bilah memori menjadi tiap model yang dimuat dan sisa aplikasi.",
+        modelBreakdownDescription: "Bagi bagian JrupertBAC di bilah memori menjadi tiap model yang dimuat dan sisa aplikasi.",
         autoOpen: "Pemantau mengambang terbuka otomatis",
         autoOpenDescription: "Membuka panel kecil saat ada lalu lintas API.",
         cpu: "CPU",
@@ -3649,7 +3655,7 @@ export const id = {
           description: "Gunakan build llama-server Anda sendiri.",
           hint: "Pilih folder llama.cpp yang berisi llama-server, atau build yang menyimpannya di build/bin. Runtime kustom digunakan untuk chat GGUF, embedding, dan model suara yang didukung. Variabel lingkungan tetap diprioritaskan.",
           automatic: "Otomatis (bawaan)",
-          bundled: "Menggunakan runtime llama.cpp yang diinstal oleh Unsloth.",
+          bundled: "Menggunakan runtime llama.cpp yang diinstal oleh JrupertBAC.",
           active:
             "llama-server kustom Anda akan digunakan pada pemuatan model berikutnya.",
           environmentManaged: "Dikelola oleh variabel lingkungan {variable}.",
@@ -3677,7 +3683,7 @@ export const id = {
           notInstalled:
             "Tidak ditemukan instalasi llama.cpp terkelola, jadi tidak ada backend yang dapat dialihkan.",
           localLink:
-            "llama.cpp adalah direktori lokal yang Anda tautkan sendiri, jadi Unsloth tidak akan menggantinya.",
+            "llama.cpp adalah direktori lokal yang Anda tautkan sendiri, jadi JrupertBAC tidak akan menggantinya.",
           sourceBuild:
             "llama.cpp ini dibuat dari kode sumber, jadi backend-nya tidak dapat dialihkan dari sini.",
           customPath:
@@ -3713,12 +3719,12 @@ export const id = {
         multiModelDescriptionAlways:
           "Memuat model tidak pernah melepas model lain. Model yang tidak muat tidak akan dimuat. Lepas otomatis saat tidak aktif dan pelatihan tetap membebaskan memori.",
         multiModelHint:
-          "Mencakup model chat, ucapan, gambar, dan video. Setiap model chat yang dimuat menjawab permintaan yang menyebut namanya. Dengan beberapa GPU, Unsloth mencoba menempatkan model baru di GPU yang tidak digunakan model lain. “Saat muat” menyisakan sekitar 1 GB. Model yang dimuat bersama model lain mendapatkan memori yang tersisa, sehingga mungkin dimulai dengan konteks lebih pendek. “Saat muat” dan “Selalu” tidak pernah melepas model di GPU lain.",
+          "Mencakup model chat, ucapan, gambar, dan video. Setiap model chat yang dimuat menjawab permintaan yang menyebut namanya. Dengan beberapa GPU, JrupertBAC mencoba menempatkan model baru di GPU yang tidak digunakan model lain. “Saat muat” menyisakan sekitar 1 GB. Model yang dimuat bersama model lain mendapatkan memori yang tersisa, sehingga mungkin dimulai dengan konteks lebih pendek. “Saat muat” dan “Selalu” tidak pernah melepas model di GPU lain.",
         allowOversizedLoad: "Izinkan pemuatan model yang terlalu besar",
         allowOversizedLoadDescription:
           "Muat model gambar dan video meskipun pemeriksaan memori menyatakan model tersebut tidak akan muat.",
         allowOversizedLoadHint:
-          "Berlaku jika CPU dan GPU berbagi satu kumpulan memori (Apple Silicon, GPU terintegrasi). Unsloth menolak pemuatan jika perkiraan bobot model lebih besar daripada memori yang tersisa setelah menyisakan ruang untuk sistem operasi. Jika opsi ini aktif, pemuatan tersebut tetap dicoba. Perkiraan dapat meleset ke dua arah: pemuatan yang terlalu besar dapat gagal, menghabiskan seluruh memori, membuat komputer melakukan swap berat atau berhenti merespons, atau menghentikan Unsloth. Nonaktif secara default.",
+          "Berlaku jika CPU dan GPU berbagi satu kumpulan memori (Apple Silicon, GPU terintegrasi). JrupertBAC menolak pemuatan jika perkiraan bobot model lebih besar daripada memori yang tersisa setelah menyisakan ruang untuk sistem operasi. Jika opsi ini aktif, pemuatan tersebut tetap dicoba. Perkiraan dapat meleset ke dua arah: pemuatan yang terlalu besar dapat gagal, menghabiskan seluruh memori, membuat komputer melakukan swap berat atau berhenti merespons, atau menghentikan JrupertBAC. Nonaktif secara default.",
         mediaIdleUnloadDescription:
           "Bebaskan VRAM dengan melepas model gambar dan video setelah sekian detik tidak aktif. 0 membuat model tetap dimuat, minimum 60.",
         mlockVetoed:
@@ -3787,7 +3793,7 @@ export const id = {
           label: "File cache",
           description:
             "{size} di cache, {reclaimable} di antaranya dapat dihapus sekarang.",
-          hint: "Unduhan paket, kernel yang dikompilasi, dan cache transfer yang dibuat ulang oleh Unsloth saat diperlukan. Model yang diunduh, proyek, chat, pengaturan, dan token Hugging Face Anda tidak pernah dihapus di sini.",
+          hint: "Unduhan paket, kernel yang dikompilasi, dan cache transfer yang dibuat ulang oleh JrupertBAC saat diperlukan. Model yang diunduh, proyek, chat, pengaturan, dan token Hugging Face Anda tidak pernah dihapus di sini.",
           keywords:
             "cache caches purge prune clear clean free space disk uv pip npm bun triton inductor cuda numba matplotlib vllm compiled xet temporary hapus bersihkan ruang kosong sementara dikompilasi",
           measuring: "Mengukur ukuran cache...",
@@ -3809,7 +3815,7 @@ export const id = {
           confirmDescription: "Tindakan ini membebaskan sekitar {size}.",
           confirmOneTitle: "Hapus {name}?",
           safety:
-            "Unsloth membuat ulang cache saat berikutnya diperlukan. Model yang diunduh, proyek, chat, pengaturan, dan token Hugging Face Anda tidak disentuh.",
+            "JrupertBAC membuat ulang cache saat berikutnya diperlukan. Model yang diunduh, proyek, chat, pengaturan, dan token Hugging Face Anda tidak disentuh.",
           hubCost:
             "Ini adalah cache model. Menghapusnya akan membuat model tersebut diunduh lagi saat Anda menggunakannya berikutnya.",
           datasetsCost:
@@ -3832,7 +3838,7 @@ export const id = {
             numba: "Cache kompilasi Numba",
             matplotlib: "Cache font Matplotlib",
             vllm: "Cache vLLM",
-            unslothCompiled: "Modul terkompilasi Unsloth",
+            unslothCompiled: "Modul terkompilasi JrupertBAC",
             hfXet: "Cache transfer Hugging Face",
             hfAssets: "Cache aset Hugging Face",
             hfDatasets: "Cache dataset Hugging Face",
@@ -3872,7 +3878,7 @@ export const id = {
       vscodeNote:
         "VS Code adalah pengecualian: perintah ini menambahkan model yang dilayani ke daftar model Copilot Chat di VS Code (chatLanguageModels.json).",
       intro:
-        "menghubungkan Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode, dan agen lainnya ke model yang dilayani secara lokal oleh Unsloth, sepenuhnya offline. Perintah ini menjalankan server yang kompatibel dengan OpenAI dan tidak pernah menyentuh file konfigurasi agen Anda.",
+        "menghubungkan Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode, dan agen lainnya ke model yang dilayani secara lokal oleh JrupertBAC, sepenuhnya offline. Perintah ini menjalankan server yang kompatibel dengan OpenAI dan tidak pernah menyentuh file konfigurasi agen Anda.",
       readDocs: "Baca dokumentasi",
       copy: "Salin",
       copied: "Disalin",
@@ -3897,17 +3903,17 @@ export const id = {
       agentDocs: "Buka dokumentasi penyiapan {agent}",
       copyGeneratedCommand: "Salin perintah yang dihasilkan",
       automaticSettingsNote:
-        "Unsloth secara otomatis menerapkan pengaturan yang disarankan model jika Anda belum mengatur flag apa pun.",
+        "JrupertBAC secara otomatis menerapkan pengaturan yang disarankan model jika Anda belum mengatur flag apa pun.",
       configurationNote:
         "Anda juga dapat menyesuaikan konfigurasi apa pun. Lihat di bawah atau",
       configurationDocs: "dokumentasi",
       configurationFlagsSuffix: "untuk flag.",
       modelNote:
-        "Claude Code dan Codex memerlukan model GGUF yang dilayani oleh llama-server, atau model MLX. Agen lain juga dapat menggunakan model berbasis transformer; hapus --model untuk menggunakan model yang sudah dimuat di Unsloth.",
+        "Claude Code dan Codex memerlukan model GGUF yang dilayani oleh llama-server, atau model MLX. Agen lain juga dapat menggunakan model berbasis transformer; hapus --model untuk menggunakan model yang sudah dimuat di JrupertBAC.",
       subagent: {
         title: "Gunakan model lokal sebagai subagen",
         description:
-          "Biarkan {agent} tetap menggunakan model saat ini dan delegasikan tugas tertentu ke model Unsloth lokal ini.",
+          "Biarkan {agent} tetap menggunakan model saat ini dan delegasikan tugas tertentu ke model JrupertBAC lokal ini.",
         setupCommand: "Perintah penyiapan",
         copySetupCommand: "Salin perintah penyiapan subagen",
         usagePrompt: "Lalu di {agent}, ketik:",
@@ -3919,7 +3925,7 @@ export const id = {
       quickstart: {
         title: "Buat perintah",
         description:
-          "Luncurkan agen dengan model yang sedang dimuat di Unsloth. Muat model terlebih dahulu, lalu ganti claude dengan agen yang didukung di bawah.",
+          "Luncurkan agen dengan model yang sedang dimuat di JrupertBAC. Muat model terlebih dahulu, lalu ganti claude dengan agen yang didukung di bawah.",
         noneDetected: "Tidak ditemukan CLI agen yang didukung di PATH Anda.",
         installed: "Terinstal",
       },
@@ -3938,9 +3944,9 @@ export const id = {
       options: {
         title: "Opsi umum",
         description:
-          "Flag Unsloth diurai terlebih dahulu; apa pun yang tidak dikenalinya diteruskan langsung ke agen.",
+          "Flag JrupertBAC diurai terlebih dahulu; apa pun yang tidak dikenalinya diteruskan langsung ke agen.",
         model:
-          "Pilih model. Tanpa --model, unsloth start menggunakan model yang sedang dimuat di Unsloth dan menampilkan kesalahan jika tidak ada yang dimuat.",
+          "Pilih model. Tanpa --model, unsloth start menggunakan model yang sedang dimuat di JrupertBAC dan menampilkan kesalahan jika tidak ada yang dimuat.",
         contextLength:
           "Atur panjang konteks yang diminta (alias: --max-seq-length).",
         ggufVariant: "Pilih varian kuantisasi GGUF.",
@@ -3949,10 +3955,10 @@ export const id = {
         serve: "Aktifkan atau nonaktifkan server lokal otomatis.",
         launch: "Luncurkan agen, atau hanya cetak perintah dan lingkungannya.",
         persist:
-          "Pertahankan penyimpanan agen yang dikelola Unsloth di antara proses.",
+          "Pertahankan penyimpanan agen yang dikelola JrupertBAC di antara proses.",
         asSubagent:
-          "Biarkan induk tetap menggunakan model saat ini dan daftarkan Unsloth sebagai subagen lokal (Claude Code, Codex, OpenCode, dan Pi).",
-        apiKey: "Berikan kunci API Unsloth Anda (atau atur UNSLOTH_API_KEY).",
+          "Biarkan induk tetap menggunakan model saat ini dan daftarkan JrupertBAC sebagai subagen lokal (Claude Code, Codex, OpenCode, dan Pi).",
+        apiKey: "Berikan kunci API JrupertBAC Anda (atau atur UNSLOTH_API_KEY).",
         reasoning:
           "Gunakan penalaran di chat: on, off, atau auto. Auto mengikuti template chat model, yang biasanya berarti on.",
         reasoningEffort:
@@ -3960,14 +3966,14 @@ export const id = {
         yolo: "Lewati permintaan persetujuan. Gunakan hanya di lingkungan tepercaya.",
       },
       remote: {
-        title: "Hubungkan ke Unsloth jarak jauh",
+        title: "Hubungkan ke JrupertBAC jarak jauh",
         description:
-          "Arahkan unsloth start ke instans Unsloth yang berjalan di tempat lain dengan mengatur ini sebelum meluncurkan (atau berikan --api-key secara langsung):",
+          "Arahkan unsloth start ke instans JrupertBAC yang berjalan di tempat lain dengan mengatur ini sebelum meluncurkan (atau berikan --api-key secara langsung):",
       },
       passthrough: {
         title: "Meneruskan argumen agen",
         description:
-          "Argumen setelah flag Unsloth diteruskan ke agen itu sendiri, sehingga perintah bawaan seperti resume tetap berfungsi:",
+          "Argumen setelah flag JrupertBAC diteruskan ke agen itu sendiri, sehingga perintah bawaan seperti resume tetap berfungsi:",
       },
       dryRun: {
         title: "Pratinjau tanpa meluncurkan",
@@ -4094,9 +4100,9 @@ export const id = {
         "scroll autoscroll auto-scroll follow stick bottom jump streaming generating viewport lock hold auto manual gulir otomatis ikuti bawah",
       replyNotification: "Beri tahu saat balasan selesai",
       replyNotificationDescription:
-        "Tampilkan notifikasi sistem saat balasan selesai ketika Unsloth diperkecil atau berada di latar belakang.",
+        "Tampilkan notifikasi sistem saat balasan selesai ketika JrupertBAC diperkecil atau berada di latar belakang.",
       replyNotificationBlocked:
-        "Notifikasi diblokir. Izinkan notifikasi untuk Unsloth di pengaturan browser atau sistem Anda, lalu coba lagi.",
+        "Notifikasi diblokir. Izinkan notifikasi untuk JrupertBAC di pengaturan browser atau sistem Anda, lalu coba lagi.",
       replyNotificationKeywords:
         "notify notification alert done finished complete ready response reply background minimized desktop sound notifikasi pemberitahuan selesai balasan latar belakang suara",
       showLinkPreviews: "Pratinjau tautan",
@@ -4168,7 +4174,7 @@ export const id = {
       toolResultLimitDescription:
         "Jumlah karakter dari satu hasil alat Python, Terminal, atau MCP yang dibaca model. Default-nya {count}.",
       toolResultLimitHint:
-        "Output Python dan Terminal yang lebih panjang disimpan ke file yang dapat dibaca model per bagian. Batas yang lebih tinggi berlaku untuk model yang berjalan di Unsloth, dan jendela konteks kecil tetap mendapatkan lebih sedikit. Model API tetap menggunakan default kecuali Anda menurunkannya.",
+        "Output Python dan Terminal yang lebih panjang disimpan ke file yang dapat dibaca model per bagian. Batas yang lebih tinggi berlaku untuk model yang berjalan di JrupertBAC, dan jendela konteks kecil tetap mendapatkan lebih sedikit. Model API tetap menggunakan default kecuali Anda menurunkannya.",
       toolResultLimitDefault: "{count} (default)",
       toolResultLimitLocked: "Diatur oleh UNSLOTH_TOOL_RESULT_MAX_CHARS",
       toolResultLimitLoadError: "Gagal memuat panjang output alat.",
@@ -4298,7 +4304,7 @@ export const id = {
       importFailed: "Impor gagal.",
       importFromSource: "Impor dari {source}",
       importFromSourceDescription:
-        "Salin percakapan {source} Anda ke Unsloth, dikelompokkan berdasarkan proyeknya.",
+        "Salin percakapan {source} Anda ke JrupertBAC, dikelompokkan berdasarkan proyeknya.",
       importingAction: "Mengimpor...",
       importedSourceOneChat: "1 percakapan diimpor dari {source}.",
       importedSourceChatCount: "{count} percakapan diimpor dari {source}.",
@@ -4306,12 +4312,12 @@ export const id = {
       sourceUpToDate: "Percakapan {source} sudah yang terbaru.",
       importedSourcePartial:
         "Beberapa percakapan {source} tidak dapat diimpor.",
-      importFromUnsloth: "Impor dari instalasi Unsloth lain",
+      importFromUnsloth: "Impor dari instalasi JrupertBAC lain",
       importFromUnslothDescription:
-        "Gabungkan obrolan dan proyek dari instalasi Unsloth lain, misalnya yang lebih lama atau salinan dari komputer lain.",
+        "Gabungkan obrolan dan proyek dari instalasi JrupertBAC lain, misalnya yang lebih lama atau salinan dari komputer lain.",
       importFromUnslothDialogDescription:
         "Obrolan dan proyek disalin berdampingan dengan milik Anda. Mengimpor folder yang sama lagi hanya menambahkan yang baru.",
-      importFromUnslothFolder: "Folder Unsloth",
+      importFromUnslothFolder: "Folder JrupertBAC",
       importFromUnslothFolderHint:
         "Folder yang berisi studio.db, biasanya .unsloth/studio di folder beranda instalasi lain tersebut.",
       importFromUnslothFound: "Ditemukan di komputer ini",
@@ -4528,12 +4534,12 @@ export const id = {
       description: "Kelola penyedia dan koneksi eksternal.",
     },
     remoteLan: {
-      toolsPaused: "Alat Unsloth dan aplikasi terhubung dijeda untuk tautan akses jarak jauh ini.",
+      toolsPaused: "Alat JrupertBAC dan aplikasi terhubung dijeda untuk tautan akses jarak jauh ini.",
       imagePaused: "Buat gambar juga dijeda.",
       allowToolCalls: "Izinkan pemanggilan alat",
       title: "Jarak jauh & LAN",
       description:
-        "Akses Unsloth ini dari perangkat Anda yang lain, melalui jaringan lokal atau URL publik sementara.",
+        "Akses JrupertBAC ini dari perangkat Anda yang lain, melalui jaringan lokal atau URL publik sementara.",
     },
     apiKeys: {
       requestUsage: {
@@ -4546,7 +4552,7 @@ export const id = {
       },
       title: "API",
       description:
-        "Akses Unsloth melalui API yang kompatibel dengan OpenAI dan Anthropic.",
+        "Akses JrupertBAC melalui API yang kompatibel dengan OpenAI dan Anthropic.",
       readDocs: "Baca dokumentasi API",
       noAccess: "Belum ada akses API.",
       accessTokens: "Token akses",
@@ -4567,7 +4573,7 @@ export const id = {
       expiresInDaysHint: "Kedaluwarsa dalam {n} hari",
       accessFull: "Akses penuh",
       accessInference: "Hanya inferensi",
-      accessFullHint: "Dapat menggunakan seluruh API Unsloth, termasuk memuat, mengunduh, dan menghapus model",
+      accessFullHint: "Dapat menggunakan seluruh API JrupertBAC, termasuk memuat, mengunduh, dan menghapus model",
       accessInferenceHint: "Dapat mengobrol dengan model yang dimuat dan melihat daftarnya, tetapi tidak dapat memuat, melepas, atau mengunduh model, atau mengubah pengaturan",
       accessInferenceBadge: "Inferensi",
       accessError: "Tidak dapat mengubah akses kunci ini",
@@ -4593,7 +4599,7 @@ export const id = {
       osWindows: "Windows",
       secureHttps: "HTTPS aman",
       secureHttpsHint:
-        "Port 0.0.0.0 masih dapat dijangkau secara global. Untuk keamanan penuh, luncurkan Unsloth dengan --secure agar hanya tautan HTTPS ini yang terekspos.",
+        "Port 0.0.0.0 masih dapat dijangkau secara global. Untuk keamanan penuh, luncurkan JrupertBAC dengan --secure agar hanya tautan HTTPS ini yang terekspos.",
       copyTunnelUrl: "Salin URL tunnel",
       copySnippet: "Salin cuplikan",
       copy: "Salin",
@@ -4739,36 +4745,36 @@ export const id = {
       mcp: {
         title: "Akses agen (MCP)",
         description:
-          "Izinkan agen coding seperti Claude Code dan Codex menggunakan Unsloth melalui MCP.",
+          "Izinkan agen coding seperti Claude Code dan Codex menggunakan JrupertBAC melalui MCP.",
         enable: "Izinkan koneksi agen",
         enableDescription:
-          "Melayani /mcp/ untuk permintaan yang membawa kunci API Unsloth.",
+          "Melayani /mcp/ untuk permintaan yang membawa kunci API JrupertBAC.",
         lockedByEnv: "Diatur oleh {name}.",
         loadError: "Tidak dapat memuat pengaturan akses agen.",
         saveError: "Tidak dapat menyimpan pengaturan akses agen.",
         agent: "Agen",
         exportKeyHint:
-          "Atur {name} ke kunci API Unsloth sebelum Anda memulai agen.",
+          "Atur {name} ke kunci API JrupertBAC sebelum Anda memulai agen.",
         configFileHint: "Tambahkan ini ke {path}.",
         keywords:
           "mcp model context protocol agents claude codex tools agen alat",
       },
     },
     mcp: {
-      title: "Unsloth MCP",
-      keyHint: "Agen masuk dengan kunci API Unsloth.",
+      title: "JrupertBAC MCP",
+      keyHint: "Agen masuk dengan kunci API JrupertBAC.",
       createKey: "Buat kunci API",
       tools: {
         title: "Alat",
         count: "{on} dari {total} aktif",
         choose: "Pilih alat",
-        dialogTitle: "Alat Unsloth MCP",
+        dialogTitle: "Alat JrupertBAC MCP",
         allTools: "Semua alat",
         selectAll: "Pilih semua",
         selectNone: "Jangan pilih apa pun",
         description:
           "Setiap alat yang aktif menambah apa yang dibaca agen sebelum mulai, jadi nonaktifkan yang tidak Anda perlukan. Agen tidak pernah melihat alat yang nonaktif, dan panggilan ke alat itu ditolak. Agen yang sudah terhubung melihat perubahannya saat terhubung ulang.",
-        saveError: "Tidak dapat menyimpan pengaturan alat Unsloth MCP.",
+        saveError: "Tidak dapat menyimpan pengaturan alat JrupertBAC MCP.",
         chatNote: "Chat tidak pernah mendapatkan {tools}.",
         groups: {
           models: "Model",
@@ -4840,7 +4846,7 @@ export const id = {
     about: {
       title: "Tentang",
       description: "Dokumentasi, catatan rilis, masukan, dan info build.",
-      studioVersion: "Versi Unsloth",
+      studioVersion: "Versi JrupertBAC",
       packageVersion: "Versi Paket",
       backendVersion: "Versi backend",
       desktopAppVersionUnavailable: "Tidak tersedia",
@@ -4853,7 +4859,7 @@ export const id = {
       engines: {
         title: "Engine",
         description:
-          "Runtime yang digunakan Unsloth untuk menjalankan model. Pembaruan diinstal di latar belakang, tanpa mulai ulang.",
+          "Runtime yang digunakan JrupertBAC untuk menjalankan model. Pembaruan diinstal di latar belakang, tanpa mulai ulang.",
         updatesLabel: "Pembaruan engine",
         notInstalled: "Tidak terinstal",
         available: "{version} tersedia",
@@ -4861,7 +4867,7 @@ export const id = {
         updatesAvailable: "Pembaruan tersedia",
         checking: "Memeriksa pembaruan...",
         checkFailed: "Tidak dapat memeriksa pembaruan. Coba lagi nanti.",
-        unsupported: "Engine instalasi ini dikelola di luar Unsloth.",
+        unsupported: "Engine instalasi ini dikelola di luar JrupertBAC.",
         checkForUpdates: "Periksa pembaruan",
         update: "Perbarui",
         updating: "Memperbarui...",
@@ -4883,27 +4889,27 @@ export const id = {
       reportIssue: "Laporkan masalah",
       license: {
         sectionTitle: "Lisensi",
-        studioLabel: "Unsloth",
+        studioLabel: "JrupertBAC",
         studioLicense: "AGPL-3.0",
         studioDescription: "Sumber terbuka di bawah GNU AGPL v3.0.",
-        libraryLabel: "Unsloth Core",
+        libraryLabel: "JrupertBAC Core",
         libraryLicense: "Apache-2.0",
         libraryDescription: "Dilisensikan di bawah Apache 2.0.",
       },
       dangerZone: "Zona berbahaya",
-      shutDownStudio: "Matikan Unsloth",
+      shutDownStudio: "Matikan JrupertBAC",
       shutDownStudioDescription:
-        "Menghentikan server Unsloth dan mengakhiri sesi Anda.",
+        "Menghentikan server JrupertBAC dan mengakhiri sesi Anda.",
       shutDown: "Matikan",
       update: {
-        title: "Perbarui Unsloth",
+        title: "Perbarui JrupertBAC",
         commandText: "Teks {label}",
         copied: "Disalin",
         copyCommand: "Salin perintah",
         commandCopied: "{label} disalin",
         copyNamedCommand: "Salin {label}",
-        checkingInstall: "Memeriksa cara Unsloth diinstal...",
-        installIntro: "Untuk menginstal atau memperbarui Unsloth:",
+        checkingInstall: "Memeriksa cara JrupertBAC diinstal...",
+        installIntro: "Untuk menginstal atau memperbarui JrupertBAC:",
         localUpdateHeading: "Pembaruan lokal",
         installCommandUnix: "Perintah instalasi macOS/Linux",
         installCommandWindows: "Perintah instalasi Windows",
@@ -4917,11 +4923,11 @@ export const id = {
           "Instalasi dari kode sumber atau paket VCS terdeteksi. Instal ulang dari jalur lokal asli atau URL Git.",
         repoCheckoutFallback:
           "Jika Anda masih memiliki checkout repo, jalankan penginstal lokal dari sana:",
-        restartAfterUpdate: "Mulai ulang Unsloth setelah memperbarui.",
+        restartAfterUpdate: "Mulai ulang JrupertBAC setelah memperbarui.",
         dockerInstallDetected: "Instalasi Docker terdeteksi. Jalankan perintah ini di host, bukan di dalam container.",
-        dockerUpdateInPlace: "Perbarui di tempat, dengan <container> diganti nama atau ID container. Unsloth memulai ulang sendiri, dan pembaruan bertahan sampai container dihapus:",
+        dockerUpdateInPlace: "Perbarui di tempat, dengan <container> diganti nama atau ID container. JrupertBAC memulai ulang sendiri, dan pembaruan bertahan sampai container dihapus:",
         dockerUpdateCommand: "Perintah pembaruan Docker",
-        dockerPullThenRecreate: "Untuk pindah ke image terbaru, tarik image tersebut, lalu hapus container dan jalankan lagi dengan perintah docker run dan volume yang sama. Volume menyimpan data Unsloth:",
+        dockerPullThenRecreate: "Untuk pindah ke image terbaru, tarik image tersebut, lalu hapus container dan jalankan lagi dengan perintah docker run dan volume yang sama. Volume menyimpan data JrupertBAC:",
         dockerPullCommand: "Perintah docker pull",
         desktopReady: "Pembaruan aplikasi desktop",
         desktopReadyDescription:
@@ -4932,14 +4938,14 @@ export const id = {
         desktopAvailableDescription:
           "Perbarui sekarang dan aplikasi desktop akan dimulai ulang setelah selesai.",
         desktopExternalServer:
-          "Terhubung ke server Unsloth di port {port} yang tidak dijalankan oleh aplikasi ini, seperti `unsloth studio` di terminal. Pembaruan akan menghentikan server itu terlebih dahulu.",
+          "Terhubung ke server JrupertBAC di port {port} yang tidak dijalankan oleh aplikasi ini, seperti `unsloth studio` di terminal. Pembaruan akan menghentikan server itu terlebih dahulu.",
         desktopManualInstall:
           "Buka halaman rilis untuk menginstal paket Linux terbaru.",
         desktopCheckFailed: "Tidak dapat memeriksa pembaruan",
         desktopCheckFailedDescription: "Periksa koneksi Anda dan coba lagi.",
         desktopCurrent: "Aplikasi desktop sudah terbaru",
         desktopCurrentDescription:
-          "Unsloth akan terus memeriksa secara otomatis.",
+          "JrupertBAC akan terus memeriksa secara otomatis.",
         checkForUpdates: "Periksa pembaruan",
         checkAgain: "Periksa lagi",
         retryCheck: "Coba lagi",
@@ -4948,7 +4954,7 @@ export const id = {
         stopServerAndUpdate: "Hentikan server dan perbarui",
         openReleasePage: "Buka halaman rilis",
         unknownInstall:
-          "Tidak dapat mendeteksi cara Unsloth diinstal. Untuk instalasi melalui penginstal atau PyPI, gunakan perintah di atas.",
+          "Tidak dapat mendeteksi cara JrupertBAC diinstal. Untuk instalasi melalui penginstal atau PyPI, gunakan perintah di atas.",
         localCheckout:
           "Untuk instalasi dari checkout lokal, jalankan penginstal lokal dari checkout tersebut:",
         docs: "Dokumentasi instalasi:",
@@ -5481,7 +5487,7 @@ export const id = {
       grpoTemperature: "Temperatur",
       grpoBeta: "Koefisien KL (beta)",
       grpoLossType: "Jenis loss",
-      grpoUnslothDefault: "Bawaan Unsloth",
+      grpoUnslothDefault: "Bawaan JrupertBAC",
       grpoUseVllm: "Buat dengan vLLM",
       grpoUseVllmTooltip: "Generasi lebih cepat jika vLLM terpasang. Mati memakai Hugging Face generate.",
       grpoVllmMemory: "Porsi memori GPU untuk vLLM",
@@ -5588,7 +5594,7 @@ export const id = {
         adamwTorch: "AdamW (PyTorch)",
         adamwTorchFused: "AdamW (PyTorch Fused)",
         adamwTorch8bit: "AdamW 8-bit (torchao)",
-        adamw4bitUnsloth: "AdamW 4-bit (Unsloth)",
+        adamw4bitUnsloth: "AdamW 4-bit (JrupertBAC)",
         lion8bit: "Lion 8-bit",
         pagedLion8bit: "Paged Lion 8-bit",
         ademamix8bit: "AdEMAMix 8-bit",
@@ -5728,7 +5734,7 @@ export const id = {
         decisionColumnsMissing:
           "Model keputusan memerlukan kolom state, questions, dan gold (atau answers). Tidak ada: {columns}.",
         decisionOwnerOnly:
-          "Hanya pemilik Unsloth yang dapat melakukan fine-tune model keputusan.",
+          "Hanya pemilik JrupertBAC yang dapat melakukan fine-tune model keputusan.",
         hfDatasetRequired: "Pilih dataset Hugging Face terlebih dahulu.",
         hfDatasetSplitRequired:
           "Pilih atau masukkan split pelatihan terlebih dahulu.",
@@ -5737,7 +5743,7 @@ export const id = {
       },
       startFailed: "Gagal memulai pelatihan",
       startUnconfirmed:
-        "Unsloth tidak dapat mengonfirmasi apakah pelatihan sudah dimulai. Memeriksa status di latar belakang.",
+        "JrupertBAC tidak dapat mengonfirmasi apakah pelatihan sudah dimulai. Memeriksa status di latar belakang.",
       stopFailed: "Gagal menghentikan pelatihan",
       trainingStillActiveTitle: "Pelatihan masih aktif",
       stopBeforeConfig:
@@ -6042,7 +6048,7 @@ export const id = {
     clearSearch: "Hapus pencarian",
     readOnlyClaude:
       "Hanya-baca: ditemukan di ~/.claude/skills. Edit file di sana.",
-    readOnlyBundled: "Hanya-baca: bawaan Unsloth.",
+    readOnlyBundled: "Hanya-baca: bawaan JrupertBAC.",
     readOnlyLinked:
       "Hanya-baca: entri ini adalah tautan. Edit file di lokasi aslinya.",
     characters: "{count} karakter",
@@ -6059,7 +6065,7 @@ export const id = {
     sectionClaudeHint:
       "Ditemukan di ~/.claude/skills. Hanya-baca di sini; edit file di sana.",
     sectionBundled: "Bawaan",
-    sectionBundledHint: "Disertakan dengan Unsloth. Hanya-baca.",
+    sectionBundledHint: "Disertakan dengan JrupertBAC. Hanya-baca.",
     linked: "Tautan",
     agentOnly: "Khusus agen",
     agentOnlyHint: "user-invocable: false. Model dapat memuat skill ini, tetapi skill ini tidak ditawarkan di menu @.",
@@ -6307,8 +6313,8 @@ export const id = {
       mcpNoServers: "Tidak ada server MCP yang aktif. Tambahkan dari MCP di menu + composer.",
       thinking: "Berpikir",
       chatDefault: "Default chat",
-      preferredModel: "Model pilihan",
-      preferredModelHint: "Disarankan di chat baru saat model lain sedang dimuat. Model ini tidak pernah dimuat dengan sendirinya.",
+      preferredModel: "Model",
+      preferredModelHint: "Menjawab di chat asisten ini, dimuat saat chat membutuhkannya.",
       useLoadedModel: "Pakai model yang dimuat",
       suggestModel: "Paling baik dengan {model}",
       suggestModelHint: "Asisten ini lebih cocok dengan {model}. Buka pemilih model untuk beralih.",
@@ -6436,7 +6442,7 @@ export const id = {
       examplesHint: "Contoh percakapan yang menunjukkan gaya bicaranya. Awali setiap contoh dengan <START>.",
       promptSection: "Penggantian prompt",
       systemPrompt: "Instruksi",
-      systemPromptHint: "Menggantikan instruksi roleplay Unsloth untuk karakter ini. Tulis {{original}} untuk mempertahankannya dan menambahkan instruksi lain. Tidak digunakan dalam chat grup.",
+      systemPromptHint: "Menggantikan instruksi roleplay JrupertBAC untuk karakter ini. Tulis {{original}} untuk mempertahankannya dan menambahkan instruksi lain. Tidak digunakan dalam chat grup.",
       postHistory: "Instruksi akhir",
       postHistoryHint: "Dikirim setelah chat, tepat sebelum setiap balasannya.",
       characterNote: "Catatan karakter",
@@ -6463,7 +6469,7 @@ export const id = {
       discard: "Buang",
       keepEditing: "Lanjutkan mengedit",
       macrosHint: "{{char}} dan {{user}} menjadi nama karakter dan nama Anda.",
-      importedNote: "Diimpor dari kartu {spec}. Kolom yang tidak diedit Unsloth tetap disimpan untuk ekspor.",
+      importedNote: "Diimpor dari kartu {spec}. Kolom yang tidak diedit JrupertBAC tetap disimpan untuk ekspor.",
     },
     lorebook: {
       hint: "Fakta yang masuk ke prompt hanya saat kata kuncinya muncul di pesan terbaru.",
@@ -6579,7 +6585,7 @@ export const id = {
       viewPrompt: "Lihat prompt",
       promptTitle: "Apa yang diterima model",
       promptHint: "Yang dikirim sebelum chat untuk balasan berikutnya dari {name}. Di bawah setiap bagian tertulis tempat mengaturnya.",
-      sourceBuiltIn: "Bawaan Unsloth",
+      sourceBuiltIn: "Bawaan JrupertBAC",
       sourceCard: "Kartu karakter",
       sourceChat: "Chat ini",
       lorebookInUse: "Lore yang dipakai",
@@ -6604,13 +6610,8 @@ export const id = {
       section: "Model",
       hint: "Model yang menjawab sebagai karakter ini. Dalam chat grup, setiap karakter bisa memakai modelnya sendiri, jadi satu percakapan bisa mencampur beberapa model.",
       chatDefault: "Model chat",
-      loaded: "Model yang dimuat",
-      connections: "Koneksi",
-      empty: "Tidak ada model chat yang dimuat dan tidak ada koneksi yang aktif. Muat satu dari pemilih model di chat, lalu pilih di sini.",
-      unavailable: "{model} (tidak tersedia)",
-      notAvailable: "{model} belum dimuat atau koneksinya mati, jadi untuk sementara model chat yang menjawab. Model ini tidak pernah dimuat dengan sendirinya.",
       fallbackTitle: "Model {name} tidak tersedia",
-      fallbackBody: "Model chat menjawab sebagai gantinya. Muat {model} atau aktifkan koneksinya untuk memakainya.",
+      fallbackBody: "Model chat menjawab sebagai gantinya. {model} tidak dapat dimuat, atau koneksinya mati.",
       fallbackTip: "Model karakter ini tidak tersedia, jadi model chat yang menjawab.",
     },
     voice: {
@@ -6809,15 +6810,15 @@ export const id = {
       model: "Model",
       modelLoaded: "Model apa pun yang sedang dimuat",
       modelNote:
-        "Jika model ini belum dimuat saat tugas dijalankan, Unsloth akan bertanya terlebih dahulu.",
+        "Jika model ini belum dimuat saat tugas dijalankan, JrupertBAC akan bertanya terlebih dahulu.",
       modelNoteAllowed:
-        "Memuat model ini hanya saat Anda tidak menggunakan Unsloth, lalu mengembalikan model yang sebelumnya Anda gunakan.",
+        "Memuat model ini hanya saat Anda tidak menggunakan JrupertBAC, lalu mengembalikan model yang sebelumnya Anda gunakan.",
       modelMissing: "{model} (tidak ada di perangkat ini)",
       modelIncompatible: "{model} (tidak mendukung keluaran teks)",
       modelAdapter: "{model} adalah adaptor. Pilih model tempat Anda menggabungkan atau mengekspornya.",
       allowLoad: "Beralih otomatis saat saya tidak ada",
       allowLoadHint:
-        "Saat tugas ini jatuh tempo dan Anda belum menggunakan Unsloth selama 5 menit, Unsloth memuat model ini tanpa bertanya, menjalankan tugas, lalu beralih kembali ke model yang sebelumnya Anda gunakan. Jika Anda sedang menggunakan Unsloth atau melatih model pada saat itu, proses dilewati dan model Anda tidak diubah. Jika nonaktif, Unsloth bertanya sebelum memuat.",
+        "Saat tugas ini jatuh tempo dan Anda belum menggunakan JrupertBAC selama 5 menit, JrupertBAC memuat model ini tanpa bertanya, menjalankan tugas, lalu beralih kembali ke model yang sebelumnya Anda gunakan. Jika Anda sedang menggunakan JrupertBAC atau melatih model pada saat itu, proses dilewati dan model Anda tidak diubah. Jika nonaktif, JrupertBAC bertanya sebelum memuat.",
       reasoning: "Upaya berpikir",
       reasoningDefault: "Default",
       reasoningLowest: "Terendah",
@@ -6837,12 +6838,12 @@ export const id = {
       modelLoadFailed:
         "Tidak dapat memuat model tugas. Pastikan model masih diunduh di Hub model.",
       modelBusy:
-        "Dilewati karena Anda sedang menggunakan Unsloth, sehingga model Anda tidak diubah.",
+        "Dilewati karena Anda sedang menggunakan JrupertBAC, sehingga model Anda tidak diubah.",
       connectionUnavailable:
         "Koneksi tugas tidak ada atau dinonaktifkan. Periksa di Koneksi.",
       timeout: "Model terlalu lama menjawab.",
       cancelled: "Proses dihentikan sebelum selesai.",
-      interrupted: "Unsloth ditutup sebelum proses selesai.",
+      interrupted: "JrupertBAC ditutup sebelum proses selesai.",
       empty: "Model mengembalikan jawaban kosong.",
       timeLimit: "Run mencapai batas waktunya.",
       toolsDisabled: "Alat dimatikan di server ini, jadi tugas tidak dapat berjalan.",
@@ -6859,7 +6860,7 @@ export const id = {
       description:
         "“{title}” berjalan di {model}, yang belum dimuat. Menjalankannya akan memuat {model} hingga selesai, lalu mengembalikan model yang sebelumnya Anda gunakan.",
       always:
-        "Jangan tanya lagi. Beralih hanya saat saya tidak menggunakan Unsloth.",
+        "Jangan tanya lagi. Beralih hanya saat saya tidak menggunakan JrupertBAC.",
       notNow: "Jangan sekarang",
       load: "Muat dan jalankan",
     },
@@ -6871,7 +6872,7 @@ export const id = {
       view: "Lihat",
     },
     notificationBody:
-      "Tugas terjadwal Anda telah selesai. Buka Unsloth untuk membaca jawabannya.",
+      "Tugas terjadwal Anda telah selesai. Buka JrupertBAC untuk membaca jawabannya.",
   },
   library: {
     tabs: {
@@ -7033,7 +7034,7 @@ export const id = {
         "Ucapan, musik, dan stem yang Anda buat di halaman Audio muncul di sini.",
       modelsTitle: "Belum ada model hasil fine-tune",
       modelsDescription:
-        "Model yang Anda latih atau ekspor di Unsloth muncul di sini.",
+        "Model yang Anda latih atau ekspor di JrupertBAC muncul di sini.",
       createFolder: "Buat folder",
       generateImage: "Buat gambar",
       generateVideo: "Buat video",
@@ -7539,7 +7540,7 @@ export const id = {
     signInToChange:
       "Masuk sekali dengan kredensial awal untuk mengubah kata sandi.",
     alreadyUpdated: "Kata sandi sudah diperbarui. Gunakan layar masuk.",
-    busy: "Unsloth sedang sibuk. Coba lagi sebentar lagi.",
+    busy: "JrupertBAC sedang sibuk. Coba lagi sebentar lagi.",
     updateFailed: "Pembaruan kata sandi gagal.",
     loadFailed: "Gagal memuat.",
     failed: "Autentikasi gagal.",
@@ -7627,7 +7628,7 @@ export const id = {
   },
   desktopStartup: {
     checking: "Memeriksa...",
-    installPrompt: "Untuk menginstal Unsloth, klik Mulai.",
+    installPrompt: "Untuk menginstal JrupertBAC, klik Mulai.",
     getStarted: "Mulai",
     chatOnly: "Hanya chat: instalasi lebih kecil, tanpa pelatihan",
     installLocation: "Lokasi instalasi:",
@@ -7646,7 +7647,7 @@ export const id = {
       preparingDetail: "Memeriksa apa yang dibutuhkan komputer ini.",
       downloading: "Mengunduh komponen yang diperlukan...",
       downloadingDetail: "Membuat lingkungan lokal Anda.",
-      installing: "Menginstal Unsloth...",
+      installing: "Menginstal JrupertBAC...",
       installingDetail: "Menyiapkan alat AI lokal...",
       finishing: "Menyelesaikan penyiapan...",
       finishingDetail: "Menyiapkan semuanya.",
@@ -7672,7 +7673,7 @@ export const id = {
       upgradeFailed: "Tidak dapat meningkatkan ke instalasi lengkap",
       updateFailed: "Pembaruan gagal",
     },
-    closing: "Menutup Unsloth Desktop...",
+    closing: "Menutup JrupertBAC Desktop...",
     closingDetail: "Mematikan backend.",
     diskFull: "Ruang disk tidak cukup",
     setupFailed: "Penyiapan mengalami masalah",
@@ -7683,7 +7684,7 @@ export const id = {
       packages: "Paket sistem berikut perlu diinstal:",
       allow: "Izinkan",
     },
-    starting: "Memulai Unsloth...",
+    starting: "Memulai JrupertBAC...",
     loadingProjects: "Memuat proyek...",
     loadingModels: "Memuat model...",
     nearlyDone: "Hampir selesai...",
@@ -7701,7 +7702,7 @@ export const id = {
   },
   desktopUpdate: {
     updatingBackend: "Memperbarui backend...",
-    updatingUnslothAndBackend: "Memperbarui Unsloth dan backend...",
+    updatingUnslothAndBackend: "Memperbarui JrupertBAC dan backend...",
     downloadingApp: "Mengunduh pembaruan aplikasi...",
     installing: "Menginstal pembaruan...",
     failed: "Pembaruan gagal",
@@ -7717,7 +7718,7 @@ export const id = {
     banner: {
       dismiss: "Tutup notifikasi pembaruan aplikasi",
       failedTitle: "Pembaruan aplikasi gagal",
-      newVersion: "Versi Unsloth baru",
+      newVersion: "Versi JrupertBAC baru",
       backendRecovered: "Backend pulih. Diagnostik masih tersedia.",
       linuxManual: "Buka halaman rilis GitHub untuk menginstal paket Linux",
       available: "Pembaruan aplikasi baru tersedia",
@@ -7774,9 +7775,9 @@ export const id = {
     newBackend: "Backend runtime baru",
     newUpdate: "Pembaruan runtime baru",
     hideUpdate:
-      "Sembunyikan pembaruan {component} hingga Unsloth dibuka kembali",
+      "Sembunyikan pembaruan {component} hingga JrupertBAC dibuka kembali",
     hideUpdates:
-      "Sembunyikan pembaruan {components} hingga Unsloth dibuka kembali",
+      "Sembunyikan pembaruan {components} hingga JrupertBAC dibuka kembali",
     whatsNew: "Yang baru",
     hideWhatsNew: "Sembunyikan yang baru",
     later: "Nanti",
@@ -7840,7 +7841,7 @@ export const id = {
     },
   },
   onboarding: {
-    dialogTitle: "Siapkan Unsloth",
+    dialogTitle: "Siapkan JrupertBAC",
     close: "Tutup",
     back: "Kembali",
     continue: "Lanjutkan",
@@ -7848,7 +7849,7 @@ export const id = {
     getStarted: "Mulai",
     progress: "Langkah {current} dari {total}",
     welcome: {
-      title: "Selamat datang di Unsloth",
+      title: "Selamat datang di JrupertBAC",
       titleName: "Selamat datang, {name}",
       body: "Jalankan dan latih model terbuka, langsung di komputer Anda.",
     },
@@ -7925,6 +7926,19 @@ export const id = {
     dropFiles: "Letakkan file di sini",
     removeAttachment: "Hapus lampiran",
     removeAudio: "Hapus audio",
+    quotes: {
+      toolbar: "Tindakan teks terpilih",
+      addToChat: "Tambahkan ke chat",
+      commentPlaceholder: "Tambahkan komentar opsional…",
+      remove: "Hapus kutipan",
+      removeAll: "Hapus semua",
+      viewAll: "Lihat semua",
+      more: "Tindakan kutipan lainnya",
+      selectedText: "Teks terpilih:",
+      editComment: "Edit komentar",
+      editQuote: "Edit kutipan {index}",
+      userComment: "Komentar:",
+    },
     toolsAndAttachments: "Alat dan lampiran",
     addConnectors: "Hubungkan aplikasi",
     addSkill: "Skill baru",
@@ -8182,7 +8196,7 @@ export const id = {
     },
     context: {
       aboveFreeMemory:
-        "Jendela konteks melebihi estimasi memori bebas Unsloth ({count} token). Model mungkin masih dapat dimuat, tetapi macOS mungkin harus mengompresi atau melakukan swap pada aplikasi lain dan pembuatan bisa melambat. Turunkan konteks, biarkan di Otomatis, atau atur cache KV ke q8_0.",
+        "Jendela konteks melebihi estimasi memori bebas JrupertBAC ({count} token). Model mungkin masih dapat dimuat, tetapi macOS mungkin harus mengompresi atau melakukan swap pada aplikasi lain dan pembuatan bisa melambat. Turunkan konteks, biarkan di Otomatis, atau atur cache KV ke q8_0.",
       aboveVram:
         "Jendela konteks melebihi estimasi kapasitas VRAM ({count} token). Model mungkin menggunakan RAM sistem.",
     },
@@ -8275,7 +8289,7 @@ export const id = {
       minutes: "{count} menit",
       autoHeal: "Perbaikan Otomatis Panggilan Alat",
       autoHealInfo:
-        "Unsloth otomatis memperbaiki panggilan alat yang rusak agar output inferensi tidak pernah rusak.",
+        "JrupertBAC otomatis memperbaiki panggilan alat yang rusak agar output inferensi tidak pernah rusak.",
       nudge: "Dorong Panggilan Alat",
       nudgeInfo:
         "Jika panggilan alat tidak dapat diperbaiki, minta model sekali lagi agar alat yang dimaksud tetap berjalan. Permintaan API tetap bersifat opsional.",
@@ -8284,11 +8298,11 @@ export const id = {
         "Melewati panggilan alat yang identik dengan panggilan yang sudah berhasil dalam respons ini dan memberi tahu model bahwa itu duplikat. Nonaktifkan agar panggilan berulang dapat dijalankan lagi.",
       confirm: "Konfirmasi panggilan alat",
       confirmInfo:
-        "Saat aktif, setiap panggilan alat Unsloth lokal berhenti sejenak untuk menunggu persetujuan Anda sebelum dijalankan (tingkat \"Minta persetujuan\"). Saat nonaktif, panggilan alat berjalan tanpa bertanya di dalam sandbox (tingkat \"Jalankan otomatis\"); di komputer tanpa sandbox OS yang berfungsi, panggilan Python dan Terminal yang berisiko tetap meminta izin. Alat yang di-host penyedia tidak dibatasi di sini.",
+        "Saat aktif, setiap panggilan alat JrupertBAC lokal berhenti sejenak untuk menunggu persetujuan Anda sebelum dijalankan (tingkat \"Minta persetujuan\"). Saat nonaktif, panggilan alat berjalan tanpa bertanya di dalam sandbox (tingkat \"Jalankan otomatis\"); di komputer tanpa sandbox OS yang berfungsi, panggilan Python dan Terminal yang berisiko tetap meminta izin. Alat yang di-host penyedia tidak dibatasi di sini.",
       overriddenByFullAccess: "Digantikan oleh Akses penuh",
       permissions: "Izin alat",
       permissionsInfo:
-        "Pilih cara Unsloth menyetujui panggilan alat sebelum dijalankan. Akses penuh menonaktifkan konfirmasi dan sandbox kode.",
+        "Pilih cara JrupertBAC menyetujui panggilan alat sebelum dijalankan. Akses penuh menonaktifkan konfirmasi dan sandbox kode.",
       fullAccessNote: "Panggilan alat berjalan tanpa konfirmasi dan tanpa sandbox.",
     },
   },
@@ -8405,7 +8419,7 @@ export const id = {
   },
   notifications: {
     replyFinished: "Balasan selesai",
-    replyFinishedBody: "Balasan Anda di Unsloth sudah siap.",
+    replyFinishedBody: "Balasan Anda di JrupertBAC sudah siap.",
     trainingFinished: "Pelatihan selesai",
     trainingFinishedBody: "{model} telah selesai.",
     trainingFailed: "Pelatihan gagal",
@@ -8522,7 +8536,7 @@ export const id = {
       saveFailed: "Gagal menyimpan anggaran VRAM",
       resetFailed: "Gagal menyetel ulang anggaran VRAM",
       infoShared: "Dibagikan di semua model. Perubahan berlaku pada pemuatan model berikutnya. Default {percent}%.",
-      infoGpu: "Mengatur seberapa banyak memori GPU yang boleh digunakan Unsloth. Setiap engine juga mencadangkan memori untuk menjalankan model, sehingga 100% tidak menjamin model sepenuhnya berada di GPU.",
+      infoGpu: "Mengatur seberapa banyak memori GPU yang boleh digunakan JrupertBAC. Setiap engine juga mencadangkan memori untuk menjalankan model, sehingga 100% tidak menjamin model sepenuhnya berada di GPU.",
       imageNote: "Dibagikan di semua model. Berlaku pada pemuatan berikutnya atau saat Terapkan ulang. Model gambar menyisakan ruang memori tambahan.",
       above: "Di atas default: memori mungkin habis.",
       below: "Di bawah default: mungkin berjalan lebih lambat.",
@@ -8546,7 +8560,7 @@ export const id = {
       loadingClears: "Pemuatan akan menghapus pengaturan tersimpan Anda untuk model ini. Tutup tanpa memuat untuk mempertahankannya.",
       tickRemember: "Untuk menyimpan pengaturan ini untuk lain kali, centang “Ingat untuk model ini”.",
       requested: "Diminta {value}, disesuaikan untuk perangkat atau model ini.",
-      summaryFailed: "Ringkasan pengaturan tautan tidak dapat dimuat. Muat ulang Unsloth dan buka kembali tautan untuk meninjaunya.",
+      summaryFailed: "Ringkasan pengaturan tautan tidak dapat dimuat. Muat ulang JrupertBAC dan buka kembali tautan untuk meninjaunya.",
       variantUnresolved: "Varian GGUF tidak dapat ditentukan. Anda dapat mengedit dan membagikan pengaturan ini secara offline. Buka kembali tautan saat model Hugging Face dapat diakses sebelum memuat. Untuk menyimpan perubahan, salin tautan baru dengan Bagikan terlebih dahulu.",
       importCancelled: "Impor pengaturan jalankan dibatalkan",
       importCancelledDescription: "Editor ditutup sebelum pengaturan diimpor. Buka kembali tautan untuk mencoba lagi.",
@@ -8600,7 +8614,7 @@ export const id = {
       replacedByKeepResident: "Ini akan diganti dengan mmap+mlock: Pertahankan model di memori GPU, di Pengaturan, menentukan cara bobot ditahan.",
       removedByNoRamReserve: "Ini akan dihapus: Jangan cadangkan RAM sistem, di Pengaturan, memilih kebijakan pemuatan. Build Windows yang didukung melewati pemetaan untuk offload GPU penuh; penempatan lain menggunakan jalur mmap default.",
       label: "Mmap/Mlock",
-      hint: "Cara bobot dibaca dari disk (--load-mode). Otomatis adalah default dan membiarkan Unsloth memilih. mmap memetakan file, mlock menahan model di RAM, DirectIO mengalirkannya, dan Tidak ada meminta tanpa mode khusus. Memori Model, di Pengaturan, menggantikan ini saat aktif.",
+      hint: "Cara bobot dibaca dari disk (--load-mode). Otomatis adalah default dan membiarkan JrupertBAC memilih. mmap memetakan file, mlock menahan model di RAM, DirectIO mengalirkannya, dan Tidak ada meminta tanpa mode khusus. Memori Model, di Pengaturan, menggantikan ini saat aktif.",
     },
     chatTemplate: {
       label: "Template Chat",
@@ -8625,14 +8639,14 @@ export const id = {
       tokens: "{tokens} token",
       autoCurrently: "Otomatis, saat ini {tokens} token",
       diffusionNotApplied: "DiffusionGemma tidak menerapkan nilai ini. Model menyesuaikan konteks agar muat di memori dan berjalan dengan {tokens} token.",
-      aboveUnifiedEstimate: "Di atas perkiraan memori kosong Unsloth ({tokens} token). Model mungkin tetap dimuat, tetapi macOS mungkin harus mengompresi atau memindahkan aplikasi lain ke swap dan pembuatan teks bisa melambat.",
+      aboveUnifiedEstimate: "Di atas perkiraan memori kosong JrupertBAC ({tokens} token). Model mungkin tetap dimuat, tetapi macOS mungkin harus mengompresi atau memindahkan aplikasi lain ke swap dan pembuatan teks bisa melambat.",
       exceedsVram: "Melebihi perkiraan kapasitas VRAM ({tokens} token). Model mungkin menggunakan RAM sistem.",
       npuHint: "Konteks yang digunakan NPU untuk memuat model. Otomatis menyesuaikannya dengan RAM yang kosong saat pemuatan, hingga 65.536 token atau batas model.",
       npuExceedsEstimate: "Jendela ini melebihi perkiraan memori kosong saat pemuatan ({tokens} token).",
     },
     gpuMemory: {
       label: "Memori GPU",
-      defaultHint: "Unsloth menyesuaikan model dan konteks dengan GPU Anda.",
+      defaultHint: "JrupertBAC menyesuaikan model dan konteks dengan GPU Anda.",
       manualHint: "atur sendiri Lapisan GPU.",
       gpuLayers: "Lapisan GPU",
       gpuLayersHint: "Lapisan yang disimpan di GPU (--gpu-layers); sisanya berjalan di CPU. Otomatis menyesuaikan pembagian agar muat di VRAM.",
@@ -8641,7 +8655,7 @@ export const id = {
     },
     gpus: {
       label: "GPU",
-      hint: "Unsloth memilih GPU secara otomatis. Mencentangnya di sini membatasi pilihan ke GPU tersebut.",
+      hint: "JrupertBAC memilih GPU secara otomatis. Mencentangnya di sini membatasi pilihan ke GPU tersebut.",
       orderHint: "Urutannya di sini adalah urutan yang diterima model.",
       keepOne: "Biarkan setidaknya satu dipilih.",
       splitPercentHint: "Angka di samping masing-masing adalah porsinya dari setiap lapisan, dalam persen (--tensor-split).",
@@ -8657,16 +8671,16 @@ export const id = {
     },
     diskOffload: {
       experts: "Expert di Disk",
-      expertsHint: "Porsi expert MoE yang dibaca dari disk saat diperlukan alih-alih disimpan di memori. Menghemat memori tetapi sangat memperlambat pembuatan teks. 0% menyimpan semua expert di memori; Otomatis menyerahkannya ke Unsloth.",
+      expertsHint: "Porsi expert MoE yang dibaca dari disk saat diperlukan alih-alih disimpan di memori. Menghemat memori tetapi sangat memperlambat pembuatan teks. 0% menyimpan semua expert di memori; Otomatis menyerahkannya ke JrupertBAC.",
       ple: "PLE di Disk",
-      pleHint: "Porsi tabel embedding per lapisan yang dibaca dari disk alih-alih disimpan di memori. Menghemat memori dengan sedikit pengorbanan kecepatan pembuatan teks. 0% menyimpan semuanya di memori; Otomatis menyerahkannya ke Unsloth.",
+      pleHint: "Porsi tabel embedding per lapisan yang dibaca dari disk alih-alih disimpan di memori. Menghemat memori dengan sedikit pengorbanan kecepatan pembuatan teks. 0% menyimpan semuanya di memori; Otomatis menyerahkannya ke JrupertBAC.",
       label: "Offload Disk",
-      defaultHint: "Unsloth membaca bagian model dari disk hanya jika model tidak akan muat di memori.",
+      defaultHint: "JrupertBAC membaca bagian model dari disk hanya jika model tidak akan muat di memori.",
       manualHint: "atur seberapa banyak setiap bagian tetap di disk.",
     },
     advanced: {
       label: "Pengaturan lanjutan",
-      hint: "Opsi tambahan untuk cara model dimuat. Unsloth sudah memilih pengaturan terbaik untuk perangkat Anda, jadi sebagian besar penyiapan tidak memerlukannya.",
+      hint: "Opsi tambahan untuk cara model dimuat. JrupertBAC sudah memilih pengaturan terbaik untuk perangkat Anda, jadi sebagian besar penyiapan tidak memerlukannya.",
       showAria: "Tampilkan pengaturan lanjutan",
     },
     vision: {
@@ -8686,7 +8700,7 @@ export const id = {
     batch: {
       mlxBatchHint: "Jumlah maksimum token prompt yang dibaca satu langkah prefill di seluruh balasan yang dimulai bersamaan. Biarkan kosong untuk membaca semua balasan yang menunggu sekaligus. Nilai lebih rendah menahan lebih sedikit memori sekaligus; di bawah ukuran micro-batch, balasan dibaca satu per satu.",
       mlxCacheRamHint: "Memori dalam MiB yang disimpan untuk menggunakan ulang prompt sebelumnya, sehingga percakapan yang dilanjutkan tidak dibaca ulang. Biarkan kosong untuk default (15% dari memori yang boleh digunakan GPU); 0 menonaktifkannya. Memori ini diambil dari memori yang dapat digunakan model dan konteksnya.",
-      mlxMicroBatchHint: "Token prompt yang dibaca setiap langkah prefill. Biarkan kosong untuk default (2048). Nilai lebih besar membaca prompt panjang lebih cepat tetapi menggunakan lebih banyak memori; saat expert dibaca dari disk, langkah Unsloth sendiri adalah batas maksimumnya.",
+      mlxMicroBatchHint: "Token prompt yang dibaca setiap langkah prefill. Biarkan kosong untuk default (2048). Nilai lebih besar membaca prompt panjang lebih cepat tetapi menggunakan lebih banyak memori; saat expert dibaca dari disk, langkah JrupertBAC sendiri adalah batas maksimumnya.",
       batchSize: "Ukuran Batch",
       batchSizeAria: "Ukuran batch prompt",
       microBatchSize: "Ukuran Micro-batch",
@@ -8712,7 +8726,7 @@ export const id = {
       label: "Dekode Spekulatif",
       mlxHint: "Pembuatan teks lebih cepat. Otomatis menggunakan drafter pertama yang ada di cache (head MTP atau assistant, lalu DFlash2, DFlash, DSpark, EAGLE-3), menyesuaikan panjang draf dengan mesin ini, dan hanya membuat draf selama itu lebih cepat. Pilih jenis untuk memaksakannya. Setiap drafter juga menyalin teks berulang; Ngram menyalin tanpa drafter. Drafter dibaca dari cache Hugging Face lokal, tidak pernah diunduh.",
       draftTokens: "Token Draf",
-      mlxDraftTokensHint: "Token per draf: hingga kedalaman drafter (3 untuk head MTP), setiap langkah membuat draf tepat sebanyak ini, meskipun dekode biasa lebih cepat (salinan teks berulang menggantikan draf jika hasilnya lebih banyak). Di atas kedalaman itu, atau untuk Ngram, nilai ini menjadi batas atas dan Unsloth mendekode biasa saat pembuatan draf lebih lambat. Biarkan kosong agar Unsloth menyesuaikannya untuk mesin ini.",
+      mlxDraftTokensHint: "Token per draf: hingga kedalaman drafter (3 untuk head MTP), setiap langkah membuat draf tepat sebanyak ini, meskipun dekode biasa lebih cepat (salinan teks berulang menggantikan draf jika hasilnya lebih banyak). Di atas kedalaman itu, atau untuk Ngram, nilai ini menjadi batas atas dan JrupertBAC mendekode biasa saat pembuatan draf lebih lambat. Biarkan kosong agar JrupertBAC menyesuaikannya untuk mesin ini.",
       draftTokensAria: "Token draf dekode spekulatif",
       drafter: "Drafter",
       drafterHint: "Drafter dari cache Hugging Face lokal yang cocok untuk model ini. Otomatis menggunakan head milik model atau drafter pertama di cache yang dinamai untuknya.",
@@ -8799,7 +8813,7 @@ export const id = {
     extraArgs: {
       label: "Argumen Tambahan",
       hint: "Diteruskan langsung ke llama-server setelah pengaturan di atas, sehingga apa pun yang diatur di keduanya diambil dari sini.",
-      quotingHint: "Beri tanda kutip pada nilai yang berisi spasi atau backslash. Tidak ada shell yang dijalankan, jadi $HOME, ; dan | adalah karakter biasa. Flag yang dikelola Unsloth, seperti model dan port, ditolak.",
+      quotingHint: "Beri tanda kutip pada nilai yang berisi spasi atau backslash. Tidak ada shell yang dijalankan, jadi $HOME, ; dan | adalah karakter biasa. Flag yang dikelola JrupertBAC, seperti model dan port, ditolak.",
       aria: "Argumen llama-server tambahan",
       countOne: "1 argumen",
       countOther: "{count} argumen",
@@ -8831,7 +8845,7 @@ export const id = {
         spacesAround: "Hapus spasi di sekitar “{token}”. llama-server membacanya sebagai bagian dari flag.",
         equalsForm: "llama-server tidak membaca “{flag}=value”. Tulis {flag} dan nilainya sebagai dua argumen.",
         setByControl: "{flag} diatur oleh {control} di atas dan tidak dapat diteruskan di sini.",
-        managed: "{flag} dikelola oleh Unsloth dan tidak dapat diteruskan di sini.",
+        managed: "{flag} dikelola oleh JrupertBAC dan tidak dapat diteruskan di sini.",
         requestScoped: "{flag} hanya mengatur default di sini. Sampling untuk percakapan ada di pengaturan chat-nya.",
         requestScopedApi: "{flag} adalah default model ini untuk permintaan API yang tidak menyertakannya. Chat memakai pengaturan chat-nya.",
         strippedGpuSelection: "{flags} akan dihapus: pilihan GPU di atas menentukan penempatan. Atur Memori GPU ke Default untuk meneruskannya sendiri.",
@@ -8931,7 +8945,7 @@ export const id = {
     },
     sections: {
       recommended: "Disarankan",
-      unsloth: "Unsloth",
+      unsloth: "JrupertBAC",
       other: "Model lain",
       npu: "NPU",
       exported: "Diekspor",
@@ -9114,7 +9128,7 @@ export const id = {
       effort: "Upaya",
     },
     toasts: {
-      notAudioModel: "{model} belum menjadi model audio yang dapat dijalankan Unsloth. Halaman Audio mencantumkan keluarga model yang didukung.",
+      notAudioModel: "{model} belum menjadi model audio yang dapat dijalankan JrupertBAC. Halaman Audio mencantumkan keluarga model yang didukung.",
       npuLoadFailed: "Tidak dapat memuat model ini di NPU",
       mlxMacOnly: "Model MLX hanya berjalan di Mac dengan Apple Silicon, sehingga tidak dapat dimuat di komputer ini.",
       alreadyDownloaded: "{model} sudah diunduh",
@@ -9285,9 +9299,9 @@ export const id = {
     },
     folderStatus: {
       permissionMac: "Berikan akses di Pengaturan Sistem > Privasi & Keamanan > File dan Folder, lalu segarkan daftar.",
-      permissionWindows: "Periksa izin keamanan folder, atau izinkan Unsloth di Controlled Folder Access, lalu segarkan daftar.",
+      permissionWindows: "Periksa izin keamanan folder, atau izinkan JrupertBAC di Controlled Folder Access, lalu segarkan daftar.",
       permission: "Periksa izin folder, lalu segarkan daftar.",
-      denied: "Unsloth tidak diizinkan membaca folder ini",
+      denied: "JrupertBAC tidak diizinkan membaca folder ini",
       partial: "Beberapa model di folder ini tidak dapat dibaca",
       missing: "Folder ini sudah tidak ada",
       missingHint: "Folder dipindahkan, diganti namanya, atau berada di drive yang tidak terhubung.",
@@ -9455,9 +9469,9 @@ export const id = {
     workingFolder: {
       title: "Folder kerja",
       description: "Tempat alat kode dan file berjalan untuk setiap obrolan di proyek ini.",
-      managedFolder: "Folder yang dikelola Unsloth",
+      managedFolder: "Folder yang dikelola JrupertBAC",
       chosenHint: "Alat membaca dan menulis file di sini.",
-      managedHint: "Unsloth menyimpan file proyek ini di foldernya sendiri.",
+      managedHint: "JrupertBAC menyimpan file proyek ini di foldernya sendiri.",
       branch: "Cabang {name}",
       copyPath: "Salin jalur folder",
       pathCopied: "Jalur folder disalin",
@@ -9467,7 +9481,7 @@ export const id = {
       change: "Ganti folder",
       choose: "Pilih folder",
       reselect: "Pilih folder lagi untuk mencoba ulang, atau gunakan folder terkelola.",
-      remoteHint: "Memilih folder di sini berfungsi di komputer ini saat akses jarak jauh nonaktif. Jika tidak, gunakan Unsloth Desktop atau folder terkelola.",
+      remoteHint: "Memilih folder di sini berfungsi di komputer ini saat akses jarak jauh nonaktif. Jika tidak, gunakan JrupertBAC Desktop atau folder terkelola.",
       ownerOnly: "Hanya pemilik yang dapat memilih folder kerja lokal.",
       unavailable: "Pemilihan folder tidak tersedia dengan koneksi ini.",
       changeFailed: "Tidak dapat mengganti folder kerja",
@@ -9485,7 +9499,7 @@ export const id = {
       chooseLocal: "Pilih folder lokal",
       description: "Menjaga dokumen yang didukung tetap sinkron agar dapat dicari oleh obrolan. Menautkan tidak memberi akses untuk mengedit file asli.",
       unavailableDesktop: "Pemilihan folder tidak tersedia dengan koneksi ini. Anda tetap dapat mengunggah dokumen.",
-      unavailableWeb: "Buka Unsloth Desktop untuk menambahkan folder sumber. Anda tetap dapat mengunggah dokumen.",
+      unavailableWeb: "Buka JrupertBAC Desktop untuk menambahkan folder sumber. Anda tetap dapat mengunggah dokumen.",
     },
     sources: {
       title: "Sumber",

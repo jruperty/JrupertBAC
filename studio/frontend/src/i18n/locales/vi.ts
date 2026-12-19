@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright 2026-present the Unsloth AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
+// Copyright 2026-present the JrupertBAC AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
 
 import type { DeepPartialMessageTree } from "../types";
 import type { en } from "./en.ts";
@@ -73,7 +73,7 @@ export const vi = {
     materialLiquid3d: "Liquid Glass 3D",
     materialMacos: "Kính hệ thống macOS",
     materialMacosNote: "Dùng chất liệu cửa sổ trong mờ của macOS nên màn hình nền sẽ hiện qua.",
-    materialNativeFailed: "Phiên bản Unsloth Desktop này không thể dùng chất liệu macOS. Hãy cập nhật ứng dụng để bật.",
+    materialNativeFailed: "Phiên bản JrupertBAC Desktop này không thể dùng chất liệu macOS. Hãy cập nhật ứng dụng để bật.",
     glassTheme: "Giao diện kính",
     materialStyle: "Kiểu",
     materialMenus: "Menu kính",
@@ -86,18 +86,18 @@ export const vi = {
     lensShrink: "Thu nhỏ",
   },
   linkMenu: {
-    openInBrowser: "Mở trong trình duyệt Unsloth",
+    openInBrowser: "Mở trong trình duyệt JrupertBAC",
     openExternal: "Mở trong trình duyệt bên ngoài",
     copyLink: "Sao chép liên kết",
     saveLinkAs: "Lưu liên kết thành…",
-    alwaysInBrowser: "Luôn mở liên kết trong trình duyệt Unsloth",
+    alwaysInBrowser: "Luôn mở liên kết trong trình duyệt JrupertBAC",
     linkCopied: "Đã sao chép liên kết",
     copyFailed: "Không thể sao chép.",
     saveFailed: "Không thể lưu tệp.",
     openFile: "Mở tệp",
     openDefaultApp: "Mở bằng ứng dụng mặc định",
     openWith: "Mở bằng",
-    unslothBrowser: "Trình duyệt Unsloth",
+    unslothBrowser: "Trình duyệt JrupertBAC",
     newChat: "Cuộc trò chuyện mới",
     browserTab: "Thẻ trình duyệt mới",
     saveAs: "Lưu thành…",
@@ -189,22 +189,22 @@ export const vi = {
       siteInvalid: "Nhập một trang web như example.com hoặc *.example.com.",
     },
     agent: {
-      working: "Unsloth đang duyệt web trong thẻ này",
-      waiting: "Unsloth cần bạn trả lời trong trình duyệt cho {chat}",
+      working: "JrupertBAC đang duyệt web trong thẻ này",
+      waiting: "JrupertBAC cần bạn trả lời trong trình duyệt cho {chat}",
       otherChat: "một cuộc trò chuyện khác",
       show: "Hiển thị",
       stop: "Dừng",
       allow: "Cho phép",
       deny: "Từ chối",
       ask: {
-        open: "Cho phép Unsloth mở {host}?",
-        signIn: "Cho phép Unsloth đăng nhập trên {host}?",
-        submit: "Cho phép Unsloth gửi biểu mẫu này trên {host}?",
-        click: "Cho phép Unsloth nhấp vào “{name}” trên {host}?",
-        history: "Cho phép Unsloth đọc lịch sử duyệt web của bạn?",
-        script: "Cho phép Unsloth chạy tập lệnh này trên {host}?",
+        open: "Cho phép JrupertBAC mở {host}?",
+        signIn: "Cho phép JrupertBAC đăng nhập trên {host}?",
+        submit: "Cho phép JrupertBAC gửi biểu mẫu này trên {host}?",
+        click: "Cho phép JrupertBAC nhấp vào “{name}” trên {host}?",
+        history: "Cho phép JrupertBAC đọc lịch sử duyệt web của bạn?",
+        script: "Cho phép JrupertBAC chạy tập lệnh này trên {host}?",
         pointer:
-          "Cho phép Unsloth nhấp vào các phần không có nhãn của {host}, chẳng hạn như canvas?",
+          "Cho phép JrupertBAC nhấp vào các phần không có nhãn của {host}, chẳng hạn như canvas?",
       },
       step: {
         open: "Đang mở {detail}",
@@ -309,7 +309,7 @@ export const vi = {
     openLinksSettingDescription:
       "Nơi mở liên kết trong cuộc trò chuyện: trình duyệt mặc định của bạn hoặc một thẻ trong trình duyệt bên cạnh cuộc trò chuyện. Liên kết đến địa chỉ cục bộ luôn mở trong trình duyệt mặc định của bạn.",
     linkDestinationDefault: "Trình duyệt mặc định",
-    linkDestinationPanel: "Trình duyệt Unsloth",
+    linkDestinationPanel: "Trình duyệt JrupertBAC",
     openFilesSetting: "Mở tệp trong trình duyệt",
     openFilesSettingDescription:
       "Tài liệu bạn đính kèm, như PDF, tệp Office, HTML và văn bản, sẽ mở trong một thẻ trình duyệt bên cạnh cuộc trò chuyện thay vì cửa sổ xem trước.",
@@ -370,7 +370,7 @@ export const vi = {
     importBookmarksDoneMany: "Đã nhập {count} dấu trang.",
     importBookmarksNone: "Tệp đó không có dấu trang mới nào.",
     importBookmarksPartial:
-      "Đã nhập {count}, nhưng {leftOut} dấu trang khác không vừa: Unsloth lưu tối đa {max} dấu trang.",
+      "Đã nhập {count}, nhưng {leftOut} dấu trang khác không vừa: JrupertBAC lưu tối đa {max} dấu trang.",
     importBookmarksFailed:
       "Không thể đọc tệp đó. Hãy chọn một tệp HTML dấu trang được xuất từ trình duyệt.",
     downloadsTitle: "Tải xuống",
@@ -419,7 +419,7 @@ export const vi = {
     importHistoryDoneOne: "Đã nhập {count} lượt truy cập.",
     importHistoryDoneMany: "Đã nhập {count} lượt truy cập.",
     importHistoryNone: "Không có lượt truy cập mới trong tệp đó.",
-    importHistoryPartial: "Đã nhập {count}, nhưng {leftOut} lượt truy cập cũ hơn bị bỏ qua: chúng vượt quá khoảng thời gian hoặc số lượt truy cập mà Unsloth lưu giữ.",
+    importHistoryPartial: "Đã nhập {count}, nhưng {leftOut} lượt truy cập cũ hơn bị bỏ qua: chúng vượt quá khoảng thời gian hoặc số lượt truy cập mà JrupertBAC lưu giữ.",
     importHistoryFailed: "Không đọc được tệp đó. Hãy chọn tệp History.json được xuất từ Safari hoặc Google Takeout.",
     downloadSiteAllow: "Luôn cho phép",
     downloadSiteAllowAll: "Cho phép cả chương trình",
@@ -467,7 +467,7 @@ export const vi = {
     annotationScreenshotsNever: "Không bao giờ đính kèm",
     clearDataSetting: "Xóa dữ liệu duyệt web",
     clearDataSettingDescription:
-      "Xóa lịch sử duyệt web, lịch sử tải xuống và các trang được lưu trong bộ nhớ đệm. Trang chỉ giữ cookie và dữ liệu trang web cho đến khi Unsloth được tải lại.",
+      "Xóa lịch sử duyệt web, lịch sử tải xuống và các trang được lưu trong bộ nhớ đệm. Trang chỉ giữ cookie và dữ liệu trang web cho đến khi JrupertBAC được tải lại.",
     manage: "Quản lý",
     fullView: {
       enter: "Vào chế độ toàn màn hình",
@@ -562,7 +562,7 @@ export const vi = {
       openFailed: "Không thể mở {name}.",
       wrap: "Ngắt dòng",
       reactNeedsNode:
-        "Bản xem trước React cần Node.js 20.19 trở lên. Hãy cài đặt nếu còn thiếu, rồi chạy lại trình thiết lập Unsloth.",
+        "Bản xem trước React cần Node.js 20.19 trở lên. Hãy cài đặt nếu còn thiếu, rồi chạy lại trình thiết lập JrupertBAC.",
       reactFailed:
         "Không thể chuẩn bị bản xem trước này. Hãy chạy lại để thử lại.",
     },
@@ -672,7 +672,7 @@ export const vi = {
         "{host} yêu cầu khách truy cập chứng minh họ là người thật, điều mà chế độ xem trong ứng dụng không thể làm ở đây. Hãy mở trang trong trình duyệt của bạn.",
       botCheckDescriptionWeb:
         "{host} yêu cầu khách truy cập chứng minh họ là người thật, điều mà chế độ xem trong ứng dụng không thể làm ở đây. Hãy mở trang trong trình duyệt của bạn hoặc trong {app}, nơi có thể mở trang này.",
-      desktopApp: "Unsloth Desktop",
+      desktopApp: "JrupertBAC Desktop",
       resubmit:
         "Trang này được tạo từ một biểu mẫu. Tải lại trang sẽ gửi lại biểu mẫu, có thể lặp lại thao tác mà biểu mẫu đã thực hiện.",
       upload:
@@ -695,7 +695,7 @@ export const vi = {
       blockedLocal:
         "Không thể mở địa chỉ cục bộ này ở đây. Hãy nhập địa chỉ vào thanh địa chỉ để mở.",
       studioAddress:
-        "Đây là địa chỉ của chính Unsloth, nên không thể mở trong bảng trình duyệt.",
+        "Đây là địa chỉ của chính JrupertBAC, nên không thể mở trong bảng trình duyệt.",
       clearDataSettingDescription:
         "Xóa lịch sử duyệt web, lịch sử tải xuống, các trang trong bộ nhớ đệm, cùng cookie và dữ liệu trang web mà các trang lưu giữ, khiến bạn bị đăng xuất khỏi các trang web.",
       clearDataDescription:
@@ -730,15 +730,15 @@ export const vi = {
       anyApp: "Sử dụng máy tính",
       anyAppDescription: "Cho phép mô hình nhìn thấy màn hình và điều khiển <b>chuột và bàn phím</b>. Các cuộc trò chuyện sẽ xin phép trước khi bắt đầu, trước khi dùng một ứng dụng mới và trước mọi thao tác rủi ro. Ảnh chụp màn hình được gửi đến mô hình bạn đang trò chuyện.",
       browser: "Trình duyệt",
-      desktopOnlyDescription: "Sử dụng máy tính chạy trong ứng dụng Unsloth trên máy tính. Mở phần cài đặt này ở đó để bật.",
-      browserDescription: "Cho phép mô hình mở trang trong bảng trình duyệt của Unsloth, đọc trang, rồi nhấp và nhập thay bạn.",
+      desktopOnlyDescription: "Sử dụng máy tính chạy trong ứng dụng JrupertBAC trên máy tính. Mở phần cài đặt này ở đó để bật.",
+      browserDescription: "Cho phép mô hình mở trang trong bảng trình duyệt của JrupertBAC, đọc trang, rồi nhấp và nhập thay bạn.",
       screen: "Xem màn hình",
       screenDescription: "macOS yêu cầu quyền này trong \"Screen & System Audio Recording\".",
       input: "Dùng chuột và bàn phím",
       inputDescription: "macOS yêu cầu quyền này trong \"Trợ năng\".",
       allowed: "Đã cho phép",
       allow: "Cho phép",
-      restartNote: "Sau khi cho phép cả hai trong Cài đặt hệ thống, hãy khởi động lại Unsloth.",
+      restartNote: "Sau khi cho phép cả hai trong Cài đặt hệ thống, hãy khởi động lại JrupertBAC.",
       coordinates: "Cách mô hình trỏ",
       coordinatesDescription: "Tự động chọn theo họ mô hình. Hãy đổi nếu cú nhấp rơi sai vị trí.",
       coordinatesAuto: "Tự động",
@@ -767,7 +767,7 @@ export const vi = {
     },
   },
   managedEngines: {
-    strataFullInstall: "Strata yêu cầu cài đặt đầy đủ Unsloth.",
+    strataFullInstall: "Strata yêu cầu cài đặt đầy đủ JrupertBAC.",
     useLlamaCpp: "Dùng llama.cpp",
     gpu: "GPU",
     gpuHelp: "Chọn GPU sẽ sử dụng.",
@@ -811,7 +811,7 @@ export const vi = {
     strataParallelHelp: "Số yêu cầu Strata trả lời cùng lúc. Tự động sẽ chọn theo GPU. Một số mô hình chỉ trả lời từng yêu cầu một.",
     default: "Mặc định",
     installRequired: "cần cài đặt",
-    ownerRequired: "Hãy nhờ chủ sở hữu Unsloth cài đặt công cụ chạy này.",
+    ownerRequired: "Hãy nhờ chủ sở hữu JrupertBAC cài đặt công cụ chạy này.",
     cancelInstall: "Hủy cài đặt",
     installed: "Đã cài đặt {version}",
     repair: "Sửa chữa",
@@ -825,9 +825,9 @@ export const vi = {
     confirm: "Cài đặt {engine} {version}? Có thể cần tải xuống vài GB.",
     confirmSized: "Cài đặt {engine} {version}? Cần tải xuống khoảng {size}.",
     wslSetup:
-      "Trên Windows, {engine} chạy trong một môi trường WSL2 riêng do Unsloth thiết lập. Bạn sẽ thấy một yêu cầu cấp quyền quản trị viên và có thể cần khởi động lại.",
+      "Trên Windows, {engine} chạy trong một môi trường WSL2 riêng do JrupertBAC thiết lập. Bạn sẽ thấy một yêu cầu cấp quyền quản trị viên và có thể cần khởi động lại.",
     wslReady:
-      "Trên Windows, {engine} chạy bên trong môi trường WSL2 riêng của Unsloth.",
+      "Trên Windows, {engine} chạy bên trong môi trường WSL2 riêng của JrupertBAC.",
     wslRestart:
       "Hãy khởi động lại Windows để hoàn tất việc bật WSL2, rồi nhấp lại vào Cài đặt.",
     background: "Cài đặt ở chế độ nền.",
@@ -851,11 +851,11 @@ export const vi = {
     copied: "Đã sao chép lệnh",
     copyFailed: "Không thể sao chép lệnh",
     copiedRunIt:
-      "Đã sao chép lệnh. Hãy chạy lệnh trong terminal trên máy tính đang chạy Unsloth, rồi chuyển sang mức Cao.",
+      "Đã sao chép lệnh. Hãy chạy lệnh trong terminal trên máy tính đang chạy JrupertBAC, rồi chuyển sang mức Cao.",
     ownerOnly:
-      "Chỉ chủ sở hữu mới có thể cài đặt, từ máy tính đang chạy Unsloth.",
+      "Chỉ chủ sở hữu mới có thể cài đặt, từ máy tính đang chạy JrupertBAC.",
     running:
-      "Đang thiết lập. Hãy chấp thuận yêu cầu nhập mật khẩu hoặc cấp quyền quản trị viên trên máy tính đang chạy Unsloth…",
+      "Đang thiết lập. Hãy chấp thuận yêu cầu nhập mật khẩu hoặc cấp quyền quản trị viên trên máy tính đang chạy JrupertBAC…",
     succeeded: "Sandbox của hệ điều hành đã sẵn sàng. Sandbox mức Cao đã bật.",
     stillUnavailable:
       "Đã thiết lập xong, nhưng sandbox của hệ điều hành vẫn không vượt qua bước kiểm tra.",
@@ -1061,7 +1061,7 @@ export const vi = {
     hideFromSidebar: "Ẩn khỏi thanh bên",
     christmasTitle: "Chúc mừng mùa lễ",
     winterTitle: "Tuyết rơi rồi",
-    christmasDescription: "Unsloth đã được trang trí cho mùa lễ.",
+    christmasDescription: "JrupertBAC đã được trang trí cho mùa lễ.",
     winterDescription: "Một giao diện mùa đông yên bình cho những tháng lạnh.",
     globeHint: "Nhấp vào quả cầu tuyết để lắc",
     chooseTheme: "Chọn chủ đề mùa lễ",
@@ -1123,7 +1123,7 @@ export const vi = {
   picker: {
     unifiedTightFit: "Sát giới hạn",
     unifiedTightFitHint:
-      "Có thể được nạp với ngữ cảnh ngắn hơn hoặc chạy chậm hơn trên máy Mac này.",
+      "Có thể được nạp với ngữ cảnh ngắn hơn hoặc chạy chậm hơn trên máy tính này.",
     residentToRun: "để chạy",
     residentToRunHint: "Bộ nhớ GPU mà bước kiểm tra tải yêu cầu khi chạy",
     onDevice: "Trên thiết bị",
@@ -1203,7 +1203,7 @@ export const vi = {
       troubleshooting: "Khắc phục sự cố",
       systemStatus: "Trạng thái hệ thống",
       sendFeedback: "Gửi phản hồi",
-      about: "Giới thiệu về Unsloth",
+      about: "Giới thiệu về JrupertBAC",
     },
     find: {
       label: "Tìm trong trang",
@@ -1224,7 +1224,7 @@ export const vi = {
     alpha: "ALPHA",
     beta: "BETA",
     brand: "unsloth",
-    product: "Unsloth",
+    product: "JrupertBAC",
     accountMenu: "Menu tài khoản của {name}",
     updateAvailable: "Có bản cập nhật",
     resize: {
@@ -1233,7 +1233,7 @@ export const vi = {
       drag: "Kéo để đổi kích thước",
     },
     aria: {
-      home: "Trang chủ Unsloth",
+      home: "Trang chủ JrupertBAC",
       closeSidebar: "Đóng thanh bên",
       openSidebar: "Mở thanh bên",
       resizeSidebar: "Đổi kích thước hoặc thu gọn thanh bên",
@@ -1606,7 +1606,7 @@ export const vi = {
       signInNameSave: "Lưu tên",
       title: "Tài khoản",
       description:
-        "Tạo tài khoản Unsloth riêng tư. Người dùng mới đăng nhập bằng mã thiết lập dùng một lần và tự chọn mật khẩu.",
+        "Tạo tài khoản JrupertBAC riêng tư. Người dùng mới đăng nhập bằng mã thiết lập dùng một lần và tự chọn mật khẩu.",
       username: "Tên người dùng",
       create: "Tạo tài khoản",
       createDescription: "Chia sẻ mã thiết lập để họ có thể tự chọn mật khẩu.",
@@ -1666,7 +1666,7 @@ export const vi = {
     title: "Cài đặt",
     dialog: {
       title: "Cài đặt",
-      description: "Quản lý tùy chọn Unsloth của bạn.",
+      description: "Quản lý tùy chọn JrupertBAC của bạn.",
       closeAriaLabel: "Đóng cài đặt",
       searchPlaceholder: "Tìm kiếm cài đặt…",
       searchNoResults: "Không tìm thấy cài đặt nào.",
@@ -1789,7 +1789,7 @@ export const vi = {
       showGeneratedMediaDescription:
         "Hình ảnh, video và âm thanh từ các trang Hình ảnh, Video và Âm thanh.",
       showFineTunesDescription:
-        "Các mô hình bạn đã huấn luyện hoặc xuất trong Unsloth.",
+        "Các mô hình bạn đã huấn luyện hoặc xuất trong JrupertBAC.",
       deletingSection: "Xóa",
       confirmDelete: "Xác nhận trước khi xóa",
       confirmDeleteDescription:
@@ -1815,14 +1815,14 @@ export const vi = {
       storageError: "Không thể đọc dung lượng lưu trữ của Thư viện.",
       locationsSection: "Tệp trên ổ đĩa",
       locationsDescription:
-        "Nơi Unsloth lưu từng loại tệp. Thư mục trong Thư viện chỉ là nhãn bên trong Unsloth, không phải thư mục trên ổ đĩa. Các mô hình tinh chỉnh và bản xuất được giữ nguyên vị trí, vì quá trình huấn luyện và các cuộc trò chuyện tham chiếu đến chúng theo đường dẫn.",
+        "Nơi JrupertBAC lưu từng loại tệp. Thư mục trong Thư viện chỉ là nhãn bên trong JrupertBAC, không phải thư mục trên ổ đĩa. Các mô hình tinh chỉnh và bản xuất được giữ nguyên vị trí, vì quá trình huấn luyện và các cuộc trò chuyện tham chiếu đến chúng theo đường dẫn.",
       locationUploads: "Tệp tải lên Thư viện",
       locationExports: "Bản xuất",
       revealFailed: "Không thể mở trình quản lý tệp",
       locationReset: "Đặt lại",
       locationMoveTitle: "Di chuyển {name} sang thư mục mới",
       locationMoveDescription:
-        "Chọn bất kỳ thư mục nào. Nếu thư mục đó đã có tệp, Unsloth sẽ tạo thư mục riêng bên trong. Mọi thứ hiện có ở đây cũng sẽ được di chuyển.",
+        "Chọn bất kỳ thư mục nào. Nếu thư mục đó đã có tệp, JrupertBAC sẽ tạo thư mục riêng bên trong. Mọi thứ hiện có ở đây cũng sẽ được di chuyển.",
       locationMoveAction: "Di chuyển đến đây",
       locationMoving: "Đang di chuyển {name}…",
       locationMoved: "Đã di chuyển {name}",
@@ -1855,10 +1855,10 @@ export const vi = {
     importExport: {
       title: "Nhập và xuất",
       description:
-        "Nhập cuộc trò chuyện và dự án từ ứng dụng khác vào Unsloth, rồi xuất nội dung của bạn để sử dụng ở bất cứ đâu.",
+        "Nhập cuộc trò chuyện và dự án từ ứng dụng khác vào JrupertBAC, rồi xuất nội dung của bạn để sử dụng ở bất cứ đâu.",
       syncSection: "Đồng bộ tự động",
       keepInSync: "Đồng bộ nội dung đã nhập",
-      syncOn: "Kiểm tra các ứng dụng nguồn mỗi {minutes} phút và khi Unsloth khởi động.",
+      syncOn: "Kiểm tra các ứng dụng nguồn mỗi {minutes} phút và khi JrupertBAC khởi động.",
       syncPaused: "Đã tạm dừng đồng bộ. Nội dung bạn chọn vẫn được lưu.",
       syncSaveFailed: "Không thể thay đổi cài đặt đồng bộ tự động.",
       contentToSync: "Nội dung cần đồng bộ",
@@ -1878,7 +1878,7 @@ export const vi = {
       chatCountOne: "1 cuộc trò chuyện",
       nothingFound: "Không tìm thấy cuộc trò chuyện nào từ {source}.",
       saveSelection: "Lưu",
-      unslothRow: "Một bản cài đặt Unsloth khác",
+      unslothRow: "Một bản cài đặt JrupertBAC khác",
       otherApps: "Ứng dụng khác",
       selectTitle: "Chọn các mục cần nhập",
       selectDescription:
@@ -1886,24 +1886,24 @@ export const vi = {
       toolsSetup: "Công cụ và thiết lập",
       mcpServersShort: "Máy chủ MCP",
       instructions: "Hướng dẫn",
-      instructionsDetail: "Thêm {path} vào bộ nhớ của Unsloth",
-      instructionsAlready: "Đã có trong bộ nhớ của Unsloth",
+      instructionsDetail: "Thêm {path} vào bộ nhớ của JrupertBAC",
+      instructionsAlready: "Đã có trong bộ nhớ của JrupertBAC",
       instructionsInfo:
-        "Hướng dẫn được thêm vào bộ nhớ của bạn trong Cài đặt > Cá nhân hóa. Unsloth đọc hướng dẫn trong mọi cuộc trò chuyện. Bạn có thể sửa hoặc xóa hướng dẫn tại đó.",
+        "Hướng dẫn được thêm vào bộ nhớ của bạn trong Cài đặt > Cá nhân hóa. JrupertBAC đọc hướng dẫn trong mọi cuộc trò chuyện. Bạn có thể sửa hoặc xóa hướng dẫn tại đó.",
       mcpServers: "Máy chủ MCP ({count})",
       mcpServersInfo:
-        "Các máy chủ được thêm ở trạng thái tắt vào danh sách máy chủ MCP của Unsloth. Máy chủ nào được bật thì mới chạy.",
+        "Các máy chủ được thêm ở trạng thái tắt vào danh sách máy chủ MCP của JrupertBAC. Máy chủ nào được bật thì mới chạy.",
       mcpAlready: "Đã thêm",
       projects: "Dự án ({count})",
       projectsDetail: "Dùng các thư mục dự án hiện có",
       projectsInfo:
-        "Mỗi thư mục dùng cho một cuộc trò chuyện sẽ trở thành một dự án trong Unsloth. Các dự án bỏ chọn cũng sẽ không được đồng bộ tự động.",
+        "Mỗi thư mục dùng cho một cuộc trò chuyện sẽ trở thành một dự án trong JrupertBAC. Các dự án bỏ chọn cũng sẽ không được đồng bộ tự động.",
       chatSessions: "Phiên trò chuyện ({count})",
       chatSessionsDetail: "Cuộc trò chuyện trong các dự án đã chọn",
       chatSessionsRecents: "Cuộc trò chuyện gần đây được thêm vào mục “Gần đây”",
       chatSessionsInfo:
         "Bao gồm tin nhắn, lệnh gọi công cụ và kết quả, cùng hình ảnh đã dán. Khi nhập lại, chỉ nội dung mới được thêm vào.",
-      importToUnsloth: "Nhập vào Unsloth",
+      importToUnsloth: "Nhập vào JrupertBAC",
       setupImported: "Đã nhập thiết lập từ {source}.",
       addedInstructions: "Đã thêm hướng dẫn vào bộ nhớ.",
       addedMcpServer: "Đã thêm 1 máy chủ MCP ở trạng thái tắt.",
@@ -1933,7 +1933,7 @@ export const vi = {
         "Chọn dự án, cuộc trò chuyện đã lưu trữ, khoảng thời gian và định dạng.",
       exportTitle: "Chọn các mục cần xuất",
       exportDescription:
-        "Chọn nội dung cần đưa vào bản tải xuống. Dữ liệu trong Unsloth sẽ không thay đổi.",
+        "Chọn nội dung cần đưa vào bản tải xuống. Dữ liệu trong JrupertBAC sẽ không thay đổi.",
       exportProjectsDetail: "Dự án và cuộc trò chuyện ngoài dự án",
       exportArchived: "Cuộc trò chuyện đã lưu trữ ({count})",
       exportArchivedDetail: "Bao gồm những cuộc trò chuyện bạn đã lưu trữ",
@@ -2049,7 +2049,7 @@ export const vi = {
         },
         logOut: {
           label: "Đăng xuất",
-          description: "Đăng xuất khỏi Unsloth",
+          description: "Đăng xuất khỏi JrupertBAC",
         },
         approveToolRequest: {
           label: "Phê duyệt yêu cầu",
@@ -2282,14 +2282,14 @@ export const vi = {
       osIsolation: "Sandbox hệ điều hành ({backend})",
       softwareSafeguards: "Biện pháp bảo vệ bằng phần mềm",
       noReason:
-        "Chưa có sandbox hệ điều hành nào hoạt động ở đây, nên Unsloth sẽ kiểm tra từng lệnh gọi thay thế.",
+        "Chưa có sandbox hệ điều hành nào hoạt động ở đây, nên JrupertBAC sẽ kiểm tra từng lệnh gọi thay thế.",
       runsInCmd:
         "Chạy trong cmd.exe, vì Git Bash không thể khởi động trong sandbox của Windows.",
       loadError: "Không thể tải trạng thái sandbox",
       saveError: "Không thể lưu cài đặt sandbox",
       prepareError: "Không thể chuẩn bị máy tính này",
       unsupported:
-        "Máy chủ Unsloth này chưa báo cáo trạng thái sandbox. Hãy cập nhật Unsloth để quản lý tại đây.",
+        "Máy chủ JrupertBAC này chưa báo cáo trạng thái sandbox. Hãy cập nhật JrupertBAC để quản lý tại đây.",
       windowsSection: "Sandbox của Windows (bản xem trước)",
       windowsDescription:
         "Sandbox MXC của Microsoft. Sandbox này dùng container tích hợp sẵn trong Windows, hoặc một phương án dự phòng trên các phiên bản Windows không có container đó.",
@@ -2303,11 +2303,11 @@ export const vi = {
       optInNotNeeded:
         "Không cần thiết trên máy tính này, vì container tích hợp sẵn hoạt động.",
       disclosure:
-        "Phương án dự phòng cần một bước quản trị viên một lần, Chuẩn bị máy tính này, và phải lặp lại sau mỗi lần khởi động lại. Khi một công cụ chạy, Unsloth cấp cho nó quyền truy cập tạm thời vào các thư mục cần thiết. MXC vẫn là bản xem trước, không phải là ranh giới bảo mật.",
+        "Phương án dự phòng cần một bước quản trị viên một lần, Chuẩn bị máy tính này, và phải lặp lại sau mỗi lần khởi động lại. Khi một công cụ chạy, JrupertBAC cấp cho nó quyền truy cập tạm thời vào các thư mục cần thiết. MXC vẫn là bản xem trước, không phải là ranh giới bảo mật.",
       lockedDacl: "Được đặt bởi UNSLOTH_MXC_ALLOW_DACL_FALLBACK",
       grantsLabel: "Khởi động công cụ nhanh hơn",
       grantsDescription:
-        "Giữ quyền truy cập chỉ đọc vào các thư mục runtime của chính Unsloth giữa các lệnh gọi. Khi tắt, mỗi lệnh gọi sẽ khởi động chậm hơn vài giây.",
+        "Giữ quyền truy cập chỉ đọc vào các thư mục runtime của chính JrupertBAC giữa các lệnh gọi. Khi tắt, mỗi lệnh gọi sẽ khởi động chậm hơn vài giây.",
       lockedGrants: "Được đặt bởi UNSLOTH_MXC_PERSISTENT_READ_GRANTS",
       memoryLabel: "Giới hạn bộ nhớ",
       memoryDescription:
@@ -2330,7 +2330,7 @@ export const vi = {
       prepDeclined: "Yêu cầu cấp quyền quản trị viên đã bị từ chối.",
       prepFailed: "Chuẩn bị không thành công.",
       setupLabel: "Sandbox hệ điều hành",
-      setupCommandHint: "Chạy lệnh này trên máy tính đang chạy Unsloth:",
+      setupCommandHint: "Chạy lệnh này trên máy tính đang chạy JrupertBAC:",
       macosBuiltIn: "macOS có sẵn sandbox tích hợp, nên không cần cài đặt gì.",
       setupKeywords:
         "cài đặt thiết lập install setup bubblewrap bwrap seatbelt mxc sudo pkexec apparmor uac",
@@ -2361,13 +2361,13 @@ export const vi = {
       levelHigh: "Cao",
       levelLow: "Thấp",
       levelHighShort: "Thêm lớp cô lập hệ điều hành cho Python và Terminal",
-      editorMcpWarning: "{name} MCP chạy mã với quyền của ứng dụng bên ngoài sandbox của Unsloth, ngay cả khi chọn mức sandbox Cao. Mã này có thể truy cập các tệp bên ngoài dự án của bạn.",
+      editorMcpWarning: "{name} MCP chạy mã với quyền của ứng dụng bên ngoài sandbox của JrupertBAC, ngay cả khi chọn mức sandbox Cao. Mã này có thể truy cập các tệp bên ngoài dự án của bạn.",
       levelLowShort: "Chỉ phần mềm. Mã rủi ro sẽ hỏi trước",
       levelFullAccessNote:
         "Toàn quyền truy cập sẽ tắt sandbox. Cài đặt này sẽ áp dụng lại khi bạn chọn mức khác.",
       learnMore: "Tìm hiểu thêm",
       managedNote:
-        "Chủ sở hữu máy chủ Unsloth này thiết lập sandbox hệ điều hành.",
+        "Chủ sở hữu máy chủ JrupertBAC này thiết lập sandbox hệ điều hành.",
       trustedFoldersTitle: "Thư mục tin cậy",
       trustedFoldersLabel: "Chạy không cần hỏi",
       trustedFoldersDescription: "Python và Terminal có thể đọc và chạy tệp trong các thư mục này mà không cần xin phê duyệt, chỉ trong các cuộc trò chuyện của riêng bạn. Ghi vào các thư mục này vẫn cần hỏi. Mỗi dòng một thư mục.",
@@ -2379,7 +2379,7 @@ export const vi = {
       trustedFoldersInvalidPathError: "Không thể thêm các thư mục có đường dẫn chứa ký tự xuống dòng hoặc khoảng trắng ở đầu hoặc cuối.",
     },
     debugging: {
-      description: "Đọc nhật ký Unsloth mà không cần rời khỏi ứng dụng.",
+      description: "Đọc nhật ký JrupertBAC mà không cần rời khỏi ứng dụng.",
       logSection: "Tệp nhật ký",
       source: "Tệp nhật ký",
       sourceHint:
@@ -2429,9 +2429,9 @@ export const vi = {
       openLogsFolderFailed: "Không thể mở thư mục nhật ký.",
       exportFailed: "Không thể tải xuống nhật ký.",
       exportTooOld:
-        "Backend Unsloth đang chạy quá cũ để xuất nhật ký. Hãy cập nhật backend đó và khởi động lại.",
+        "Backend JrupertBAC đang chạy quá cũ để xuất nhật ký. Hãy cập nhật backend đó và khởi động lại.",
       exportForbidden:
-        "Tải xuống tất cả nhật ký cần một phiên Unsloth đã đăng nhập. Khóa API là không đủ.",
+        "Tải xuống tất cả nhật ký cần một phiên JrupertBAC đã đăng nhập. Khóa API là không đủ.",
       keywords:
         "gỡ lỗi nhật ký lỗi sự cố treo khắc phục chẩn đoán thất bại debug debugging log logs error errors crash traceback stack trace troubleshoot diagnostics failed",
     },
@@ -2442,15 +2442,15 @@ export const vi = {
       dictation: {
         audioUploadTitle: "Đọc chính tả bằng bản ghi âm",
         audioUploadDescription:
-          "Trình duyệt của bạn yêu cầu kết nối bảo mật (HTTPS) để ghi âm trực tiếp trong Unsloth. Trên kết nối HTTP này, hãy dùng ứng dụng ghi âm trên điện thoại hoặc chọn một bản ghi âm đã lưu. Máy chủ Unsloth của bạn sẽ chép lời âm thanh và thêm văn bản vào tin nhắn của bạn.",
+          "Trình duyệt của bạn yêu cầu kết nối bảo mật (HTTPS) để ghi âm trực tiếp trong JrupertBAC. Trên kết nối HTTP này, hãy dùng ứng dụng ghi âm trên điện thoại hoặc chọn một bản ghi âm đã lưu. Máy chủ JrupertBAC của bạn sẽ chép lời âm thanh và thêm văn bản vào tin nhắn của bạn.",
         audioUploadChooseFile: "Chọn bản ghi âm",
         audioUploadRecord: "Ghi âm",
         audioUploadIphoneHint:
           "Trên iPhone, hãy lưu bản ghi âm từ Ghi âm hoặc một ứng dụng ghi âm khác, rồi chọn bản ghi đó tại đây.",
         audioUploadServerModelNote:
-          "Bản ghi âm này dùng mô hình cục bộ hiển thị ở trên trên máy chủ Unsloth, ngay cả khi đọc chính tả thông thường dùng công cụ khác.",
+          "Bản ghi âm này dùng mô hình cục bộ hiển thị ở trên trên máy chủ JrupertBAC, ngay cả khi đọc chính tả thông thường dùng công cụ khác.",
         audioUploadAutomatic: "Tự động",
-        audioUploadModelReady: "Đã sẵn sàng trên máy chủ Unsloth này",
+        audioUploadModelReady: "Đã sẵn sàng trên máy chủ JrupertBAC này",
         audioUploadRetryTitle: "Không thể chép lời {file}",
         audioUploadRetry: "Thử chép lời lại",
         audioUploadChooseModel:
@@ -2554,7 +2554,7 @@ export const vi = {
           "Cho phép truy cập micrô để hiển thị tên thiết bị",
         allowMicrophone: "Cho phép micrô",
         micAccessBlocked:
-          "Quyền truy cập micrô đã bị chặn. Hãy cho phép truy cập micrô cho trang Unsloth này, rồi thử lại.",
+          "Quyền truy cập micrô đã bị chặn. Hãy cho phép truy cập micrô cho trang JrupertBAC này, rồi thử lại.",
         micAccessBlockedDesktop:
           "Quyền truy cập micrô đã bị chặn. Hãy thử lại và chọn Cho phép, hoặc bật micrô trong cài đặt quyền riêng tư của hệ thống.",
         micAccessUnsupported:
@@ -2630,7 +2630,7 @@ export const vi = {
         engineStudioDescription:
           "Đọc bằng mô hình đã nạp trong Âm thanh › Chuyển văn bản thành giọng nói",
         engineSystem: "Giọng nói hệ thống",
-        engineStudio: "Mô hình Unsloth",
+        engineStudio: "Mô hình JrupertBAC",
         engineCustom: "Endpoint tùy chỉnh",
         engineCustomDescription:
           "Một máy chủ TTS tương thích OpenAI trong các kết nối của bạn (ví dụ: Kokoro)",
@@ -2671,7 +2671,7 @@ export const vi = {
     },
     general: {
       title: "Chung",
-      description: "Tùy chọn chung cho Unsloth.",
+      description: "Tùy chọn chung cho JrupertBAC.",
       account: "Tài khoản",
       huggingFaceToken: "Token Hugging Face",
       huggingFaceTokenDescription:
@@ -2682,7 +2682,7 @@ export const vi = {
       checkingToken: "Đang kiểm tra token...",
       tokenValidated: "Token đã được xác thực",
       password: "Mật khẩu",
-      passwordDescription: "Thay đổi mật khẩu cho tài khoản Unsloth này.",
+      passwordDescription: "Thay đổi mật khẩu cho tài khoản JrupertBAC này.",
       passwordDialog: {
         trigger: "Đổi mật khẩu",
         title: "Đổi mật khẩu",
@@ -2691,7 +2691,7 @@ export const vi = {
         setTrigger: "Đặt mật khẩu từ xa",
         setTitle: "Đặt mật khẩu từ xa",
         setDescription:
-          "Chọn mật khẩu mà các trình duyệt từ xa dùng để đăng nhập với tên unsloth (ít nhất {minLength} ký tự). Ứng dụng Unsloth Desktop vẫn tự động đăng nhập.",
+          "Chọn mật khẩu mà các trình duyệt từ xa dùng để đăng nhập với tên unsloth (ít nhất {minLength} ký tự). Ứng dụng JrupertBAC Desktop vẫn tự động đăng nhập.",
         setSubmit: "Đặt mật khẩu",
         setting: "Đang đặt...",
         setDone: "Đã đặt mật khẩu.",
@@ -2714,7 +2714,7 @@ export const vi = {
       mlWarmup: {
         sectionTitle: "Hiệu suất khởi động",
         description: "Chuẩn bị trước các tính năng đã chọn để sử dụng lần đầu nhanh hơn. Mặc định tất cả đều tắt. Khi bật, các tùy chọn có thể tải các thư viện phụ thuộc dùng chung và tăng mức sử dụng RAM khi không hoạt động.",
-        restartRequired: "Thay đổi có hiệu lực sau khi khởi động lại Unsloth.",
+        restartRequired: "Thay đổi có hiệu lực sau khi khởi động lại JrupertBAC.",
         hardwareLabel: "Phát hiện phần cứng",
         hardwareDescription: "Phát hiện GPU và chuẩn bị PyTorch.",
         textLabel: "Mô hình văn bản",
@@ -2803,27 +2803,33 @@ export const vi = {
           "bộ nhớ đệm ngữ cảnh hoán đổi tiếp tục hình ảnh kv cache context swap resume image video",
         apiOnly: "Chỉ gỡ các mô hình được nạp bởi API",
         apiOnlyDescription:
-          "Việc gỡ khi không hoạt động sẽ giữ lại trong bộ nhớ mô hình bạn đã nạp từ Unsloth, và chỉ giải phóng các mô hình do yêu cầu API nạp.",
+          "Việc gỡ khi không hoạt động sẽ giữ lại trong bộ nhớ mô hình bạn đã nạp từ JrupertBAC, và chỉ giải phóng các mô hình do yêu cầu API nạp.",
       },
       modelAliases: {
         sectionTitle: "Bí danh mô hình (OpenAI API)",
         description:
           "Tên ngắn mà các ứng dụng khách API có thể dùng thay cho tên đầy đủ của mô hình.",
-        namePlaceholder: "fast-chat",
+        namePlaceholder: "Bí danh, vd. qwen",
         nameAriaLabel: "Tên bí danh",
         modelAriaLabel: "Mô hình mà bí danh trỏ tới",
-        modelPlaceholder: "unsloth/Qwen3-4B-GGUF:Q4_K_M",
+        modelPlaceholder: "Chọn một mô hình hoặc dán ID",
         removeAriaLabel: "Xóa bí danh",
+        loadingModels: "Đang tải mô hình…",
+        noModels: "Chưa có mô hình nào được tải xuống",
+        loadedModels: "Đã tải lên",
         add: "Thêm bí danh",
         loadError: "Không thể tải bí danh mô hình.",
         saveError: "Không thể lưu bí danh mô hình.",
         contextLength: "Độ dài ngữ cảnh",
+        contextLengthHint: "Số token mô hình có thể giữ. Tự động dùng cài đặt chạy bạn đã lưu cho mô hình này nếu có; nếu không, JrupertBAC chỉnh ngữ cảnh vừa bộ nhớ của bạn.",
         kvCacheType: "Loại bộ nhớ đệm KV",
+        kvCacheTypeHint: "Độ chính xác khi lưu bộ đệm attention. q8_0 hoặc q4_0 chứa được nhiều ngữ cảnh hơn trong bộ nhớ, đổi lại giảm nhẹ chất lượng. Tự động dùng cài đặt bạn đã lưu cho mô hình này nếu có; nếu không, JrupertBAC chọn giá trị mặc định.",
         speculativeDecoding: "Giải mã suy đoán",
-        savedSetting: "Cài đặt đã lưu",
+        speculativeDecodingHint: "Soạn trước token để tăng tốc tạo văn bản. Tự động dùng cài đặt bạn đã lưu cho mô hình này nếu có; nếu không, JrupertBAC chọn giá trị mặc định.",
+        savedSetting: "Tự động",
         loadSettings: "Cài đặt nạp",
-        loadSettingsHint:
-          "Chỉ dành cho mô hình GGUF. Các trường để trống dùng cài đặt đã lưu của mô hình.",
+        fillFromSaved: "Điền từ cài đặt đã lưu",
+        fillFromSavedLabel: "Sao chép ngữ cảnh, bộ đệm KV và giải mã suy đoán",
       },
       previewSharing: {
         sectionTitle: "Chia sẻ bản xem trước",
@@ -2881,7 +2887,7 @@ export const vi = {
         fahrenheit: "Nhiệt độ theo độ F",
         fahrenheitDescription: "Hiển thị nhiệt độ CPU và GPU bằng °F thay vì °C.",
         time: "Thời gian",
-        timeDescription: "Định dạng đồng hồ và múi giờ cho mọi thời gian hiển thị trong Unsloth.",
+        timeDescription: "Định dạng đồng hồ và múi giờ cho mọi thời gian hiển thị trong JrupertBAC.",
         timeZoneSystem: "Mặc định hệ thống",
         timeZoneSearch: "Tìm múi giờ",
         timeZoneNoResults: "Không có múi giờ phù hợp",
@@ -2905,17 +2911,17 @@ export const vi = {
       },
       startup: {
         sectionTitle: "Khởi động",
-        launchAtLogin: "Chạy Unsloth khi đăng nhập",
+        launchAtLogin: "Chạy JrupertBAC khi đăng nhập",
         launchAtLoginDescription:
-          "Khởi động Unsloth ở chế độ nền khi bạn đăng nhập. Ứng dụng ở trên thanh menu hoặc khay hệ thống cho đến khi bạn mở.",
+          "Khởi động JrupertBAC ở chế độ nền khi bạn đăng nhập. Ứng dụng ở trên thanh menu hoặc khay hệ thống cho đến khi bạn mở.",
         closeToTray: "Thu nhỏ vào khay hệ thống khi đóng",
         closeToTrayDescription:
-          "Giữ Unsloth và máy chủ của nó chạy ở chế độ nền khi bạn đóng cửa sổ chính.",
+          "Giữ JrupertBAC và máy chủ của nó chạy ở chế độ nền khi bạn đóng cửa sổ chính.",
         closeToTraySaveError:
           "Không thể cập nhật cài đặt thu nhỏ vào khay hệ thống khi đóng.",
         menuBarIcon: "Hiển thị trên thanh menu",
         menuBarIconDescription:
-          "Hiển thị biểu tượng Unsloth trên thanh menu của macOS. Khi bị ẩn, Unsloth sẽ ở trong Dock, kể cả khi khởi động lúc đăng nhập.",
+          "Hiển thị biểu tượng JrupertBAC trên thanh menu của macOS. Khi bị ẩn, JrupertBAC sẽ ở trong Dock, kể cả khi khởi động lúc đăng nhập.",
         menuBarIconSaveError:
           "Không thể cập nhật cài đặt biểu tượng trên thanh menu.",
         loadError: "Không thể tải cài đặt khởi chạy khi đăng nhập.",
@@ -2935,7 +2941,7 @@ export const vi = {
         sectionTitle: "Nguồn điện",
         keepAwake: "Giữ máy tính luôn thức",
         keepAwakeDescription:
-          "Ngăn máy tính tự chuyển sang chế độ ngủ khi Unsloth đang chạy. Màn hình vẫn có thể tắt.",
+          "Ngăn máy tính tự chuyển sang chế độ ngủ khi JrupertBAC đang chạy. Màn hình vẫn có thể tắt.",
         keepAwakeKeywords: "ngủ tạm ngưng chờ ngủ đông nguồn sleep caffeinate",
         loadError: "Không thể tải cài đặt giữ máy tính luôn thức.",
         saveError: "Không thể cập nhật cài đặt giữ máy tính luôn thức.",
@@ -2945,10 +2951,10 @@ export const vi = {
         sourceDescription:
           "Nơi Trung tâm mô hình tìm kiếm và tải xuống. Chọn ModelScope nếu Hugging Face bị chặn hoặc chậm trên mạng của bạn.",
         sourceFallback:
-          "Không thể khởi động ModelScope, nên đang dùng Hugging Face. Hãy kiểm tra nhật ký Unsloth.",
+          "Không thể khởi động ModelScope, nên đang dùng Hugging Face. Hãy kiểm tra nhật ký JrupertBAC.",
         autoSourceTitle: "Nguồn mô hình đã chuyển sang ModelScope",
         autoSourceDescription:
-          "Hugging Face thường chậm hoặc bị chặn ở khu vực của bạn, nên Unsloth hiện tải mô hình từ ModelScope.",
+          "Hugging Face thường chậm hoặc bị chặn ở khu vực của bạn, nên JrupertBAC hiện tải mô hình từ ModelScope.",
         autoSourceAction: "Mở cài đặt Nguồn mô hình",
         sectionTitle: "Trung tâm mô hình",
         endpoint: "Endpoint Hugging Face",
@@ -3073,7 +3079,7 @@ export const vi = {
         menuSubtitle: "Hỗ trợ tìm kiếm tệp",
         device: "Thiết bị nhúng",
         deviceDescription:
-          "Nơi mô hình nhúng chạy, áp dụng cho mọi mô hình. GPU lập chỉ mục bộ tài liệu lớn nhanh hơn nhưng giữ một phần VRAM cho đến khi Unsloth khởi động lại.",
+          "Nơi mô hình nhúng chạy, áp dụng cho mọi mô hình. GPU lập chỉ mục bộ tài liệu lớn nhanh hơn nhưng giữ một phần VRAM cho đến khi JrupertBAC khởi động lại.",
         deviceAuto: "Tự động",
         deviceCpu: "CPU",
         deviceGpu: "GPU",
@@ -3136,19 +3142,19 @@ export const vi = {
         action: "Đặt lại tùy chọn",
         confirmTitle: "Đặt lại tất cả tùy chọn cục bộ?",
         confirmDescription:
-          "Xóa các tùy chọn chỉ lưu cục bộ và tải lại Unsloth. Cuộc trò chuyện, quyền truy cập API và các cài đặt lưu trong cơ sở dữ liệu được giữ nguyên.",
+          "Xóa các tùy chọn chỉ lưu cục bộ và tải lại JrupertBAC. Cuộc trò chuyện, quyền truy cập API và các cài đặt lưu trong cơ sở dữ liệu được giữ nguyên.",
         confirmAction: "Đặt lại và tải lại",
       },
     },
     profile: {
       title: "Tài khoản",
-      description: "Cách hồ sơ của bạn hiển thị trong Unsloth.",
+      description: "Cách hồ sơ của bạn hiển thị trong JrupertBAC.",
       changePicture: "Thay đổi ảnh hồ sơ",
       uploadPhoto: "Tải ảnh lên",
       removePhoto: "Xóa",
       pictureOptions: "Tùy chọn ảnh hồ sơ",
       displayName: "Tên hiển thị",
-      nickname: "Unsloth nên gọi bạn là gì?",
+      nickname: "JrupertBAC nên gọi bạn là gì?",
       nicknamePlaceholder: "Biệt danh",
       nicknameSaved: "Đã lưu tên ưa thích",
       avatarShape: "Hình dạng ảnh đại diện",
@@ -3179,12 +3185,12 @@ export const vi = {
       stats: {
         title: "Thống kê của bạn",
         subtitle:
-          "Mọi số liệu bên dưới đều được tính từ lịch sử của chính bạn. Không có gì được thu thập hay gửi đến Unsloth.",
+          "Mọi số liệu bên dưới đều được tính từ lịch sử của chính bạn. Không có gì được thu thập hay gửi đến JrupertBAC.",
         retry: "Thử lại",
         exportCsv: "Xuất CSV",
         exportError: "Không thể xuất mức sử dụng token của bạn",
         privacyNote:
-          "Thống kê được tính từ lịch sử trò chuyện, mức sử dụng API và huấn luyện cục bộ do bản cài đặt Unsloth của bạn lưu giữ. Lời nhắc, phản hồi và khóa API không bao giờ được lưu cho mục đích thống kê. Không có gì được gửi đến Unsloth hay bất kỳ bên thứ ba nào.",
+          "Thống kê được tính từ lịch sử trò chuyện, mức sử dụng API và huấn luyện cục bộ do bản cài đặt JrupertBAC của bạn lưu giữ. Lời nhắc, phản hồi và khóa API không bao giờ được lưu cho mục đích thống kê. Không có gì được gửi đến JrupertBAC hay bất kỳ bên thứ ba nào.",
         emptyChats:
           "Chưa có hoạt động trò chuyện hoặc sử dụng API nào. Hãy bắt đầu một cuộc trò chuyện hoặc gửi một yêu cầu API cục bộ đã xác thực, thống kê của bạn sẽ hiển thị tại đây.",
         lifetimeTokens: "Tổng số token từ trước đến nay",
@@ -3216,7 +3222,7 @@ export const vi = {
         tokensIn: "Token đã gửi",
         tokensOut: "Token đã tạo",
         totalTokens: "Tổng số token",
-        studioChatTokens: "Token trò chuyện Unsloth",
+        studioChatTokens: "Token trò chuyện JrupertBAC",
         apiTokens: "Token API",
         cachedTokens: "Token đã lưu đệm",
         cachedValue: "{tokens} ({percent}% đầu vào)",
@@ -3251,7 +3257,7 @@ export const vi = {
         description: "Hiển thị dòng mùa lễ trong thanh bên mùa này.",
       },
       title: "Giao diện",
-      description: "Giao diện của Unsloth trên thiết bị này.",
+      description: "Giao diện của JrupertBAC trên thiết bị này.",
       themeFile: {
         title: "Tệp chủ đề",
         importLabel: "Nhập chủ đề",
@@ -3279,7 +3285,7 @@ export const vi = {
         undone: "Đã khôi phục giao diện trước đó",
         undoneWithoutBackground: "Đã khôi phục giao diện trước đó, nhưng không thể khôi phục ảnh nền.",
         fileTooLarge: "Tệp này quá lớn để là một chủ đề.",
-        fileInvalid: "Tệp này không phải là chủ đề Unsloth hợp lệ.",
+        fileInvalid: "Tệp này không phải là chủ đề JrupertBAC hợp lệ.",
         copyCode: "Sao chép hoặc xuất chủ đề tùy chỉnh",
         copyAction: "Sao chép",
         copyNeedsFile: "Phông chữ và ảnh nền chỉ có thể đưa vào tệp đã xuất.",
@@ -3287,10 +3293,10 @@ export const vi = {
         copied: "Đã sao chép chủ đề. Dán vào Nhập chủ đề để khôi phục.",
         copyFailed: "Không thể sao chép chủ đề.",
         importCode: "Nhập chủ đề",
-        pasteDescription: "Dán chủ đề đã sao chép từ Unsloth hoặc chọn tệp chủ đề.",
+        pasteDescription: "Dán chủ đề đã sao chép từ JrupertBAC hoặc chọn tệp chủ đề.",
         pastePlaceholder: "unsloth-theme-v1:{...}",
         pasteContinue: "Tiếp tục",
-        codeInvalid: "Đây không phải là chủ đề được sao chép từ Unsloth.",
+        codeInvalid: "Đây không phải là chủ đề được sao chép từ JrupertBAC.",
         change: {
           palette: "Chủ đề màu",
           colors: "Màu sắc và độ tương phản",
@@ -3303,7 +3309,7 @@ export const vi = {
           background: "Ảnh nền",
         },
         warning: {
-          newerVersion: "Được tạo bằng phiên bản Unsloth mới hơn. Các cài đặt mà phiên bản này không hiểu đã bị bỏ qua.",
+          newerVersion: "Được tạo bằng phiên bản JrupertBAC mới hơn. Các cài đặt mà phiên bản này không hiểu đã bị bỏ qua.",
           unknownPalette: "Chủ đề màu “{palette}” không xác định, sẽ dùng chủ đề Tiêu chuẩn thay thế.",
           unknown: "Đã bỏ qua cài đặt không xác định: {path}",
           invalid: "Đã thay thế giá trị không hợp lệ: {path}",
@@ -3315,26 +3321,26 @@ export const vi = {
         sectionTitle: "Kết xuất",
         label: "Kết xuất bằng GPU",
         description:
-          "Vẽ Unsloth bằng card đồ họa của bạn. Tự động chỉ dùng GPU ở những nơi đã biết là hoạt động tốt. Thay đổi có hiệu lực sau khi Unsloth khởi động lại.",
+          "Vẽ JrupertBAC bằng card đồ họa của bạn. Tự động chỉ dùng GPU ở những nơi đã biết là hoạt động tốt. Thay đổi có hiệu lực sau khi JrupertBAC khởi động lại.",
         auto: "Tự động",
         on: "Bật",
         off: "Tắt",
         oldWebkitWarning:
-          "WebKitGTK {version} trên Wayland: kết xuất bằng GPU có thể gây sập khi khởi chạy trên NVIDIA với tỷ lệ phóng to lẻ (lỗi WebKit 280210). Nếu xảy ra, Unsloth sẽ tự chuyển về kết xuất bằng CPU. Trên WebKitGTK 2.50.4, tùy chọn này không cho thấy tốc độ cải thiện đo được (8 fps ở cả hai chế độ), nên không khuyến nghị chọn Bật ở đây.",
+          "WebKitGTK {version} trên Wayland: kết xuất bằng GPU có thể gây sập khi khởi chạy trên NVIDIA với tỷ lệ phóng to lẻ (lỗi WebKit 280210). Nếu xảy ra, JrupertBAC sẽ tự chuyển về kết xuất bằng CPU. Trên WebKitGTK 2.50.4, tùy chọn này không cho thấy tốc độ cải thiện đo được (8 fps ở cả hai chế độ), nên không khuyến nghị chọn Bật ở đây.",
         oldDriverWarning:
-          "Trình điều khiển NVIDIA {version} trên X11: Unsloth giữ tắt kết xuất bằng GPU cho đến khi trình điều khiển là bản 590 trở lên. Các trình điều khiển cũ hơn rò rỉ một bộ mô tả tệp mỗi khung hình và cửa sổ sẽ ngừng vẽ trong vài phút.",
+          "Trình điều khiển NVIDIA {version} trên X11: JrupertBAC giữ tắt kết xuất bằng GPU cho đến khi trình điều khiển là bản 590 trở lên. Các trình điều khiển cũ hơn rò rỉ một bộ mô tả tệp mỗi khung hình và cửa sổ sẽ ngừng vẽ trong vài phút.",
         fallbackNote:
-          "Kết xuất bằng GPU đã gây sập khi khởi chạy trên hệ thống này, nên Unsloth đang dùng kết xuất bằng CPU.",
+          "Kết xuất bằng GPU đã gây sập khi khởi chạy trên hệ thống này, nên JrupertBAC đang dùng kết xuất bằng CPU.",
         tryAgain: "Thử lại GPU",
         envOverride:
           "Được đặt bởi biến môi trường {name}. Cài đặt này không có tác dụng cho đến khi biến đó được xóa.",
         macNote:
           "macOS luôn kết xuất bằng GPU. WebKit không có tùy chọn được hỗ trợ để tắt tính năng này.",
-        restartPending: "Khởi động lại Unsloth để áp dụng.",
+        restartPending: "Khởi động lại JrupertBAC để áp dụng.",
         restartNow: "Khởi động lại ngay",
         loadError: "Không thể tải cài đặt kết xuất bằng GPU.",
         saveError: "Không thể lưu cài đặt kết xuất bằng GPU.",
-        restartError: "Không thể khởi động lại Unsloth.",
+        restartError: "Không thể khởi động lại JrupertBAC.",
       },
       theme: {
         title: "Phong cách hiển thị",
@@ -3347,7 +3353,7 @@ export const vi = {
       palette: {
         label: "Chủ đề",
         description:
-          "Màu sắc dùng trong toàn bộ Unsloth, ở chế độ sáng và tối.",
+          "Màu sắc dùng trong toàn bộ JrupertBAC, ở chế độ sáng và tối.",
         standard: "Tiêu chuẩn",
         moreThemes: "Thêm chủ đề",
         christmas: "Chúc mừng mùa lễ",
@@ -3442,7 +3448,7 @@ export const vi = {
         },
         uiFontSize: {
           label: "Cỡ chữ giao diện",
-          description: "Điều chỉnh cỡ chữ cơ sở dùng cho giao diện Unsloth.",
+          description: "Điều chỉnh cỡ chữ cơ sở dùng cho giao diện JrupertBAC.",
         },
         codeFontSize: {
           label: "Cỡ chữ mã",
@@ -3475,7 +3481,7 @@ export const vi = {
       language: {
         title: "Ngôn ngữ",
         label: "Ngôn ngữ hiển thị",
-        description: "Ngôn ngữ mà Unsloth sử dụng.",
+        description: "Ngôn ngữ mà JrupertBAC sử dụng.",
         autoDetect: "Tự động phát hiện",
         search: "Tìm ngôn ngữ",
         noResults: "Không có ngôn ngữ phù hợp",
@@ -3508,7 +3514,7 @@ export const vi = {
     resources: {
       title: "Hệ thống và công cụ chạy",
       description:
-        "Theo dõi phần cứng và dung lượng lưu trữ của máy chủ Unsloth này.",
+        "Theo dõi phần cứng và dung lượng lưu trữ của máy chủ JrupertBAC này.",
       liveUpdates: "Cập nhật trực tiếp",
       floatingWindow: "Cửa sổ nổi",
       monitorPage: "Trang Giám sát",
@@ -3520,7 +3526,7 @@ export const vi = {
       monitorWindowUnit: "phút",
       showFloatingWindow: "Hiển thị cửa sổ nổi",
       showFloatingWindowDescription:
-        "Luôn hiển thị mức sử dụng CPU, RAM và GPU trên màn hình, phía trên Unsloth.",
+        "Luôn hiển thị mức sử dụng CPU, RAM và GPU trên màn hình, phía trên JrupertBAC.",
       liveMonitor: {
         title: "Giám sát trực tiếp",
         apiTitle: "Giám sát API",
@@ -3535,15 +3541,15 @@ export const vi = {
         refreshRate: "Tần suất làm mới",
         refreshRateDescription: "Tần suất màn hình nổi đọc mức dùng bộ nhớ và GPU khi đang mở.",
         refreshEvery: "Mỗi {seconds} giây",
-        unsloth: "Unsloth",
+        unsloth: "JrupertBAC",
         otherApps: "Ứng dụng khác",
         otherInUse: "Đang dùng khác",
         freeLabel: "Trống",
-        unslothApp: "Ứng dụng Unsloth",
-        unslothShare: "Hiện phần của Unsloth",
-        unslothShareDescription: "Chia bộ nhớ thành phần Unsloth dùng, phần các ứng dụng khác dùng và phần còn trống.",
+        unslothApp: "Ứng dụng JrupertBAC",
+        unslothShare: "Hiện phần của JrupertBAC",
+        unslothShareDescription: "Chia bộ nhớ thành phần JrupertBAC dùng, phần các ứng dụng khác dùng và phần còn trống.",
         modelBreakdown: "Chia theo mô hình",
-        modelBreakdownDescription: "Chia phần của Unsloth trên thanh bộ nhớ thành từng mô hình đã tải và phần còn lại của ứng dụng.",
+        modelBreakdownDescription: "Chia phần của JrupertBAC trên thanh bộ nhớ thành từng mô hình đã tải và phần còn lại của ứng dụng.",
         autoOpen: "Tự động mở trình giám sát nổi",
         autoOpenDescription: "Mở một bảng nhỏ khi có lưu lượng API.",
         cpu: "CPU",
@@ -3648,7 +3654,7 @@ export const vi = {
           description: "Dùng bản dựng llama-server của riêng bạn.",
           hint: "Chọn thư mục llama.cpp chứa llama-server, hoặc một bản dựng có llama-server nằm trong build/bin. Môi trường chạy tùy chỉnh được dùng cho trò chuyện GGUF, embedding và các mô hình giọng nói được hỗ trợ. Biến môi trường vẫn được ưu tiên.",
           automatic: "Tự động (đi kèm)",
-          bundled: "Dùng môi trường chạy llama.cpp do Unsloth cài đặt.",
+          bundled: "Dùng môi trường chạy llama.cpp do JrupertBAC cài đặt.",
           active:
             "llama-server tùy chỉnh của bạn sẽ được dùng ở lần nạp mô hình tiếp theo.",
           environmentManaged: "Được quản lý bởi biến môi trường {variable}.",
@@ -3675,7 +3681,7 @@ export const vi = {
           notInstalled:
             "Không tìm thấy bản cài đặt llama.cpp được quản lý, nên không có backend nào để chuyển.",
           localLink:
-            "llama.cpp là một thư mục cục bộ do bạn tự liên kết, nên Unsloth sẽ không thay thế nó.",
+            "llama.cpp là một thư mục cục bộ do bạn tự liên kết, nên JrupertBAC sẽ không thay thế nó.",
           sourceBuild:
             "Bản llama.cpp này được dựng từ mã nguồn, nên không thể chuyển backend của nó từ đây.",
           customPath:
@@ -3711,12 +3717,12 @@ export const vi = {
         multiModelDescriptionAlways:
           "Nạp một mô hình không bao giờ gỡ mô hình khác. Mô hình không đủ chỗ sẽ không được nạp. Tính năng tự động gỡ khi nhàn rỗi và việc huấn luyện vẫn giải phóng bộ nhớ.",
         multiModelHint:
-          "Áp dụng cho mô hình trò chuyện, giọng nói, hình ảnh và video. Mỗi mô hình trò chuyện đã nạp trả lời các yêu cầu chỉ định nó. Với nhiều GPU, Unsloth cố gắng đặt mô hình mới lên GPU chưa có mô hình nào khác dùng. “Khi đủ chỗ” chừa lại khoảng 1 GB. Mô hình được nạp cạnh các mô hình khác sẽ nhận phần bộ nhớ còn trống, nên có thể bắt đầu với ngữ cảnh ngắn hơn. “Khi đủ chỗ” và “Luôn luôn” không bao giờ gỡ mô hình trên GPU khác.",
+          "Áp dụng cho mô hình trò chuyện, giọng nói, hình ảnh và video. Mỗi mô hình trò chuyện đã nạp trả lời các yêu cầu chỉ định nó. Với nhiều GPU, JrupertBAC cố gắng đặt mô hình mới lên GPU chưa có mô hình nào khác dùng. “Khi đủ chỗ” chừa lại khoảng 1 GB. Mô hình được nạp cạnh các mô hình khác sẽ nhận phần bộ nhớ còn trống, nên có thể bắt đầu với ngữ cảnh ngắn hơn. “Khi đủ chỗ” và “Luôn luôn” không bao giờ gỡ mô hình trên GPU khác.",
         allowOversizedLoad: "Cho phép nạp mô hình quá cỡ",
         allowOversizedLoadDescription:
           "Nạp mô hình hình ảnh và video ngay cả khi kiểm tra bộ nhớ cho biết chúng sẽ không vừa.",
         allowOversizedLoadHint:
-          "Áp dụng khi CPU và GPU dùng chung một vùng bộ nhớ (Apple Silicon, GPU tích hợp). Unsloth từ chối nạp khi ước tính kích thước trọng số mô hình lớn hơn bộ nhớ còn lại sau khi đã chừa chỗ cho hệ điều hành. Khi bật tùy chọn này, các lần nạp đó vẫn được thử. Ước tính có thể sai theo cả hai hướng: nạp quá cỡ có thể thất bại, dùng hết bộ nhớ, khiến máy tính hoán đổi bộ nhớ nhiều hoặc ngừng phản hồi, hoặc làm Unsloth dừng. Tắt theo mặc định.",
+          "Áp dụng khi CPU và GPU dùng chung một vùng bộ nhớ (Apple Silicon, GPU tích hợp). JrupertBAC từ chối nạp khi ước tính kích thước trọng số mô hình lớn hơn bộ nhớ còn lại sau khi đã chừa chỗ cho hệ điều hành. Khi bật tùy chọn này, các lần nạp đó vẫn được thử. Ước tính có thể sai theo cả hai hướng: nạp quá cỡ có thể thất bại, dùng hết bộ nhớ, khiến máy tính hoán đổi bộ nhớ nhiều hoặc ngừng phản hồi, hoặc làm JrupertBAC dừng. Tắt theo mặc định.",
         mediaIdleUnloadDescription:
           "Giải phóng VRAM bằng cách gỡ các mô hình hình ảnh và video sau số giây nhàn rỗi này. 0 giữ chúng luôn được nạp, tối thiểu 60.",
         mlockVetoed:
@@ -3784,7 +3790,7 @@ export const vi = {
           label: "Tệp bộ nhớ đệm",
           description:
             "{size} trong bộ nhớ đệm, trong đó có thể xóa ngay {reclaimable}.",
-          hint: "Các gói đã tải xuống, kernel đã biên dịch và bộ nhớ đệm truyền tải mà Unsloth sẽ dựng lại khi cần. Mô hình đã tải xuống, dự án, cuộc trò chuyện, cài đặt và token Hugging Face của bạn không bao giờ bị xóa ở đây.",
+          hint: "Các gói đã tải xuống, kernel đã biên dịch và bộ nhớ đệm truyền tải mà JrupertBAC sẽ dựng lại khi cần. Mô hình đã tải xuống, dự án, cuộc trò chuyện, cài đặt và token Hugging Face của bạn không bao giờ bị xóa ở đây.",
           keywords:
             "cache caches purge prune clear clean free space disk uv pip npm bun triton inductor cuda numba matplotlib vllm compiled xet temporary bộ nhớ đệm xóa dọn dẹp giải phóng dung lượng ổ đĩa đã biên dịch tạm thời",
           measuring: "Đang đo kích thước bộ nhớ đệm...",
@@ -3806,7 +3812,7 @@ export const vi = {
           confirmDescription: "Thao tác này giải phóng khoảng {size}.",
           confirmOneTitle: "Xóa {name}?",
           safety:
-            "Unsloth sẽ dựng lại bộ nhớ đệm vào lần tiếp theo cần đến. Mô hình đã tải xuống, dự án, cuộc trò chuyện, cài đặt và token Hugging Face của bạn không bị ảnh hưởng.",
+            "JrupertBAC sẽ dựng lại bộ nhớ đệm vào lần tiếp theo cần đến. Mô hình đã tải xuống, dự án, cuộc trò chuyện, cài đặt và token Hugging Face của bạn không bị ảnh hưởng.",
           hubCost:
             "Đây là bộ nhớ đệm mô hình. Xóa nó sẽ khiến các mô hình đó được tải xuống lại vào lần tới bạn dùng.",
           datasetsCost:
@@ -3829,7 +3835,7 @@ export const vi = {
             numba: "Bộ nhớ đệm biên dịch Numba",
             matplotlib: "Bộ nhớ đệm phông chữ Matplotlib",
             vllm: "Bộ nhớ đệm vLLM",
-            unslothCompiled: "Mô-đun đã biên dịch của Unsloth",
+            unslothCompiled: "Mô-đun đã biên dịch của JrupertBAC",
             hfXet: "Bộ nhớ đệm truyền tải Hugging Face",
             hfAssets: "Bộ nhớ đệm tài nguyên Hugging Face",
             hfDatasets: "Bộ nhớ đệm tập dữ liệu Hugging Face",
@@ -3869,7 +3875,7 @@ export const vi = {
       vscodeNote:
         "VS Code là ngoại lệ: lệnh này thêm mô hình đang phục vụ vào danh sách mô hình Copilot Chat của VS Code (chatLanguageModels.json).",
       intro:
-        "kết nối Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode và các tác tử khác với một mô hình do Unsloth phục vụ cục bộ, hoàn toàn ngoại tuyến. Lệnh này chạy một máy chủ tương thích OpenAI và không bao giờ đụng đến các tệp cấu hình của tác tử.",
+        "kết nối Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode và các tác tử khác với một mô hình do JrupertBAC phục vụ cục bộ, hoàn toàn ngoại tuyến. Lệnh này chạy một máy chủ tương thích OpenAI và không bao giờ đụng đến các tệp cấu hình của tác tử.",
       readDocs: "Đọc tài liệu",
       copy: "Sao chép",
       copied: "Đã sao chép",
@@ -3894,17 +3900,17 @@ export const vi = {
       agentDocs: "Mở tài liệu thiết lập {agent}",
       copyGeneratedCommand: "Sao chép lệnh đã tạo",
       automaticSettingsNote:
-        "Unsloth tự động áp dụng các cài đặt được khuyến nghị cho mô hình nếu bạn chưa đặt cờ nào.",
+        "JrupertBAC tự động áp dụng các cài đặt được khuyến nghị cho mô hình nếu bạn chưa đặt cờ nào.",
       configurationNote:
         "Bạn cũng có thể điều chỉnh mọi cấu hình. Xem thêm bên dưới hoặc",
       configurationDocs: "tài liệu",
       configurationFlagsSuffix: "để biết các cờ.",
       modelNote:
-        "Claude Code và Codex yêu cầu mô hình GGUF do llama-server phục vụ, hoặc mô hình MLX. Các tác tử khác cũng có thể dùng mô hình chạy bằng transformers; bỏ --model để dùng mô hình đã nạp sẵn trong Unsloth.",
+        "Claude Code và Codex yêu cầu mô hình GGUF do llama-server phục vụ, hoặc mô hình MLX. Các tác tử khác cũng có thể dùng mô hình chạy bằng transformers; bỏ --model để dùng mô hình đã nạp sẵn trong JrupertBAC.",
       subagent: {
         title: "Dùng mô hình cục bộ làm tác tử phụ",
         description:
-          "Giữ {agent} ở mô hình hiện tại và giao các tác vụ được chọn cho mô hình Unsloth cục bộ này.",
+          "Giữ {agent} ở mô hình hiện tại và giao các tác vụ được chọn cho mô hình JrupertBAC cục bộ này.",
         setupCommand: "Lệnh thiết lập",
         copySetupCommand: "Sao chép lệnh thiết lập tác tử phụ",
         usagePrompt: "Sau đó trong {agent}, nhập:",
@@ -3916,7 +3922,7 @@ export const vi = {
       quickstart: {
         title: "Tạo lệnh",
         description:
-          "Khởi chạy một tác tử với mô hình hiện đang nạp trong Unsloth. Hãy nạp mô hình trước, sau đó thay claude bằng bất kỳ tác tử được hỗ trợ nào bên dưới.",
+          "Khởi chạy một tác tử với mô hình hiện đang nạp trong JrupertBAC. Hãy nạp mô hình trước, sau đó thay claude bằng bất kỳ tác tử được hỗ trợ nào bên dưới.",
         noneDetected:
           "Không tìm thấy CLI tác tử được hỗ trợ nào trong PATH của bạn.",
         installed: "Đã cài đặt",
@@ -3936,9 +3942,9 @@ export const vi = {
       options: {
         title: "Tùy chọn thường dùng",
         description:
-          "Các cờ của Unsloth được phân tích trước; mọi thứ Unsloth không nhận ra sẽ được chuyển thẳng đến tác tử.",
+          "Các cờ của JrupertBAC được phân tích trước; mọi thứ JrupertBAC không nhận ra sẽ được chuyển thẳng đến tác tử.",
         model:
-          "Chọn mô hình. Nếu không có --model, unsloth start dùng mô hình hiện đang nạp trong Unsloth và báo lỗi nếu chưa nạp mô hình nào.",
+          "Chọn mô hình. Nếu không có --model, unsloth start dùng mô hình hiện đang nạp trong JrupertBAC và báo lỗi nếu chưa nạp mô hình nào.",
         contextLength:
           "Đặt độ dài ngữ cảnh yêu cầu (bí danh: --max-seq-length).",
         ggufVariant: "Chọn biến thể lượng tử hóa GGUF.",
@@ -3946,10 +3952,10 @@ export const vi = {
         tensorParallel: "Bật/tắt song song tensor trên nhiều GPU.",
         serve: "Bật hoặc tắt máy chủ cục bộ tự động.",
         launch: "Khởi chạy tác tử, hoặc chỉ in ra lệnh và biến môi trường.",
-        persist: "Giữ dữ liệu tác tử do Unsloth quản lý giữa các lần chạy.",
+        persist: "Giữ dữ liệu tác tử do JrupertBAC quản lý giữa các lần chạy.",
         asSubagent:
-          "Giữ tác tử chính ở mô hình hiện tại và đăng ký Unsloth làm tác tử phụ cục bộ (Claude Code, Codex, OpenCode và Pi).",
-        apiKey: "Cung cấp khóa API Unsloth của bạn (hoặc đặt UNSLOTH_API_KEY).",
+          "Giữ tác tử chính ở mô hình hiện tại và đăng ký JrupertBAC làm tác tử phụ cục bộ (Claude Code, Codex, OpenCode và Pi).",
+        apiKey: "Cung cấp khóa API JrupertBAC của bạn (hoặc đặt UNSLOTH_API_KEY).",
         reasoning:
           "Dùng suy luận trong cuộc trò chuyện: on, off hoặc auto. Auto theo mẫu trò chuyện của mô hình, thường có nghĩa là bật.",
         reasoningEffort:
@@ -3957,14 +3963,14 @@ export const vi = {
         yolo: "Bỏ qua lời nhắc phê duyệt. Chỉ dùng trong môi trường đáng tin cậy.",
       },
       remote: {
-        title: "Kết nối với Unsloth từ xa",
+        title: "Kết nối với JrupertBAC từ xa",
         description:
-          "Trỏ unsloth start đến một phiên bản Unsloth đang chạy ở nơi khác bằng cách đặt các biến sau trước khi khởi chạy (hoặc truyền trực tiếp --api-key):",
+          "Trỏ unsloth start đến một phiên bản JrupertBAC đang chạy ở nơi khác bằng cách đặt các biến sau trước khi khởi chạy (hoặc truyền trực tiếp --api-key):",
       },
       passthrough: {
         title: "Truyền đối số cho tác tử",
         description:
-          "Các đối số sau cờ của Unsloth được chuyển tiếp đến chính tác tử, nên các lệnh gốc như resume vẫn hoạt động:",
+          "Các đối số sau cờ của JrupertBAC được chuyển tiếp đến chính tác tử, nên các lệnh gốc như resume vẫn hoạt động:",
       },
       dryRun: {
         title: "Xem trước mà không khởi chạy",
@@ -4092,9 +4098,9 @@ export const vi = {
         "scroll autoscroll auto-scroll follow stick bottom jump streaming generating viewport lock hold auto manual cuộn tự động thủ công theo dõi cuối trang đang tạo",
       replyNotification: "Thông báo khi trả lời xong",
       replyNotificationDescription:
-        "Hiển thị thông báo hệ thống khi một câu trả lời hoàn tất trong lúc Unsloth đang thu nhỏ hoặc chạy nền.",
+        "Hiển thị thông báo hệ thống khi một câu trả lời hoàn tất trong lúc JrupertBAC đang thu nhỏ hoặc chạy nền.",
       replyNotificationBlocked:
-        "Thông báo đang bị chặn. Hãy cho phép thông báo của Unsloth trong cài đặt trình duyệt hoặc hệ thống, rồi thử lại.",
+        "Thông báo đang bị chặn. Hãy cho phép thông báo của JrupertBAC trong cài đặt trình duyệt hoặc hệ thống, rồi thử lại.",
       replyNotificationKeywords:
         "notify notification alert done finished complete ready response reply background minimized desktop sound thông báo cảnh báo xong hoàn tất sẵn sàng trả lời chạy nền thu nhỏ âm thanh",
       showLinkPreviews: "Xem trước liên kết",
@@ -4164,7 +4170,7 @@ export const vi = {
       toolResultLimitDescription:
         "Số ký tự của một kết quả công cụ Python, Terminal hoặc MCP mà mô hình đọc. Mặc định là {count}.",
       toolResultLimitHint:
-        "Đầu ra Python và Terminal dài hơn được lưu vào một tệp mà mô hình có thể đọc từng phần. Giới hạn cao hơn áp dụng cho các mô hình chạy trong Unsloth, và cửa sổ ngữ cảnh nhỏ vẫn nhận ít hơn. Mô hình API giữ mức mặc định trừ khi bạn hạ thấp.",
+        "Đầu ra Python và Terminal dài hơn được lưu vào một tệp mà mô hình có thể đọc từng phần. Giới hạn cao hơn áp dụng cho các mô hình chạy trong JrupertBAC, và cửa sổ ngữ cảnh nhỏ vẫn nhận ít hơn. Mô hình API giữ mức mặc định trừ khi bạn hạ thấp.",
       toolResultLimitDefault: "{count} (mặc định)",
       toolResultLimitLocked: "Được đặt bởi UNSLOTH_TOOL_RESULT_MAX_CHARS",
       toolResultLimitLoadError: "Không thể tải độ dài đầu ra công cụ.",
@@ -4294,19 +4300,19 @@ export const vi = {
       importFailed: "Nhập thất bại.",
       importFromSource: "Nhập từ {source}",
       importFromSourceDescription:
-        "Sao chép các cuộc trò chuyện {source} của bạn vào Unsloth, được nhóm theo dự án mà chúng thuộc về.",
+        "Sao chép các cuộc trò chuyện {source} của bạn vào JrupertBAC, được nhóm theo dự án mà chúng thuộc về.",
       importingAction: "Đang nhập...",
       importedSourceOneChat: "Đã nhập 1 cuộc trò chuyện từ {source}.",
       importedSourceChatCount: "Đã nhập {count} cuộc trò chuyện từ {source}.",
       sourceUpdated: "Đã thêm {count} tin nhắn mới từ {source}.",
       sourceUpToDate: "Các cuộc trò chuyện {source} đã được cập nhật đầy đủ.",
       importedSourcePartial: "Không thể nhập một số cuộc trò chuyện {source}.",
-      importFromUnsloth: "Nhập từ một bản cài đặt Unsloth khác",
+      importFromUnsloth: "Nhập từ một bản cài đặt JrupertBAC khác",
       importFromUnslothDescription:
-        "Gộp các cuộc trò chuyện và dự án từ một bản cài đặt Unsloth khác, chẳng hạn bản cũ hơn hoặc bản sao từ máy tính khác.",
+        "Gộp các cuộc trò chuyện và dự án từ một bản cài đặt JrupertBAC khác, chẳng hạn bản cũ hơn hoặc bản sao từ máy tính khác.",
       importFromUnslothDialogDescription:
         "Các cuộc trò chuyện và dự án được sao chép vào cùng với của bạn. Nhập lại cùng thư mục chỉ thêm những gì mới.",
-      importFromUnslothFolder: "Thư mục Unsloth",
+      importFromUnslothFolder: "Thư mục JrupertBAC",
       importFromUnslothFolderHint:
         "Thư mục chứa studio.db, thường là .unsloth/studio trong thư mục chính của bản cài đặt kia.",
       importFromUnslothFound: "Tìm thấy trên máy tính này",
@@ -4528,12 +4534,12 @@ export const vi = {
       description: "Quản lý nhà cung cấp và các kết nối bên ngoài.",
     },
     remoteLan: {
-      toolsPaused: "Các công cụ và ứng dụng đã kết nối của Unsloth đang tạm dừng trên liên kết truy cập từ xa này.",
+      toolsPaused: "Các công cụ và ứng dụng đã kết nối của JrupertBAC đang tạm dừng trên liên kết truy cập từ xa này.",
       imagePaused: "Tạo hình ảnh cũng đang tạm dừng.",
       allowToolCalls: "Cho phép gọi công cụ",
       title: "Từ xa và LAN",
       description:
-        "Truy cập Unsloth này từ các thiết bị khác của bạn, qua mạng cục bộ hoặc một URL công khai tạm thời.",
+        "Truy cập JrupertBAC này từ các thiết bị khác của bạn, qua mạng cục bộ hoặc một URL công khai tạm thời.",
     },
     apiKeys: {
       requestUsage: {
@@ -4545,7 +4551,7 @@ export const vi = {
         description: "Thời gian kết nối này được chờ token đầu tiên. Giới hạn trong Cài đặt dùng giới hạn chờ chung của ứng dụng trong Cài đặt.",
       },
       title: "API",
-      description: "Truy cập Unsloth qua API tương thích OpenAI và Anthropic.",
+      description: "Truy cập JrupertBAC qua API tương thích OpenAI và Anthropic.",
       readDocs: "Đọc tài liệu API",
       noAccess: "Chưa có quyền truy cập API.",
       accessTokens: "Token truy cập",
@@ -4566,7 +4572,7 @@ export const vi = {
       expiresInDaysHint: "Hết hạn sau {n} ngày",
       accessFull: "Toàn quyền",
       accessInference: "Chỉ suy luận",
-      accessFullHint: "Có thể dùng toàn bộ API của Unsloth, bao gồm tải, tải xuống và xóa mô hình",
+      accessFullHint: "Có thể dùng toàn bộ API của JrupertBAC, bao gồm tải, tải xuống và xóa mô hình",
       accessInferenceHint: "Có thể trò chuyện với các mô hình đã tải và liệt kê chúng, nhưng không thể tải, gỡ tải hoặc tải xuống mô hình hay thay đổi cài đặt",
       accessInferenceBadge: "Suy luận",
       accessError: "Không thể thay đổi quyền truy cập của khóa này",
@@ -4592,7 +4598,7 @@ export const vi = {
       osWindows: "Windows",
       secureHttps: "HTTPS bảo mật",
       secureHttpsHint:
-        "Cổng 0.0.0.0 vẫn có thể truy cập từ mọi nơi. Để bảo mật hoàn toàn, hãy khởi chạy Unsloth với --secure để chỉ công khai liên kết HTTPS này.",
+        "Cổng 0.0.0.0 vẫn có thể truy cập từ mọi nơi. Để bảo mật hoàn toàn, hãy khởi chạy JrupertBAC với --secure để chỉ công khai liên kết HTTPS này.",
       copyTunnelUrl: "Sao chép URL đường hầm",
       copySnippet: "Sao chép đoạn mã",
       copy: "Sao chép",
@@ -4738,36 +4744,36 @@ export const vi = {
       mcp: {
         title: "Quyền truy cập của tác tử (MCP)",
         description:
-          "Cho phép các tác tử lập trình như Claude Code và Codex dùng Unsloth qua MCP.",
+          "Cho phép các tác tử lập trình như Claude Code và Codex dùng JrupertBAC qua MCP.",
         enable: "Cho phép tác tử kết nối",
         enableDescription:
-          "Phục vụ /mcp/ cho các yêu cầu có kèm khóa API Unsloth.",
+          "Phục vụ /mcp/ cho các yêu cầu có kèm khóa API JrupertBAC.",
         lockedByEnv: "Được đặt bởi {name}.",
         loadError: "Không thể tải cài đặt quyền truy cập của tác tử.",
         saveError: "Không thể lưu cài đặt quyền truy cập của tác tử.",
         agent: "Tác tử",
         exportKeyHint:
-          "Đặt {name} thành một khóa API Unsloth trước khi bạn khởi động tác tử.",
+          "Đặt {name} thành một khóa API JrupertBAC trước khi bạn khởi động tác tử.",
         configFileHint: "Thêm nội dung này vào {path}.",
         keywords:
           "mcp model context protocol agents claude codex tools giao thức ngữ cảnh mô hình tác tử công cụ",
       },
     },
     mcp: {
-      title: "Unsloth MCP",
-      keyHint: "Tác tử đăng nhập bằng khóa API Unsloth.",
+      title: "JrupertBAC MCP",
+      keyHint: "Tác tử đăng nhập bằng khóa API JrupertBAC.",
       createKey: "Tạo khóa API",
       tools: {
         title: "Công cụ",
         count: "Đã bật {on}/{total}",
         choose: "Chọn công cụ",
-        dialogTitle: "Công cụ Unsloth MCP",
+        dialogTitle: "Công cụ JrupertBAC MCP",
         allTools: "Tất cả công cụ",
         selectAll: "Chọn tất cả",
         selectNone: "Không chọn gì",
         description:
           "Mỗi công cụ bạn bật sẽ thêm vào những gì agent đọc trước khi bắt đầu, vì vậy hãy tắt những công cụ bạn không cần. Agent không bao giờ thấy công cụ đã tắt và các lệnh gọi đến nó bị từ chối. Agent đã kết nối sẽ thấy thay đổi khi kết nối lại.",
-        saveError: "Không thể lưu cài đặt công cụ Unsloth MCP.",
+        saveError: "Không thể lưu cài đặt công cụ JrupertBAC MCP.",
         chatNote: "Cuộc trò chuyện không bao giờ nhận được {tools}.",
         groups: {
           models: "Mô hình",
@@ -4840,7 +4846,7 @@ export const vi = {
       title: "Giới thiệu",
       description:
         "Tài liệu, ghi chú phát hành, phản hồi và thông tin bản dựng.",
-      studioVersion: "Phiên bản Unsloth",
+      studioVersion: "Phiên bản JrupertBAC",
       packageVersion: "Phiên bản gói",
       backendVersion: "Phiên bản backend",
       desktopAppVersionUnavailable: "Không khả dụng",
@@ -4853,7 +4859,7 @@ export const vi = {
       engines: {
         title: "Công cụ chạy",
         description:
-          "Các môi trường chạy mà Unsloth dùng để chạy mô hình. Bản cập nhật được cài đặt ngầm, không cần khởi động lại.",
+          "Các môi trường chạy mà JrupertBAC dùng để chạy mô hình. Bản cập nhật được cài đặt ngầm, không cần khởi động lại.",
         updatesLabel: "Cập nhật công cụ chạy",
         notInstalled: "Chưa cài đặt",
         available: "Đã có {version}",
@@ -4862,7 +4868,7 @@ export const vi = {
         checking: "Đang kiểm tra bản cập nhật...",
         checkFailed: "Không thể kiểm tra bản cập nhật. Hãy thử lại sau.",
         unsupported:
-          "Các công cụ chạy của bản cài đặt này được quản lý bên ngoài Unsloth.",
+          "Các công cụ chạy của bản cài đặt này được quản lý bên ngoài JrupertBAC.",
         checkForUpdates: "Kiểm tra bản cập nhật",
         update: "Cập nhật",
         updating: "Đang cập nhật...",
@@ -4884,27 +4890,27 @@ export const vi = {
       reportIssue: "Báo cáo sự cố",
       license: {
         sectionTitle: "Giấy phép",
-        studioLabel: "Unsloth",
+        studioLabel: "JrupertBAC",
         studioLicense: "AGPL-3.0",
         studioDescription: "Mã nguồn mở theo giấy phép GNU AGPL v3.0.",
-        libraryLabel: "Unsloth Core",
+        libraryLabel: "JrupertBAC Core",
         libraryLicense: "Apache-2.0",
         libraryDescription: "Được cấp phép theo Apache 2.0.",
       },
       dangerZone: "Vùng nguy hiểm",
-      shutDownStudio: "Tắt Unsloth",
+      shutDownStudio: "Tắt JrupertBAC",
       shutDownStudioDescription:
-        "Dừng máy chủ Unsloth và kết thúc phiên của bạn.",
+        "Dừng máy chủ JrupertBAC và kết thúc phiên của bạn.",
       shutDown: "Tắt",
       update: {
-        title: "Cập nhật Unsloth",
+        title: "Cập nhật JrupertBAC",
         commandText: "Văn bản {label}",
         copied: "Đã sao chép",
         copyCommand: "Sao chép lệnh",
         commandCopied: "Đã sao chép {label}",
         copyNamedCommand: "Sao chép {label}",
-        checkingInstall: "Đang kiểm tra cách Unsloth được cài đặt...",
-        installIntro: "Để cài đặt hoặc cập nhật Unsloth:",
+        checkingInstall: "Đang kiểm tra cách JrupertBAC được cài đặt...",
+        installIntro: "Để cài đặt hoặc cập nhật JrupertBAC:",
         localUpdateHeading: "Cập nhật cục bộ",
         installCommandUnix: "Lệnh cài đặt cho macOS/Linux",
         installCommandWindows: "Lệnh cài đặt cho Windows",
@@ -4918,11 +4924,11 @@ export const vi = {
           "Phát hiện bản cài đặt từ mã nguồn hoặc gói VCS. Hãy cài đặt lại từ đường dẫn cục bộ hoặc URL Git ban đầu.",
         repoCheckoutFallback:
           "Nếu bạn vẫn còn bản checkout của kho mã, hãy chạy trình cài đặt cục bộ từ đó:",
-        restartAfterUpdate: "Khởi động lại Unsloth sau khi cập nhật.",
+        restartAfterUpdate: "Khởi động lại JrupertBAC sau khi cập nhật.",
         dockerInstallDetected: "Đã phát hiện cài đặt bằng Docker. Hãy chạy các lệnh này trên máy chủ, không phải bên trong container.",
-        dockerUpdateInPlace: "Cập nhật tại chỗ, thay <container> bằng tên hoặc ID của container. Unsloth tự khởi động lại, và bản cập nhật được giữ cho đến khi container bị xóa:",
+        dockerUpdateInPlace: "Cập nhật tại chỗ, thay <container> bằng tên hoặc ID của container. JrupertBAC tự khởi động lại, và bản cập nhật được giữ cho đến khi container bị xóa:",
         dockerUpdateCommand: "Lệnh cập nhật Docker",
-        dockerPullThenRecreate: "Để chuyển sang image mới nhất, hãy pull image đó, sau đó xóa container và khởi động lại bằng cùng lệnh docker run và cùng các volume. Các volume giữ dữ liệu của Unsloth:",
+        dockerPullThenRecreate: "Để chuyển sang image mới nhất, hãy pull image đó, sau đó xóa container và khởi động lại bằng cùng lệnh docker run và cùng các volume. Các volume giữ dữ liệu của JrupertBAC:",
         dockerPullCommand: "Lệnh docker pull",
         desktopReady: "Cập nhật ứng dụng máy tính",
         desktopReadyDescription:
@@ -4933,13 +4939,13 @@ export const vi = {
         desktopAvailableDescription:
           "Cập nhật ngay, ứng dụng máy tính sẽ khởi động lại khi hoàn tất.",
         desktopExternalServer:
-          "Đang kết nối với một máy chủ Unsloth trên cổng {port} mà ứng dụng này không khởi động, ví dụ `unsloth studio` trong terminal. Việc cập nhật sẽ dừng máy chủ đó trước.",
+          "Đang kết nối với một máy chủ JrupertBAC trên cổng {port} mà ứng dụng này không khởi động, ví dụ `unsloth studio` trong terminal. Việc cập nhật sẽ dừng máy chủ đó trước.",
         desktopManualInstall:
           "Mở trang phát hành để cài đặt gói Linux mới nhất.",
         desktopCheckFailed: "Không thể kiểm tra bản cập nhật",
         desktopCheckFailedDescription: "Hãy kiểm tra kết nối rồi thử lại.",
         desktopCurrent: "Ứng dụng máy tính đã được cập nhật",
-        desktopCurrentDescription: "Unsloth sẽ tiếp tục tự động kiểm tra.",
+        desktopCurrentDescription: "JrupertBAC sẽ tiếp tục tự động kiểm tra.",
         checkForUpdates: "Kiểm tra bản cập nhật",
         checkAgain: "Kiểm tra lại",
         retryCheck: "Thử lại",
@@ -4948,7 +4954,7 @@ export const vi = {
         stopServerAndUpdate: "Dừng máy chủ và cập nhật",
         openReleasePage: "Mở trang phát hành",
         unknownInstall:
-          "Không thể xác định cách Unsloth được cài đặt. Với bản cài đặt bằng trình cài đặt hoặc PyPI, hãy dùng các lệnh ở trên.",
+          "Không thể xác định cách JrupertBAC được cài đặt. Với bản cài đặt bằng trình cài đặt hoặc PyPI, hãy dùng các lệnh ở trên.",
         localCheckout:
           "Với bản cài đặt từ checkout cục bộ, hãy chạy trình cài đặt cục bộ từ bản checkout đó:",
         docs: "Tài liệu cài đặt:",
@@ -5480,7 +5486,7 @@ export const vi = {
       grpoTemperature: "Nhiệt độ",
       grpoBeta: "Hệ số KL (beta)",
       grpoLossType: "Loại loss",
-      grpoUnslothDefault: "Mặc định của Unsloth",
+      grpoUnslothDefault: "Mặc định của JrupertBAC",
       grpoUseVllm: "Sinh bằng vLLM",
       grpoUseVllmTooltip: "Sinh nhanh hơn khi đã cài vLLM. Tắt sẽ dùng Hugging Face generate.",
       grpoVllmMemory: "Tỷ lệ bộ nhớ GPU cho vLLM",
@@ -5586,7 +5592,7 @@ export const vi = {
         adamwTorch: "AdamW (PyTorch)",
         adamwTorchFused: "AdamW (PyTorch Fused)",
         adamwTorch8bit: "AdamW 8-bit (torchao)",
-        adamw4bitUnsloth: "AdamW 4-bit (Unsloth)",
+        adamw4bitUnsloth: "AdamW 4-bit (JrupertBAC)",
         lion8bit: "Lion 8-bit",
         pagedLion8bit: "Paged Lion 8-bit",
         ademamix8bit: "AdEMAMix 8-bit",
@@ -5722,7 +5728,7 @@ export const vi = {
         decisionColumnsMissing:
           "Mô hình quyết định cần các cột state, questions và gold (hoặc answers). Còn thiếu: {columns}.",
         decisionOwnerOnly:
-          "Chỉ chủ sở hữu Unsloth mới có thể tinh chỉnh mô hình quyết định.",
+          "Chỉ chủ sở hữu JrupertBAC mới có thể tinh chỉnh mô hình quyết định.",
         hfDatasetRequired: "Hãy chọn tập dữ liệu Hugging Face trước.",
         hfDatasetSplitRequired:
           "Hãy chọn hoặc nhập phần chia huấn luyện trước.",
@@ -5731,7 +5737,7 @@ export const vi = {
       },
       startFailed: "Không thể bắt đầu huấn luyện",
       startUnconfirmed:
-        "Unsloth không thể xác nhận quá trình huấn luyện đã bắt đầu hay chưa. Đang kiểm tra trạng thái ở chế độ nền.",
+        "JrupertBAC không thể xác nhận quá trình huấn luyện đã bắt đầu hay chưa. Đang kiểm tra trạng thái ở chế độ nền.",
       stopFailed: "Không thể dừng huấn luyện",
       trainingStillActiveTitle: "Quá trình huấn luyện vẫn đang chạy",
       stopBeforeConfig:
@@ -5954,7 +5960,7 @@ export const vi = {
       preparing: "Đang chuẩn bị",
       left: "Còn {eta}",
       downloaded: "Đã tải xuống {size}",
-      terminalStart: "> Unsloth bắt đầu huấn luyện...",
+      terminalStart: "> JrupertBAC bắt đầu huấn luyện...",
       preparingResources: "> Đang chuẩn bị mô hình và tập dữ liệu...",
       gettingReady:
         "> Chúng tôi đang chuẩn bị mọi thứ cho lượt chạy của bạn...",
@@ -6037,7 +6043,7 @@ export const vi = {
     clearSearch: "Xóa tìm kiếm",
     readOnlyClaude:
       "Chỉ đọc: tìm thấy trong ~/.claude/skills. Hãy sửa tệp tại đó.",
-    readOnlyBundled: "Chỉ đọc: đi kèm với Unsloth.",
+    readOnlyBundled: "Chỉ đọc: đi kèm với JrupertBAC.",
     readOnlyLinked:
       "Chỉ đọc: mục này là một liên kết. Hãy sửa tệp tại vị trí gốc của chúng.",
     characters: "{count} ký tự",
@@ -6054,7 +6060,7 @@ export const vi = {
     sectionClaudeHint:
       "Tìm thấy trong ~/.claude/skills. Chỉ đọc tại đây; hãy sửa tệp tại đó.",
     sectionBundled: "Đi kèm",
-    sectionBundledHint: "Được cung cấp cùng Unsloth. Chỉ đọc.",
+    sectionBundledHint: "Được cung cấp cùng JrupertBAC. Chỉ đọc.",
     linked: "Liên kết",
     agentOnly: "Chỉ dành cho tác tử",
     agentOnlyHint: "user-invocable: false. Mô hình có thể tải kỹ năng này, nhưng kỹ năng không xuất hiện trong menu @.",
@@ -6301,8 +6307,8 @@ export const vi = {
       mcpNoServers: "Chưa bật máy chủ MCP nào. Thêm một máy chủ từ MCP trong menu + của khung soạn tin.",
       thinking: "Suy nghĩ",
       chatDefault: "Mặc định của cuộc trò chuyện",
-      preferredModel: "Mô hình ưu tiên",
-      preferredModelHint: "Được gợi ý trong cuộc trò chuyện mới khi một mô hình khác đang được tải. Mô hình này không bao giờ tự được tải.",
+      preferredModel: "Mô hình",
+      preferredModelHint: "Trả lời trong các cuộc trò chuyện của trợ lý này, được tải khi cuộc trò chuyện cần.",
       useLoadedModel: "Dùng mô hình đã tải",
       suggestModel: "Hoạt động tốt nhất với {model}",
       suggestModelHint: "Trợ lý này ưu tiên {model}. Mở bộ chọn mô hình để chuyển.",
@@ -6430,7 +6436,7 @@ export const vi = {
       examplesHint: "Các đoạn trao đổi mẫu thể hiện giọng điệu của nhân vật. Bắt đầu mỗi ví dụ bằng <START>.",
       promptSection: "Ghi đè lời nhắc",
       systemPrompt: "Hướng dẫn",
-      systemPromptHint: "Thay thế hướng dẫn nhập vai của Unsloth cho nhân vật này. Viết {{original}} để giữ lại chúng và bổ sung thêm. Không dùng trong trò chuyện nhóm.",
+      systemPromptHint: "Thay thế hướng dẫn nhập vai của JrupertBAC cho nhân vật này. Viết {{original}} để giữ lại chúng và bổ sung thêm. Không dùng trong trò chuyện nhóm.",
       postHistory: "Hướng dẫn cuối",
       postHistoryHint: "Được gửi sau cuộc trò chuyện, ngay trước mỗi câu trả lời của nhân vật.",
       characterNote: "Ghi chú nhân vật",
@@ -6457,7 +6463,7 @@ export const vi = {
       discard: "Hủy bỏ",
       keepEditing: "Tiếp tục chỉnh sửa",
       macrosHint: "{{char}} và {{user}} sẽ được thay bằng tên nhân vật và tên của bạn.",
-      importedNote: "Được nhập từ thẻ {spec}. Các trường Unsloth không chỉnh sửa được giữ lại để xuất.",
+      importedNote: "Được nhập từ thẻ {spec}. Các trường JrupertBAC không chỉnh sửa được giữ lại để xuất.",
     },
     lorebook: {
       hint: "Các thông tin chỉ được thêm vào lời nhắc khi từ khóa của chúng xuất hiện trong các tin nhắn gần đây.",
@@ -6573,7 +6579,7 @@ export const vi = {
       viewPrompt: "Xem lời nhắc",
       promptTitle: "Những gì mô hình nhận được",
       promptHint: "Nội dung được gửi trước cuộc trò chuyện cho câu trả lời tiếp theo của {name}. Dưới mỗi phần có ghi nơi thiết lập phần đó.",
-      sourceBuiltIn: "Có sẵn trong Unsloth",
+      sourceBuiltIn: "Có sẵn trong JrupertBAC",
       sourceCard: "Thẻ nhân vật",
       sourceChat: "Cuộc trò chuyện này",
       lorebookInUse: "Lore đang dùng",
@@ -6598,13 +6604,8 @@ export const vi = {
       section: "Mô hình",
       hint: "Mô hình trả lời trong vai nhân vật này. Trong trò chuyện nhóm, mỗi nhân vật có thể dùng mô hình riêng, nên một cuộc trò chuyện có thể kết hợp nhiều mô hình.",
       chatDefault: "Mô hình của cuộc trò chuyện",
-      loaded: "Mô hình đã tải",
-      connections: "Kết nối",
-      empty: "Chưa có mô hình trò chuyện nào được tải và không có kết nối nào bật. Hãy tải một mô hình từ bộ chọn mô hình của cuộc trò chuyện, rồi chọn nó ở đây.",
-      unavailable: "{model} (không khả dụng)",
-      notAvailable: "{model} chưa được tải hoặc kết nối của nó đang tắt, nên tạm thời mô hình của cuộc trò chuyện sẽ trả lời. Nó không bao giờ tự tải.",
       fallbackTitle: "Mô hình của {name} không khả dụng",
-      fallbackBody: "Mô hình của cuộc trò chuyện đã trả lời thay. Hãy tải {model} hoặc bật kết nối của nó để sử dụng.",
+      fallbackBody: "Mô hình của cuộc trò chuyện đã trả lời thay. Không thể tải {model}, hoặc kết nối của nó đang tắt.",
       fallbackTip: "Mô hình của nhân vật này không khả dụng, nên mô hình của cuộc trò chuyện đã trả lời.",
     },
     voice: {
@@ -6800,15 +6801,15 @@ export const vi = {
       model: "Mô hình",
       modelLoaded: "Mô hình bất kỳ đang được nạp",
       modelNote:
-        "Nếu mô hình này chưa được nạp khi tác vụ chạy, Unsloth sẽ hỏi bạn trước.",
+        "Nếu mô hình này chưa được nạp khi tác vụ chạy, JrupertBAC sẽ hỏi bạn trước.",
       modelNoteAllowed:
-        "Chỉ nạp mô hình này khi bạn không dùng Unsloth, sau đó khôi phục lại mô hình bạn đang dùng.",
+        "Chỉ nạp mô hình này khi bạn không dùng JrupertBAC, sau đó khôi phục lại mô hình bạn đang dùng.",
       modelMissing: "{model} (không có trên thiết bị này)",
       modelIncompatible: "{model} (không hỗ trợ đầu ra văn bản)",
       modelAdapter: "{model} là một adapter. Hãy chọn mô hình mà bạn đã hợp nhất hoặc xuất nó vào.",
       allowLoad: "Tự động chuyển khi tôi không dùng",
       allowLoadHint:
-        "Khi đến giờ chạy tác vụ và bạn đã không dùng Unsloth trong 5 phút, Unsloth sẽ nạp mô hình này mà không hỏi, chạy tác vụ, rồi chuyển lại mô hình bạn đang dùng. Nếu lúc đó bạn đang dùng Unsloth hoặc đang huấn luyện, lượt chạy sẽ bị bỏ qua và mô hình của bạn được giữ nguyên. Khi tắt, Unsloth sẽ hỏi trước khi nạp.",
+        "Khi đến giờ chạy tác vụ và bạn đã không dùng JrupertBAC trong 5 phút, JrupertBAC sẽ nạp mô hình này mà không hỏi, chạy tác vụ, rồi chuyển lại mô hình bạn đang dùng. Nếu lúc đó bạn đang dùng JrupertBAC hoặc đang huấn luyện, lượt chạy sẽ bị bỏ qua và mô hình của bạn được giữ nguyên. Khi tắt, JrupertBAC sẽ hỏi trước khi nạp.",
       reasoning: "Mức độ suy nghĩ",
       reasoningDefault: "Mặc định",
       reasoningLowest: "Thấp nhất",
@@ -6828,12 +6829,12 @@ export const vi = {
       modelLoadFailed:
         "Không thể nạp mô hình của tác vụ. Hãy đảm bảo mô hình vẫn còn được tải xuống trong Trung tâm mô hình.",
       modelBusy:
-        "Đã bỏ qua vì bạn đang dùng Unsloth, nên mô hình của bạn được giữ nguyên.",
+        "Đã bỏ qua vì bạn đang dùng JrupertBAC, nên mô hình của bạn được giữ nguyên.",
       connectionUnavailable:
         "Kết nối của tác vụ bị thiếu hoặc đã bị tắt. Hãy kiểm tra trong Kết nối.",
       timeout: "Mô hình mất quá nhiều thời gian để trả lời.",
       cancelled: "Lượt chạy đã bị dừng trước khi hoàn tất.",
-      interrupted: "Unsloth đã đóng trước khi lượt chạy hoàn tất.",
+      interrupted: "JrupertBAC đã đóng trước khi lượt chạy hoàn tất.",
       empty: "Mô hình trả về câu trả lời trống.",
       timeLimit: "Lần chạy đã chạm giới hạn thời gian.",
       toolsDisabled: "Công cụ đang tắt trên máy chủ này nên tác vụ không chạy được.",
@@ -6849,7 +6850,7 @@ export const vi = {
       title: "Nạp {model}?",
       description:
         "“{title}” chạy trên {model}, mô hình này chưa được nạp. Khi chạy, {model} sẽ được nạp cho đến khi hoàn tất, sau đó khôi phục lại mô hình bạn đang dùng.",
-      always: "Không hỏi lại. Chỉ chuyển khi tôi không dùng Unsloth.",
+      always: "Không hỏi lại. Chỉ chuyển khi tôi không dùng JrupertBAC.",
       notNow: "Để sau",
       load: "Nạp và chạy",
     },
@@ -6861,7 +6862,7 @@ export const vi = {
       view: "Xem",
     },
     notificationBody:
-      "Tác vụ theo lịch của bạn đã hoàn tất. Mở Unsloth để đọc câu trả lời.",
+      "Tác vụ theo lịch của bạn đã hoàn tất. Mở JrupertBAC để đọc câu trả lời.",
   },
   library: {
     tabs: {
@@ -7026,7 +7027,7 @@ export const vi = {
         "Giọng nói, nhạc và các stem bạn tạo trên trang Âm thanh sẽ hiển thị tại đây.",
       modelsTitle: "Chưa có mô hình tinh chỉnh nào",
       modelsDescription:
-        "Các mô hình bạn huấn luyện hoặc xuất trong Unsloth sẽ hiển thị tại đây.",
+        "Các mô hình bạn huấn luyện hoặc xuất trong JrupertBAC sẽ hiển thị tại đây.",
       createFolder: "Tạo thư mục",
       generateImage: "Tạo hình ảnh",
       generateVideo: "Tạo video",
@@ -7536,7 +7537,7 @@ export const vi = {
     signInToChange:
       "Đăng nhập một lần bằng thông tin đăng nhập được tạo sẵn để đổi mật khẩu.",
     alreadyUpdated: "Mật khẩu đã được cập nhật. Hãy dùng màn hình đăng nhập.",
-    busy: "Unsloth đang bận. Hãy thử lại sau giây lát.",
+    busy: "JrupertBAC đang bận. Hãy thử lại sau giây lát.",
     updateFailed: "Cập nhật mật khẩu thất bại.",
     loadFailed: "Không thể tải.",
     failed: "Xác thực thất bại.",
@@ -7625,7 +7626,7 @@ export const vi = {
   },
   desktopStartup: {
     checking: "Đang kiểm tra...",
-    installPrompt: "Để cài đặt Unsloth, hãy nhấp vào Bắt đầu.",
+    installPrompt: "Để cài đặt JrupertBAC, hãy nhấp vào Bắt đầu.",
     getStarted: "Bắt đầu",
     chatOnly: "Chỉ trò chuyện: bản cài đặt nhỏ hơn, không có huấn luyện",
     installLocation: "Vị trí cài đặt:",
@@ -7644,7 +7645,7 @@ export const vi = {
       preparingDetail: "Đang kiểm tra những gì máy tính này cần.",
       downloading: "Đang tải xuống các thành phần cần thiết...",
       downloadingDetail: "Đang tạo môi trường cục bộ của bạn.",
-      installing: "Đang cài đặt Unsloth...",
+      installing: "Đang cài đặt JrupertBAC...",
       installingDetail: "Đang thiết lập các công cụ AI cục bộ...",
       finishing: "Đang hoàn tất thiết lập...",
       finishingDetail: "Đang chuẩn bị mọi thứ.",
@@ -7669,7 +7670,7 @@ export const vi = {
       upgradeFailed: "Không thể nâng cấp lên bản cài đặt đầy đủ",
       updateFailed: "Cập nhật thất bại",
     },
-    closing: "Đang đóng Unsloth Desktop...",
+    closing: "Đang đóng JrupertBAC Desktop...",
     closingDetail: "Đang tắt backend.",
     diskFull: "Không đủ dung lượng ổ đĩa",
     setupFailed: "Quá trình thiết lập gặp sự cố",
@@ -7680,7 +7681,7 @@ export const vi = {
       packages: "Cần cài đặt các gói hệ thống sau:",
       allow: "Cho phép",
     },
-    starting: "Đang khởi động Unsloth...",
+    starting: "Đang khởi động JrupertBAC...",
     loadingProjects: "Đang tải dự án...",
     loadingModels: "Đang tải mô hình...",
     nearlyDone: "Sắp xong...",
@@ -7698,7 +7699,7 @@ export const vi = {
   },
   desktopUpdate: {
     updatingBackend: "Đang cập nhật backend...",
-    updatingUnslothAndBackend: "Đang cập nhật Unsloth và backend...",
+    updatingUnslothAndBackend: "Đang cập nhật JrupertBAC và backend...",
     downloadingApp: "Đang tải xuống bản cập nhật ứng dụng...",
     installing: "Đang cài đặt bản cập nhật...",
     failed: "Cập nhật thất bại",
@@ -7714,7 +7715,7 @@ export const vi = {
     banner: {
       dismiss: "Đóng thông báo cập nhật ứng dụng",
       failedTitle: "Cập nhật ứng dụng thất bại",
-      newVersion: "Phiên bản Unsloth mới",
+      newVersion: "Phiên bản JrupertBAC mới",
       backendRecovered:
         "Backend đã khôi phục. Thông tin chẩn đoán vẫn còn khả dụng.",
       linuxManual: "Mở trang phát hành trên GitHub để cài đặt gói Linux",
@@ -7771,8 +7772,8 @@ export const vi = {
     bundleTitle: "{count} bản cập nhật runtime",
     newBackend: "Backend runtime mới",
     newUpdate: "Bản cập nhật runtime mới",
-    hideUpdate: "Ẩn bản cập nhật {component} cho đến khi mở lại Unsloth",
-    hideUpdates: "Ẩn các bản cập nhật {components} cho đến khi mở lại Unsloth",
+    hideUpdate: "Ẩn bản cập nhật {component} cho đến khi mở lại JrupertBAC",
+    hideUpdates: "Ẩn các bản cập nhật {components} cho đến khi mở lại JrupertBAC",
     whatsNew: "Có gì mới",
     hideWhatsNew: "Ẩn mục Có gì mới",
     later: "Để sau",
@@ -7836,7 +7837,7 @@ export const vi = {
     },
   },
   onboarding: {
-    dialogTitle: "Thiết lập Unsloth",
+    dialogTitle: "Thiết lập JrupertBAC",
     close: "Đóng",
     back: "Quay lại",
     continue: "Tiếp tục",
@@ -7844,7 +7845,7 @@ export const vi = {
     getStarted: "Bắt đầu",
     progress: "Bước {current}/{total}",
     welcome: {
-      title: "Chào mừng đến với Unsloth",
+      title: "Chào mừng đến với JrupertBAC",
       titleName: "Chào mừng, {name}",
       body: "Chạy và huấn luyện mô hình mở ngay trên máy tính của bạn.",
     },
@@ -7921,6 +7922,19 @@ export const vi = {
     dropFiles: "Thả tệp vào đây",
     removeAttachment: "Xóa tệp đính kèm",
     removeAudio: "Xóa âm thanh",
+    quotes: {
+      toolbar: "Thao tác với văn bản đã chọn",
+      addToChat: "Thêm vào cuộc trò chuyện",
+      commentPlaceholder: "Thêm bình luận (không bắt buộc)…",
+      remove: "Xóa trích dẫn",
+      removeAll: "Xóa tất cả",
+      viewAll: "Xem tất cả",
+      more: "Thao tác trích dẫn khác",
+      selectedText: "Văn bản đã chọn:",
+      editComment: "Sửa bình luận",
+      editQuote: "Sửa trích dẫn {index}",
+      userComment: "Bình luận:",
+    },
     toolsAndAttachments: "Công cụ và tệp đính kèm",
     addConnectors: "Kết nối ứng dụng",
     addSkill: "Kỹ năng mới",
@@ -8178,7 +8192,7 @@ export const vi = {
     },
     context: {
       aboveFreeMemory:
-        "Cửa sổ ngữ cảnh vượt quá ước tính bộ nhớ trống của Unsloth ({count} token). Mô hình vẫn có thể nạp được, nhưng macOS có thể phải nén hoặc hoán đổi các ứng dụng khác và việc tạo có thể chậm lại. Hãy giảm ngữ cảnh, để ở Tự động hoặc đặt bộ nhớ đệm KV thành q8_0.",
+        "Cửa sổ ngữ cảnh vượt quá ước tính bộ nhớ trống của JrupertBAC ({count} token). Mô hình vẫn có thể nạp được, nhưng macOS có thể phải nén hoặc hoán đổi các ứng dụng khác và việc tạo có thể chậm lại. Hãy giảm ngữ cảnh, để ở Tự động hoặc đặt bộ nhớ đệm KV thành q8_0.",
       aboveVram:
         "Cửa sổ ngữ cảnh vượt quá dung lượng VRAM ước tính ({count} token). Mô hình có thể dùng RAM hệ thống.",
     },
@@ -8270,7 +8284,7 @@ export const vi = {
       minutes: "{count} phút",
       autoHeal: "Tự sửa lệnh gọi công cụ",
       autoHealInfo:
-        "Unsloth tự động sửa các lệnh gọi công cụ bị lỗi để đầu ra suy luận không bao giờ bị hỏng.",
+        "JrupertBAC tự động sửa các lệnh gọi công cụ bị lỗi để đầu ra suy luận không bao giờ bị hỏng.",
       nudge: "Nhắc gọi lại công cụ",
       nudgeInfo:
         "Khi không thể sửa một lệnh gọi công cụ, hỏi lại mô hình một lần để công cụ dự định vẫn được chạy. Với yêu cầu API, tính năng này vẫn phải chủ động bật.",
@@ -8279,11 +8293,11 @@ export const vi = {
         "Bỏ qua lệnh gọi công cụ giống hệt một lệnh đã thành công trong phản hồi này và báo cho mô hình biết đó là lệnh trùng lặp. Tắt để cho phép lệnh gọi lặp lại được chạy lần nữa.",
       confirm: "Xác nhận lệnh gọi công cụ",
       confirmInfo:
-        "Khi bật, mọi lệnh gọi công cụ cục bộ của Unsloth sẽ tạm dừng chờ bạn phê duyệt trước khi chạy (mức “Yêu cầu phê duyệt”). Khi tắt, lệnh gọi công cụ chạy trong sandbox mà không hỏi (mức “Chạy tự động”); trên máy tính không có sandbox hệ điều hành hoạt động, các lệnh gọi Python và Terminal rủi ro vẫn sẽ hỏi. Các công cụ do nhà cung cấp lưu trữ không được kiểm soát tại đây.",
+        "Khi bật, mọi lệnh gọi công cụ cục bộ của JrupertBAC sẽ tạm dừng chờ bạn phê duyệt trước khi chạy (mức “Yêu cầu phê duyệt”). Khi tắt, lệnh gọi công cụ chạy trong sandbox mà không hỏi (mức “Chạy tự động”); trên máy tính không có sandbox hệ điều hành hoạt động, các lệnh gọi Python và Terminal rủi ro vẫn sẽ hỏi. Các công cụ do nhà cung cấp lưu trữ không được kiểm soát tại đây.",
       overriddenByFullAccess: "Bị Toàn quyền truy cập ghi đè",
       permissions: "Quyền của công cụ",
       permissionsInfo:
-        "Chọn cách Unsloth phê duyệt lệnh gọi công cụ trước khi chạy. Toàn quyền truy cập sẽ tắt xác nhận và sandbox mã.",
+        "Chọn cách JrupertBAC phê duyệt lệnh gọi công cụ trước khi chạy. Toàn quyền truy cập sẽ tắt xác nhận và sandbox mã.",
       fullAccessNote: "Lệnh gọi công cụ chạy mà không cần xác nhận và không có sandbox.",
     },
   },
@@ -8400,7 +8414,7 @@ export const vi = {
   },
   notifications: {
     replyFinished: "Đã trả lời xong",
-    replyFinishedBody: "Câu trả lời của bạn trong Unsloth đã sẵn sàng.",
+    replyFinishedBody: "Câu trả lời của bạn trong JrupertBAC đã sẵn sàng.",
     trainingFinished: "Huấn luyện hoàn tất",
     trainingFinishedBody: "{model} đã hoàn tất.",
     trainingFailed: "Huấn luyện thất bại",
@@ -8517,7 +8531,7 @@ export const vi = {
       saveFailed: "Không thể lưu ngân sách VRAM",
       resetFailed: "Không thể đặt lại ngân sách VRAM",
       infoShared: "Dùng chung cho mọi mô hình. Thay đổi có hiệu lực ở lần nạp mô hình tiếp theo. Mặc định {percent}%.",
-      infoGpu: "Đặt lượng bộ nhớ GPU mà Unsloth được dùng. Mỗi công cụ chạy cũng dành riêng bộ nhớ để chạy mô hình, nên 100% không đảm bảo mô hình nằm hoàn toàn trên GPU.",
+      infoGpu: "Đặt lượng bộ nhớ GPU mà JrupertBAC được dùng. Mỗi công cụ chạy cũng dành riêng bộ nhớ để chạy mô hình, nên 100% không đảm bảo mô hình nằm hoàn toàn trên GPU.",
       imageNote: "Dùng chung cho mọi mô hình. Áp dụng ở lần nạp tiếp theo hoặc khi Áp dụng lại. Mô hình hình ảnh giữ thêm dư địa bộ nhớ.",
       above: "Cao hơn mặc định: có thể hết bộ nhớ.",
       below: "Thấp hơn mặc định: có thể chạy chậm hơn.",
@@ -8541,7 +8555,7 @@ export const vi = {
       loadingClears: "Việc nạp sẽ xóa cài đặt đã lưu của bạn cho mô hình này. Đóng mà không nạp để giữ chúng.",
       tickRemember: "Để giữ các cài đặt này cho lần sau, hãy đánh dấu “Ghi nhớ cho mô hình này”.",
       requested: "Đã yêu cầu {value}, được điều chỉnh cho thiết bị hoặc mô hình này.",
-      summaryFailed: "Không thể tải bản tóm tắt cài đặt trong liên kết. Hãy tải lại Unsloth và mở lại liên kết để xem.",
+      summaryFailed: "Không thể tải bản tóm tắt cài đặt trong liên kết. Hãy tải lại JrupertBAC và mở lại liên kết để xem.",
       variantUnresolved: "Không thể xác định biến thể GGUF. Bạn có thể chỉnh sửa và chia sẻ các cài đặt này khi ngoại tuyến. Hãy mở lại liên kết khi có thể truy cập mô hình trên Hugging Face trước khi nạp. Để giữ các chỉnh sửa, hãy sao chép liên kết mới bằng Chia sẻ trước.",
       importCancelled: "Đã hủy nhập cài đặt chạy",
       importCancelledDescription: "Trình chỉnh sửa đã đóng trước khi cài đặt được nhập. Hãy mở lại liên kết để thử lại.",
@@ -8595,7 +8609,7 @@ export const vi = {
       replacedByKeepResident: "Giá trị này sẽ được thay bằng mmap+mlock: Giữ mô hình trong bộ nhớ GPU, trong Cài đặt, quyết định cách giữ trọng số.",
       removedByNoRamReserve: "Giá trị này sẽ bị xóa: Không dành riêng RAM hệ thống, trong Cài đặt, quyết định chính sách nạp. Các bản dựng Windows được hỗ trợ bỏ qua ánh xạ khi chuyển toàn bộ lên GPU; các cách đặt khác dùng đường mmap mặc định.",
       label: "Mmap/Mlock",
-      hint: "Cách đọc trọng số từ ổ đĩa (--load-mode). Tự động là mặc định và để Unsloth chọn. mmap ánh xạ tệp, mlock giữ mô hình trong RAM, DirectIO đọc dần tệp, còn Không yêu cầu không dùng chế độ đặc biệt nào. Bộ nhớ mô hình, trong Cài đặt, sẽ ghi đè giá trị này khi được bật.",
+      hint: "Cách đọc trọng số từ ổ đĩa (--load-mode). Tự động là mặc định và để JrupertBAC chọn. mmap ánh xạ tệp, mlock giữ mô hình trong RAM, DirectIO đọc dần tệp, còn Không yêu cầu không dùng chế độ đặc biệt nào. Bộ nhớ mô hình, trong Cài đặt, sẽ ghi đè giá trị này khi được bật.",
     },
     chatTemplate: {
       label: "Mẫu trò chuyện",
@@ -8620,14 +8634,14 @@ export const vi = {
       tokens: "{tokens} token",
       autoCurrently: "Tự động, hiện là {tokens} token",
       diffusionNotApplied: "DiffusionGemma không áp dụng giá trị này. Nó đã định cỡ ngữ cảnh cho vừa bộ nhớ và đang chạy với {tokens} token.",
-      aboveUnifiedEstimate: "Vượt ước tính bộ nhớ trống của Unsloth ({tokens} token). Mô hình vẫn có thể nạp được, nhưng macOS có thể phải nén hoặc hoán đổi các ứng dụng khác và việc tạo có thể chậm lại.",
+      aboveUnifiedEstimate: "Vượt ước tính bộ nhớ trống của JrupertBAC ({tokens} token). Mô hình vẫn có thể nạp được, nhưng macOS có thể phải nén hoặc hoán đổi các ứng dụng khác và việc tạo có thể chậm lại.",
       exceedsVram: "Vượt quá dung lượng VRAM ước tính ({tokens} token). Mô hình có thể dùng RAM hệ thống.",
       npuHint: "Ngữ cảnh NPU dùng khi nạp mô hình. Tự động điều chỉnh theo RAM trống lúc nạp, tối đa 65.536 token hoặc giới hạn của mô hình.",
       npuExceedsEstimate: "Cửa sổ này vượt ước tính bộ nhớ trống lúc nạp ({tokens} token).",
     },
     gpuMemory: {
       label: "Bộ nhớ GPU",
-      defaultHint: "Unsloth điều chỉnh mô hình và ngữ cảnh cho vừa GPU của bạn.",
+      defaultHint: "JrupertBAC điều chỉnh mô hình và ngữ cảnh cho vừa GPU của bạn.",
       manualHint: "tự đặt số Lớp GPU.",
       gpuLayers: "Lớp GPU",
       gpuLayersHint: "Số lớp giữ trên GPU (--gpu-layers); phần còn lại chạy trên CPU. Tự động chia sao cho vừa VRAM.",
@@ -8636,7 +8650,7 @@ export const vi = {
     },
     gpus: {
       label: "GPU",
-      hint: "Unsloth tự động chọn GPU. Đánh dấu ở đây sẽ giới hạn chỉ dùng các GPU đó.",
+      hint: "JrupertBAC tự động chọn GPU. Đánh dấu ở đây sẽ giới hạn chỉ dùng các GPU đó.",
       orderHint: "Thứ tự ở đây là thứ tự mô hình nhận các GPU.",
       keepOne: "Hãy chọn ít nhất một GPU.",
       splitPercentHint: "Số bên cạnh mỗi GPU là phần của nó trong mỗi lớp, tính theo phần trăm (--tensor-split).",
@@ -8652,16 +8666,16 @@ export const vi = {
     },
     diskOffload: {
       experts: "Expert trên ổ đĩa",
-      expertsHint: "Phần expert MoE được đọc từ ổ đĩa khi cần thay vì giữ trong bộ nhớ. Tiết kiệm bộ nhớ nhưng làm chậm việc tạo đáng kể. 0% giữ mọi expert trong bộ nhớ; Tự động để Unsloth quyết định.",
+      expertsHint: "Phần expert MoE được đọc từ ổ đĩa khi cần thay vì giữ trong bộ nhớ. Tiết kiệm bộ nhớ nhưng làm chậm việc tạo đáng kể. 0% giữ mọi expert trong bộ nhớ; Tự động để JrupertBAC quyết định.",
       ple: "PLE trên ổ đĩa",
-      pleHint: "Phần bảng nhúng theo từng lớp được đọc từ ổ đĩa thay vì giữ trong bộ nhớ. Tiết kiệm bộ nhớ, đổi lại tốc độ tạo giảm nhẹ. 0% giữ tất cả trong bộ nhớ; Tự động để Unsloth quyết định.",
+      pleHint: "Phần bảng nhúng theo từng lớp được đọc từ ổ đĩa thay vì giữ trong bộ nhớ. Tiết kiệm bộ nhớ, đổi lại tốc độ tạo giảm nhẹ. 0% giữ tất cả trong bộ nhớ; Tự động để JrupertBAC quyết định.",
       label: "Chuyển tải ra ổ đĩa",
-      defaultHint: "Unsloth chỉ đọc các phần của mô hình từ ổ đĩa khi mô hình không vừa bộ nhớ.",
+      defaultHint: "JrupertBAC chỉ đọc các phần của mô hình từ ổ đĩa khi mô hình không vừa bộ nhớ.",
       manualHint: "đặt lượng mỗi phần nằm trên ổ đĩa.",
     },
     advanced: {
       label: "Cài đặt nâng cao",
-      hint: "Tùy chọn bổ sung cho cách nạp mô hình. Unsloth đã chọn cài đặt tốt nhất cho thiết bị của bạn, nên hầu hết trường hợp không cần đến.",
+      hint: "Tùy chọn bổ sung cho cách nạp mô hình. JrupertBAC đã chọn cài đặt tốt nhất cho thiết bị của bạn, nên hầu hết trường hợp không cần đến.",
       showAria: "Hiện cài đặt nâng cao",
     },
     vision: {
@@ -8681,7 +8695,7 @@ export const vi = {
     batch: {
       mlxBatchHint: "Số token lời nhắc tối đa mà một bước prefill đọc qua các câu trả lời bắt đầu cùng lúc. Để trống để đọc mọi câu trả lời đang chờ cùng lúc. Giá trị thấp hơn giữ ít bộ nhớ hơn mỗi lúc; dưới kích thước lô vi mô, các câu trả lời được đọc lần lượt.",
       mlxCacheRamHint: "Bộ nhớ tính bằng MiB dành để tái sử dụng lời nhắc trước đó, để cuộc trò chuyện quay lại không phải đọc lại. Để trống để dùng mặc định (15% bộ nhớ GPU được dùng); 0 tắt tính năng này. Phần này được trừ vào bộ nhớ mà mô hình và ngữ cảnh có thể dùng.",
-      mlxMicroBatchHint: "Số token lời nhắc mỗi bước prefill đọc. Để trống để dùng mặc định (2048). Giá trị lớn hơn đọc lời nhắc dài nhanh hơn nhưng dùng nhiều bộ nhớ hơn; khi expert được đọc từ ổ đĩa, bước của chính Unsloth là mức tối đa được dùng.",
+      mlxMicroBatchHint: "Số token lời nhắc mỗi bước prefill đọc. Để trống để dùng mặc định (2048). Giá trị lớn hơn đọc lời nhắc dài nhanh hơn nhưng dùng nhiều bộ nhớ hơn; khi expert được đọc từ ổ đĩa, bước của chính JrupertBAC là mức tối đa được dùng.",
       batchSize: "Kích thước lô",
       batchSizeAria: "Kích thước lô lời nhắc",
       microBatchSize: "Kích thước lô vi mô",
@@ -8707,7 +8721,7 @@ export const vi = {
       label: "Giải mã suy đoán",
       mlxHint: "Tạo nhanh hơn. Tự động dùng mô hình nháp đầu tiên có trong bộ nhớ đệm (head MTP hoặc trợ lý, rồi DFlash2, DFlash, DSpark, EAGLE-3), điều chỉnh độ dài nháp cho máy này và chỉ tạo nháp khi việc đó nhanh hơn. Chọn một loại để buộc dùng. Mọi mô hình nháp cũng sao chép văn bản lặp lại; Ngram sao chép mà không cần mô hình nháp. Mô hình nháp được đọc từ bộ nhớ đệm Hugging Face cục bộ, không bao giờ tải xuống.",
       draftTokens: "Token nháp",
-      mlxDraftTokensHint: "Số token mỗi bản nháp: tới độ sâu của mô hình nháp (3 với head MTP), mỗi bước tạo đúng chừng này token nháp, kể cả khi giải mã thường nhanh hơn (bản sao văn bản lặp lại sẽ thay bản nháp khi cho kết quả tốt hơn). Vượt độ sâu đó, hoặc với Ngram, đây là mức trần và Unsloth giải mã thường khi tạo nháp chậm hơn. Để trống để Unsloth điều chỉnh cho máy này.",
+      mlxDraftTokensHint: "Số token mỗi bản nháp: tới độ sâu của mô hình nháp (3 với head MTP), mỗi bước tạo đúng chừng này token nháp, kể cả khi giải mã thường nhanh hơn (bản sao văn bản lặp lại sẽ thay bản nháp khi cho kết quả tốt hơn). Vượt độ sâu đó, hoặc với Ngram, đây là mức trần và JrupertBAC giải mã thường khi tạo nháp chậm hơn. Để trống để JrupertBAC điều chỉnh cho máy này.",
       draftTokensAria: "Số token nháp của giải mã suy đoán",
       drafter: "Mô hình nháp",
       drafterHint: "Một mô hình nháp từ bộ nhớ đệm Hugging Face cục bộ phù hợp với mô hình này. Tự động dùng head riêng của mô hình hoặc mô hình nháp đầu tiên trong bộ nhớ đệm được đặt tên cho nó.",
@@ -8794,7 +8808,7 @@ export const vi = {
     extraArgs: {
       label: "Đối số bổ sung",
       hint: "Được truyền thẳng cho llama-server sau các cài đặt ở trên, nên mọi giá trị được đặt ở cả hai nơi sẽ lấy theo đây.",
-      quotingHint: "Đặt trong dấu ngoặc kép các giá trị có khoảng trắng hoặc dấu gạch chéo ngược. Không có shell nào được chạy, nên $HOME, ; và | là ký tự bình thường. Các cờ do Unsloth quản lý, như mô hình và cổng, sẽ bị từ chối.",
+      quotingHint: "Đặt trong dấu ngoặc kép các giá trị có khoảng trắng hoặc dấu gạch chéo ngược. Không có shell nào được chạy, nên $HOME, ; và | là ký tự bình thường. Các cờ do JrupertBAC quản lý, như mô hình và cổng, sẽ bị từ chối.",
       aria: "Đối số bổ sung cho llama-server",
       countOne: "1 đối số",
       countOther: "{count} đối số",
@@ -8826,7 +8840,7 @@ export const vi = {
         spacesAround: "Hãy xóa khoảng trắng quanh \"{token}\". llama-server đọc chúng như một phần của cờ.",
         equalsForm: "llama-server không đọc \"{flag}=value\". Hãy viết {flag} và giá trị của nó thành hai đối số.",
         setByControl: "{flag} được đặt bởi {control} ở trên và không thể truyền ở đây.",
-        managed: "{flag} do Unsloth quản lý và không thể truyền ở đây.",
+        managed: "{flag} do JrupertBAC quản lý và không thể truyền ở đây.",
         requestScoped: "{flag} chỉ đặt giá trị mặc định ở đây. Cài đặt lấy mẫu cho một cuộc trò chuyện nằm trong cài đặt của cuộc trò chuyện đó.",
         requestScopedApi: "{flag} là giá trị mặc định của mô hình này cho các yêu cầu API không chỉ định nó. Các cuộc trò chuyện dùng cài đặt riêng của chúng.",
         strippedGpuSelection: "{flags} sẽ bị xóa: lựa chọn GPU ở trên quyết định cách phân bổ. Đặt Bộ nhớ GPU thành Mặc định để tự truyền.",
@@ -8926,7 +8940,7 @@ export const vi = {
     },
     sections: {
       recommended: "Đề xuất",
-      unsloth: "Unsloth",
+      unsloth: "JrupertBAC",
       other: "Mô hình khác",
       npu: "NPU",
       exported: "Đã xuất",
@@ -9109,7 +9123,7 @@ export const vi = {
       effort: "Mức nỗ lực",
     },
     toasts: {
-      notAudioModel: "{model} chưa phải là mô hình âm thanh mà Unsloth có thể chạy. Trang Âm thanh liệt kê các dòng mô hình được hỗ trợ.",
+      notAudioModel: "{model} chưa phải là mô hình âm thanh mà JrupertBAC có thể chạy. Trang Âm thanh liệt kê các dòng mô hình được hỗ trợ.",
       npuLoadFailed: "Không thể nạp mô hình này trên NPU",
       mlxMacOnly: "Mô hình MLX chỉ chạy trên máy Mac dùng Apple Silicon, nên không thể nạp trên máy tính này.",
       alreadyDownloaded: "{model} đã được tải xuống",
@@ -9280,9 +9294,9 @@ export const vi = {
     },
     folderStatus: {
       permissionMac: "Cấp quyền trong Cài đặt hệ thống > Quyền riêng tư & Bảo mật > Tệp và thư mục, rồi làm mới danh sách.",
-      permissionWindows: "Kiểm tra quyền bảo mật của thư mục, hoặc cho phép Unsloth trong Controlled Folder Access, rồi làm mới danh sách.",
+      permissionWindows: "Kiểm tra quyền bảo mật của thư mục, hoặc cho phép JrupertBAC trong Controlled Folder Access, rồi làm mới danh sách.",
       permission: "Kiểm tra quyền của thư mục, rồi làm mới danh sách.",
-      denied: "Unsloth không được phép đọc thư mục này",
+      denied: "JrupertBAC không được phép đọc thư mục này",
       partial: "Không thể đọc một số mô hình trong thư mục này",
       missing: "Thư mục này không còn tồn tại",
       missingHint: "Thư mục đã bị di chuyển, đổi tên hoặc nằm trên ổ đĩa chưa được kết nối.",
@@ -9450,9 +9464,9 @@ export const vi = {
     workingFolder: {
       title: "Thư mục làm việc",
       description: "Nơi các công cụ mã và tệp chạy cho mọi cuộc trò chuyện trong dự án này.",
-      managedFolder: "Thư mục do Unsloth quản lý",
+      managedFolder: "Thư mục do JrupertBAC quản lý",
       chosenHint: "Các công cụ đọc và ghi tệp tại đây.",
-      managedHint: "Unsloth lưu tệp của dự án này trong một thư mục riêng.",
+      managedHint: "JrupertBAC lưu tệp của dự án này trong một thư mục riêng.",
       branch: "Nhánh {name}",
       copyPath: "Sao chép đường dẫn thư mục",
       pathCopied: "Đã sao chép đường dẫn thư mục",
@@ -9462,7 +9476,7 @@ export const vi = {
       change: "Đổi thư mục",
       choose: "Chọn thư mục",
       reselect: "Hãy chọn lại thư mục để thử lại, hoặc dùng thư mục được quản lý.",
-      remoteHint: "Chọn thư mục ở đây chỉ hoạt động trên máy tính này khi truy cập từ xa đang tắt. Nếu không, hãy dùng Unsloth Desktop hoặc thư mục được quản lý.",
+      remoteHint: "Chọn thư mục ở đây chỉ hoạt động trên máy tính này khi truy cập từ xa đang tắt. Nếu không, hãy dùng JrupertBAC Desktop hoặc thư mục được quản lý.",
       ownerOnly: "Chỉ chủ sở hữu mới có thể chọn thư mục làm việc cục bộ.",
       unavailable: "Không thể chọn thư mục với kết nối này.",
       changeFailed: "Không thể thay đổi thư mục làm việc",
@@ -9480,7 +9494,7 @@ export const vi = {
       chooseLocal: "Chọn một thư mục cục bộ",
       description: "Giữ các tài liệu được hỗ trợ luôn đồng bộ để cuộc trò chuyện tìm kiếm. Liên kết không cấp quyền chỉnh sửa tệp gốc.",
       unavailableDesktop: "Không thể chọn thư mục với kết nối này. Bạn vẫn có thể tải tài liệu lên.",
-      unavailableWeb: "Mở Unsloth Desktop để thêm thư mục nguồn. Bạn vẫn có thể tải tài liệu lên.",
+      unavailableWeb: "Mở JrupertBAC Desktop để thêm thư mục nguồn. Bạn vẫn có thể tải tài liệu lên.",
     },
     sources: {
       title: "Nguồn",

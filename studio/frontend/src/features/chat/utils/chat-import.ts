@@ -919,7 +919,7 @@ export async function importConversationsFromSource(
     }
     if (!found) {
       throw new Error(
-        `${source.name} has no chats in it. Use the zip from ChatGPT or Claude's Export data, or one exported from Unsloth.`,
+        `${source.name} has no chats in it. Use the zip from ChatGPT or Claude's Export data, or one exported from JrupertBAC.`,
       );
     }
     report();

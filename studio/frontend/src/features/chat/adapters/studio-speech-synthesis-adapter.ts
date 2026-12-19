@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Copyright 2026-present the Unsloth AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
 
+import { takeReadSelection } from "../voice/read-aloud-selection";
 import { TTS_MAX_TOKENS } from "@/features/audio/audio-workspace-constants";
 import { authFetch } from "@/features/auth";
 import { useVoiceSettingsStore } from "@/features/settings/stores/voice-settings-store";
@@ -316,13 +317,13 @@ function readAloudError(
 ): Error {
   if (/no model loaded|not an audio model/i.test(detail)) {
     return new Error(
-      "No Unsloth speech model is loaded. Open Audio › Text to Speech and load one, then try again.",
+      "No JrupertBAC speech model is loaded. Open Audio › Text to Speech and load one, then try again.",
     );
   }
   // The named model was unloaded after the listing (an image or video load, or idle unload).
   if (model && /downloaded but not loaded|is not loaded/i.test(detail)) {
     return new Error(
-      "The Unsloth speech model for read aloud is no longer loaded. Load it again in Audio › Text to Speech.",
+      "The JrupertBAC speech model for read aloud is no longer loaded. Load it again in Audio › Text to Speech.",
     );
   }
   // Only this 404 is about the voice; another one (a model hidden from the account) must not
@@ -694,7 +695,11 @@ export class StudioSpeechSynthesisAdapter implements SpeechSynthesisAdapter {
   ): SpeechSynthesisAdapter.Utterance {
     const routed = routeSpeech(spokenText);
     const voice = routed?.voice ?? null;
-    const text = markdownToSpeechText(stripSearchImageTokens(routed ? routed.text : spokenText));
+    // After routing: the reply picks the voice, the selection is what gets read.
+    const selected = takeReadSelection();
+    const text = markdownToSpeechText(
+      stripSearchImageTokens(selected ?? (routed ? routed.text : spokenText)),
+    );
     const subscribers = new Set<() => void>();
 
     const handleEnd = (
@@ -772,7 +777,7 @@ export class StudioSpeechSynthesisAdapter implements SpeechSynthesisAdapter {
     const trySystemVoice = (spoken: string, unavailable: () => void, fallback = false) => {
       const play = (native: boolean) => {
         if (fallback) {
-          toast.info("No Unsloth speech model is loaded, so this device's voice is reading.");
+          toast.info("No JrupertBAC speech model is loaded, so this device's voice is reading.");
         }
         speakWithSystemVoice(spoken, native);
         for (const handler of subscribers) handler();

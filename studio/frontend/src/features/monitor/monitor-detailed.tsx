@@ -504,8 +504,8 @@ export function SystemSection({
       >
         <h2 className="px-5 pt-4 pb-3 text-ui-13 font-medium text-foreground">
           {processes.length === 1
-            ? "1 Unsloth process"
-            : `${processes.length} Unsloth processes`}
+            ? "1 JrupertBAC process"
+            : `${processes.length} JrupertBAC processes`}
         </h2>
         <div className="min-w-0 overflow-x-auto pb-2">
           <table className="w-full border-collapse text-ui-12">

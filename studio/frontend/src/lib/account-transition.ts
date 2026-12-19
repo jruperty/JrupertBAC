@@ -247,7 +247,7 @@ function deleteAccountDatabase(
     request.onblocked = () =>
       reject(
         new Error(
-          "Close other Unsloth tabs and retry signing in to clear the previous account's data.",
+          "Close other JrupertBAC tabs and retry signing in to clear the previous account's data.",
         ),
       );
   });

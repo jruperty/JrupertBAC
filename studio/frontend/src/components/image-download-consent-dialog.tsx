@@ -76,7 +76,7 @@ function DownloadHeading({
             ? model
             : cached
               ? `${model} is already on this device. These additional files are needed to create images.`
-              : `Unsloth needs these files to create images with ${model}.`}
+              : `JrupertBAC needs these files to create images with ${model}.`}
       </DialogDescription>
     </DialogHeader>
   );

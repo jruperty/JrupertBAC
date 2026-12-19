@@ -108,7 +108,7 @@ export function CorsOriginsSection() {
   return (
     <SettingsSection
       title="Browser access (CORS)"
-      description="Let a web page on another address, such as one running on localhost, call Unsloth from the browser. Unsloth Desktop itself is always allowed. Command-line tools and servers don't need this."
+      description="Let a web page on another address, such as one running on localhost, call JrupertBAC from the browser. JrupertBAC Desktop itself is always allowed. Command-line tools and servers don't need this."
     >
       {error ? (
         <p className="py-1.5 text-xs leading-snug text-destructive">{error}</p>
@@ -120,7 +120,7 @@ export function CorsOriginsSection() {
             Blocked just now
           </p>
           <p className="text-xs text-muted-foreground leading-relaxed">
-            These pages tried to reach Unsloth and your browser was refused.
+            These pages tried to reach JrupertBAC and your browser was refused.
             Allow only the ones you recognise.
           </p>
           <div className="mt-1 divide-y divide-border/50">

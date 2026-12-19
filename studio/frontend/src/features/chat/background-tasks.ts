@@ -147,7 +147,7 @@ const STOPPED_BY: Record<string, string> = {
   model: "Stopped by the model",
   chat_deleted: "Stopped",
   account: "Stopped when the account was disabled",
-  shutdown: "Stopped when Unsloth shut down",
+  shutdown: "Stopped when JrupertBAC shut down",
   ceiling: "Stopped at the background time limit",
 };
 

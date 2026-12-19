@@ -108,7 +108,7 @@ export function StudioVersionSection({
   }, [owned]);
 
   return (
-    <SettingsSection title="Unsloth" hideHeading={true}>
+    <SettingsSection title="JrupertBAC" hideHeading={true}>
       <SettingsRow label={t("settings.about.studioVersion")}>
         <code className="font-mono text-xs text-muted-foreground">
           {unslothVersion}

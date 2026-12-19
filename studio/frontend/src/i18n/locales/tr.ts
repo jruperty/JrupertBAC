@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Copyright 2026-present the Unsloth AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
+// Copyright 2026-present the JrupertBAC AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
 
 import type { DeepPartialMessageTree } from "../types";
 import type { en } from "./en.ts";
@@ -73,7 +73,7 @@ export const tr = {
     materialLiquid3d: "Liquid Glass 3D",
     materialMacos: "macOS sistem camı",
     materialMacosNote: "macOS’un yarı saydam pencere malzemesini kullanır, böylece masaüstünüz arkadan görünür.",
-    materialNativeFailed: "Unsloth Desktop’ın bu sürümü macOS malzemesini kullanamıyor. Açmak için uygulamayı güncelleyin.",
+    materialNativeFailed: "JrupertBAC Desktop’ın bu sürümü macOS malzemesini kullanamıyor. Açmak için uygulamayı güncelleyin.",
     glassTheme: "Cam teması",
     materialStyle: "Stil",
     materialMenus: "Cam menüler",
@@ -86,18 +86,18 @@ export const tr = {
     lensShrink: "Küçült",
   },
   linkMenu: {
-    openInBrowser: "Unsloth tarayıcısında aç",
+    openInBrowser: "JrupertBAC tarayıcısında aç",
     openExternal: "Harici tarayıcıda aç",
     copyLink: "Bağlantıyı kopyala",
     saveLinkAs: "Bağlantıyı farklı kaydet…",
-    alwaysInBrowser: "Bağlantıları her zaman Unsloth tarayıcısında aç",
+    alwaysInBrowser: "Bağlantıları her zaman JrupertBAC tarayıcısında aç",
     linkCopied: "Bağlantı kopyalandı",
     copyFailed: "Kopyalanamadı.",
     saveFailed: "Dosya kaydedilemedi.",
     openFile: "Dosyayı aç",
     openDefaultApp: "Varsayılan uygulamada aç",
     openWith: "Birlikte aç",
-    unslothBrowser: "Unsloth tarayıcısı",
+    unslothBrowser: "JrupertBAC tarayıcısı",
     newChat: "Yeni sohbet",
     browserTab: "Yeni tarayıcı sekmesi",
     saveAs: "Farklı kaydet…",
@@ -189,22 +189,22 @@ export const tr = {
       siteInvalid: "example.com veya *.example.com gibi bir site girin.",
     },
     agent: {
-      working: "Unsloth bu sekmede geziniyor",
-      waiting: "Unsloth tarayıcıda yanıtınızı bekliyor (sohbet: {chat})",
+      working: "JrupertBAC bu sekmede geziniyor",
+      waiting: "JrupertBAC tarayıcıda yanıtınızı bekliyor (sohbet: {chat})",
       otherChat: "başka bir sohbet",
       show: "Göster",
       stop: "Durdur",
       allow: "İzin ver",
       deny: "Reddet",
       ask: {
-        open: "Unsloth şu siteyi açsın mı: {host}?",
-        signIn: "Unsloth şu sitede oturum açsın mı: {host}?",
-        submit: "Unsloth bu formu şu sitede göndersin mi: {host}?",
-        click: "Unsloth şu sitede “{name}” öğesine tıklasın mı: {host}?",
-        history: "Unsloth tarama geçmişinizi okusun mu?",
-        script: "Unsloth bu betiği şu sitede çalıştırsın mı: {host}?",
+        open: "JrupertBAC şu siteyi açsın mı: {host}?",
+        signIn: "JrupertBAC şu sitede oturum açsın mı: {host}?",
+        submit: "JrupertBAC bu formu şu sitede göndersin mi: {host}?",
+        click: "JrupertBAC şu sitede “{name}” öğesine tıklasın mı: {host}?",
+        history: "JrupertBAC tarama geçmişinizi okusun mu?",
+        script: "JrupertBAC bu betiği şu sitede çalıştırsın mı: {host}?",
         pointer:
-          "Unsloth şu sitenin tuval gibi etiketsiz bölümlerine tıklasın mı: {host}?",
+          "JrupertBAC şu sitenin tuval gibi etiketsiz bölümlerine tıklasın mı: {host}?",
       },
       step: {
         open: "Açılıyor: {detail}",
@@ -309,7 +309,7 @@ export const tr = {
     openLinksSettingDescription:
       "Sohbetteki bağlantıların açılacağı yer: varsayılan tarayıcınız veya konuşmanın yanındaki tarayıcıda bir sekme. Yerel adreslere giden bağlantılar her zaman varsayılan tarayıcınızda açılır.",
     linkDestinationDefault: "Varsayılan tarayıcı",
-    linkDestinationPanel: "Unsloth tarayıcısı",
+    linkDestinationPanel: "JrupertBAC tarayıcısı",
     openFilesSetting: "Dosyaları tarayıcıda aç",
     openFilesSettingDescription:
       "Eklediğiniz PDF, Office dosyaları, HTML ve metin gibi belgeler önizleme penceresi yerine konuşmanın yanındaki bir tarayıcı sekmesinde açılır.",
@@ -369,7 +369,7 @@ export const tr = {
     importBookmarksDoneMany: "{count} yer imi içe aktarıldı.",
     importBookmarksNone: "Bu dosyada yeni yer imi yok.",
     importBookmarksPartial:
-      "{count} yer imi içe aktarıldı, ancak {leftOut} tanesi sığmadı: Unsloth en fazla {max} yer imi saklar.",
+      "{count} yer imi içe aktarıldı, ancak {leftOut} tanesi sığmadı: JrupertBAC en fazla {max} yer imi saklar.",
     importBookmarksFailed:
       "Bu dosya okunamadı. Bir tarayıcıdan dışa aktarılmış yer imi HTML dosyası seçin.",
     downloadsTitle: "İndirilenler",
@@ -418,7 +418,7 @@ export const tr = {
     importHistoryDoneOne: "{count} ziyaret içe aktarıldı.",
     importHistoryDoneMany: "{count} ziyaret içe aktarıldı.",
     importHistoryNone: "Bu dosyada yeni ziyaret yok.",
-    importHistoryPartial: "{count} içe aktarıldı, ancak daha eski {leftOut} ziyaret dışarıda bırakıldı: Unsloth'un sakladığı süreyi veya ziyaret sayısını aşıyorlar.",
+    importHistoryPartial: "{count} içe aktarıldı, ancak daha eski {leftOut} ziyaret dışarıda bırakıldı: JrupertBAC'un sakladığı süreyi veya ziyaret sayısını aşıyorlar.",
     importHistoryFailed: "Dosya okunamadı. Safari veya Google Takeout'tan dışa aktarılmış bir History.json dosyası seçin.",
     downloadSiteAllow: "Her zaman izin ver",
     downloadSiteAllowAll: "Programlara da izin ver",
@@ -467,7 +467,7 @@ export const tr = {
     annotationScreenshotsNever: "Hiçbir zaman ekleme",
     clearDataSetting: "Tarama verilerini temizle",
     clearDataSettingDescription:
-      "Tarama geçmişini, indirme geçmişini ve önbelleğe alınmış sayfaları temizler. Sayfalar, çerezleri ve site verilerini yalnızca Unsloth yeniden yüklenene kadar saklar.",
+      "Tarama geçmişini, indirme geçmişini ve önbelleğe alınmış sayfaları temizler. Sayfalar, çerezleri ve site verilerini yalnızca JrupertBAC yeniden yüklenene kadar saklar.",
     manage: "Yönet",
     fullView: {
       enter: "Tam görünüme geç",
@@ -562,7 +562,7 @@ export const tr = {
       openFailed: "Açılamadı: {name}",
       wrap: "Satırları kaydır",
       reactNeedsNode:
-        "React önizlemeleri için Node.js 20.19 veya daha yeni bir sürüm gerekir. Yüklü değilse kurun, ardından Unsloth kurulumunu yeniden çalıştırın.",
+        "React önizlemeleri için Node.js 20.19 veya daha yeni bir sürüm gerekir. Yüklü değilse kurun, ardından JrupertBAC kurulumunu yeniden çalıştırın.",
       reactFailed:
         "Bu önizleme hazırlanamadı. Yeniden denemek için tekrar çalıştırın.",
     },
@@ -671,7 +671,7 @@ export const tr = {
         "{host}, ziyaretçilerden insan olduklarını kanıtlamalarını istiyor; uygulama içi görünüm bunu burada yapamaz. Bunun yerine tarayıcınızda açın.",
       botCheckDescriptionWeb:
         "{host}, ziyaretçilerden insan olduklarını kanıtlamalarını istiyor; uygulama içi görünüm bunu burada yapamaz. Tarayıcınızda veya sayfayı açabilen {app} uygulamasında açın.",
-      desktopApp: "Unsloth Desktop",
+      desktopApp: "JrupertBAC Desktop",
       resubmit:
         "Bu sayfa bir formdan geldi. Yeniden yüklemek formu tekrar gönderir ve yaptığı işlemi yineleyebilir.",
       upload:
@@ -694,7 +694,7 @@ export const tr = {
       blockedLocal:
         "Bu yerel adres burada açılamaz. Açmak için adres çubuğuna yazın.",
       studioAddress:
-        "Bu, Unsloth'un kendi adresi olduğundan tarayıcı panelinde açılamaz.",
+        "Bu, JrupertBAC'un kendi adresi olduğundan tarayıcı panelinde açılamaz.",
       clearDataSettingDescription:
         "Tarama geçmişini, indirme geçmişini, önbelleğe alınmış sayfaları ve sayfaların sakladığı çerezlerle site verilerini temizler; bu da sitelerdeki oturumlarınızı kapatır.",
       clearDataDescription:
@@ -729,15 +729,15 @@ export const tr = {
       anyApp: "Bilgisayar kullanımı",
       anyAppDescription: "Modellerin ekranı görmesine ve <b>fareyi ve klavyeyi</b> kontrol etmesine izin verin. Sohbetler başlamadan, yeni bir uygulama kullanmadan ve riskli bir işlemden önce izin ister. Ekran görüntüleri sohbet ettiğiniz modele gönderilir.",
       browser: "Tarayıcı",
-      desktopOnlyDescription: "Bilgisayar kullanımı Unsloth masaüstü uygulamasında çalışır. Açmak için bu ayarları orada açın.",
-      browserDescription: "Modellerin Unsloth'un tarayıcı panelinde sayfaları açmasına, okumasına ve sizin yerinize tıklayıp yazmasına izin verin.",
+      desktopOnlyDescription: "Bilgisayar kullanımı JrupertBAC masaüstü uygulamasında çalışır. Açmak için bu ayarları orada açın.",
+      browserDescription: "Modellerin JrupertBAC'un tarayıcı panelinde sayfaları açmasına, okumasına ve sizin yerinize tıklayıp yazmasına izin verin.",
       screen: "Ekranı görme",
       screenDescription: "macOS bunu \"Screen & System Audio Recording\" altında ister.",
       input: "Fareyi ve klavyeyi kullanma",
       inputDescription: "macOS bunu \"Erişilebilirlik\" altında ister.",
       allowed: "İzin verildi",
       allow: "İzin ver",
-      restartNote: "Sistem Ayarları'nda ikisine de izin verdikten sonra Unsloth'u yeniden başlatın.",
+      restartNote: "Sistem Ayarları'nda ikisine de izin verdikten sonra JrupertBAC'u yeniden başlatın.",
       coordinates: "Model nasıl işaret eder",
       coordinatesDescription: "Otomatik, model ailesine göre seçer. Tıklamalar yanlış yere denk geliyorsa değiştirin.",
       coordinatesAuto: "Otomatik",
@@ -766,7 +766,7 @@ export const tr = {
     },
   },
   managedEngines: {
-    strataFullInstall: "Strata için Unsloth’un tam kurulumu gerekir.",
+    strataFullInstall: "Strata için JrupertBAC’un tam kurulumu gerekir.",
     useLlamaCpp: "llama.cpp kullan",
     gpu: "GPU'lar",
     gpuHelp: "Kullanılacak GPU'ları seçin.",
@@ -810,7 +810,7 @@ export const tr = {
     strataParallelHelp: "Strata'nın aynı anda yanıtladığı istek sayısı. Otomatik, bunu GPU'ya göre ayarlar. Bazı modeller istekleri tek tek yanıtlar.",
     default: "Varsayılan",
     installRequired: "kurulum gerekli",
-    ownerRequired: "Bu motoru kurması için Unsloth sahibine başvurun.",
+    ownerRequired: "Bu motoru kurması için JrupertBAC sahibine başvurun.",
     cancelInstall: "Kurulumu iptal et",
     installed: "Kurulu: {version}",
     repair: "Onar",
@@ -825,8 +825,8 @@ export const tr = {
     confirmSized:
       "{engine} {version} kurulsun mu? İndirme boyutu yaklaşık {size}.",
     wslSetup:
-      "Windows'ta {engine}, Unsloth'un kurduğu özel bir WSL2 ortamında çalışır. Bir kez yönetici izni isteği ve muhtemelen yeniden başlatma bekleyin.",
-    wslReady: "Windows'ta {engine}, Unsloth'un özel WSL2 ortamında çalışır.",
+      "Windows'ta {engine}, JrupertBAC'un kurduğu özel bir WSL2 ortamında çalışır. Bir kez yönetici izni isteği ve muhtemelen yeniden başlatma bekleyin.",
+    wslReady: "Windows'ta {engine}, JrupertBAC'un özel WSL2 ortamında çalışır.",
     wslRestart:
       "WSL2'yi açmayı tamamlamak için Windows'u yeniden başlatın, ardından yeniden Kur'a tıklayın.",
     background: "Arka planda kurulur.",
@@ -850,10 +850,10 @@ export const tr = {
     copied: "Komut kopyalandı",
     copyFailed: "Komut kopyalanamadı",
     copiedRunIt:
-      "Komut kopyalandı. Unsloth'u çalıştıran bilgisayarda bir terminalde çalıştırın, ardından Yüksek'e geçin.",
-    ownerOnly: "Yalnızca sahip, Unsloth'u çalıştıran bilgisayardan kurabilir.",
+      "Komut kopyalandı. JrupertBAC'u çalıştıran bilgisayarda bir terminalde çalıştırın, ardından Yüksek'e geçin.",
+    ownerOnly: "Yalnızca sahip, JrupertBAC'u çalıştıran bilgisayardan kurabilir.",
     running:
-      "Kuruluyor. Unsloth'u çalıştıran bilgisayardaki parola veya yönetici izni isteğini onaylayın…",
+      "Kuruluyor. JrupertBAC'u çalıştıran bilgisayardaki parola veya yönetici izni isteğini onaylayın…",
     succeeded:
       "İşletim sistemi korumalı alanı hazır. Korumalı alan Yüksek açık.",
     stillUnavailable:
@@ -1055,7 +1055,7 @@ export const tr = {
     hideFromSidebar: "Kenar çubuğundan gizle",
     christmasTitle: "Mutlu bayramlar",
     winterTitle: "Kar yağsın",
-    christmasDescription: "Unsloth bayram için süslendi.",
+    christmasDescription: "JrupertBAC bayram için süslendi.",
     winterDescription: "Soğuk aylar için sakin bir kış görünümü.",
     globeHint: "Sallamak için kar küresine tıklayın",
     chooseTheme: "Bir tatil teması seç",
@@ -1117,7 +1117,7 @@ export const tr = {
   picker: {
     unifiedTightFit: "Sınırda",
     unifiedTightFitHint:
-      "Bu Mac'te daha kısa bir bağlamla yüklenebilir veya daha yavaş çalışabilir.",
+      "Bu bilgisayarda daha kısa bir bağlamla yüklenebilir veya daha yavaş çalışabilir.",
     residentToRun: "çalıştırmak için",
     residentToRunHint:
       "Yükleme denetiminin çalışırken gerektirdiği GPU belleği",
@@ -1198,7 +1198,7 @@ export const tr = {
       troubleshooting: "Sorun Giderme",
       systemStatus: "Sistem Durumu",
       sendFeedback: "Geri Bildirim Gönder",
-      about: "Unsloth Hakkında",
+      about: "JrupertBAC Hakkında",
     },
     find: {
       label: "Sayfada bul",
@@ -1219,7 +1219,7 @@ export const tr = {
     alpha: "ALPHA",
     beta: "BETA",
     brand: "unsloth",
-    product: "Unsloth",
+    product: "JrupertBAC",
     accountMenu: "Hesap menüsü: {name}",
     updateAvailable: "Güncelleme var",
     resize: {
@@ -1228,7 +1228,7 @@ export const tr = {
       drag: "Yeniden boyutlandırmak için sürükleyin",
     },
     aria: {
-      home: "Unsloth ana sayfası",
+      home: "JrupertBAC ana sayfası",
       closeSidebar: "Kenar çubuğunu kapat",
       openSidebar: "Kenar çubuğunu aç",
       resizeSidebar: "Kenar çubuğunu yeniden boyutlandır veya daralt",
@@ -1602,7 +1602,7 @@ export const tr = {
       signInNameSave: "Adı kaydet",
       title: "Hesaplar",
       description:
-        "Özel Unsloth hesapları oluşturun. Yeni kullanıcılar tek kullanımlık bir kurulum koduyla oturum açar ve bir parola seçer.",
+        "Özel JrupertBAC hesapları oluşturun. Yeni kullanıcılar tek kullanımlık bir kurulum koduyla oturum açar ve bir parola seçer.",
       username: "Kullanıcı adı",
       create: "Hesap oluştur",
       createDescription:
@@ -1662,7 +1662,7 @@ export const tr = {
     title: "Ayarlar",
     dialog: {
       title: "Ayarlar",
-      description: "Unsloth tercihlerinizi yönetin.",
+      description: "JrupertBAC tercihlerinizi yönetin.",
       closeAriaLabel: "Ayarları kapat",
       searchPlaceholder: "Ayarlarda ara…",
       searchNoResults: "Ayar bulunamadı.",
@@ -1784,7 +1784,7 @@ export const tr = {
       showGeneratedMediaDescription:
         "Görseller, Video ve Ses sayfalarından gelen görseller, videolar ve sesler.",
       showFineTunesDescription:
-        "Unsloth'ta eğittiğiniz veya dışa aktardığınız modeller.",
+        "JrupertBAC'ta eğittiğiniz veya dışa aktardığınız modeller.",
       deletingSection: "Silme",
       confirmDelete: "Silmeden önce onayla",
       confirmDeleteDescription:
@@ -1811,14 +1811,14 @@ export const tr = {
       storageError: "Kitaplık depolama alanı okunamadı.",
       locationsSection: "Diskteki dosyalar",
       locationsDescription:
-        "Unsloth'un her dosya türünü nerede sakladığı. Kitaplık klasörleri diskteki klasörler değil, Unsloth içindeki etiketlerdir. İnce ayarlı modeller ve dışa aktarmalar, eğitim ve sohbetler bunlara yol üzerinden başvurduğu için oldukları yerde kalır.",
+        "JrupertBAC'un her dosya türünü nerede sakladığı. Kitaplık klasörleri diskteki klasörler değil, JrupertBAC içindeki etiketlerdir. İnce ayarlı modeller ve dışa aktarmalar, eğitim ve sohbetler bunlara yol üzerinden başvurduğu için oldukları yerde kalır.",
       locationUploads: "Kitaplık yüklemeleri",
       locationExports: "Dışa aktarmalar",
       revealFailed: "Dosya yöneticisi açılamadı",
       locationReset: "Sıfırla",
       locationMoveTitle: "Yeni bir klasöre taşı: {name}",
       locationMoveDescription:
-        "Herhangi bir klasör seçin. Klasörde zaten dosyalar varsa Unsloth içinde kendi klasörünü oluşturur. Burada bulunan her şey de taşınır.",
+        "Herhangi bir klasör seçin. Klasörde zaten dosyalar varsa JrupertBAC içinde kendi klasörünü oluşturur. Burada bulunan her şey de taşınır.",
       locationMoveAction: "Buraya taşı",
       locationMoving: "Taşınıyor: {name}…",
       locationMoved: "Taşındı: {name}",
@@ -1851,11 +1851,11 @@ export const tr = {
     importExport: {
       title: "İçe ve dışa aktarma",
       description:
-        "Diğer uygulamalardaki sohbetleri ve projeleri Unsloth’a aktar. Kendi içeriklerini de istediğin yerde kullanmak için dışa aktar.",
+        "Diğer uygulamalardaki sohbetleri ve projeleri JrupertBAC’a aktar. Kendi içeriklerini de istediğin yerde kullanmak için dışa aktar.",
       syncSection: "Otomatik eşitleme",
       keepInSync: "İçe aktarılan içerikleri eşitle",
       syncOn:
-        "İçe aktarım yaptığın uygulamaları {minutes} dakikada bir ve Unsloth açıldığında kontrol eder.",
+        "İçe aktarım yaptığın uygulamaları {minutes} dakikada bir ve JrupertBAC açıldığında kontrol eder.",
       syncPaused: "Eşitleme duraklatıldı. İçerik seçimlerin kaydedildi.",
       syncSaveFailed: "Otomatik eşitleme ayarı değiştirilemedi.",
       contentToSync: "Eşitlenecek içerik",
@@ -1875,7 +1875,7 @@ export const tr = {
       chatCountOne: "1 sohbet",
       nothingFound: "{source} kaynağında hiçbir konuşma bulunamadı.",
       saveSelection: "Kaydet",
-      unslothRow: "Başka bir Unsloth kurulumu",
+      unslothRow: "Başka bir JrupertBAC kurulumu",
       otherApps: "Diğer uygulamalar",
       selectTitle: "İçe aktarılacak öğeleri seç",
       selectDescription:
@@ -1883,24 +1883,24 @@ export const tr = {
       toolsSetup: "Araçlar ve kurulum",
       mcpServersShort: "MCP sunucuları",
       instructions: "Talimatlar",
-      instructionsDetail: "{path} içeriğini Unsloth belleğine ekle",
-      instructionsAlready: "Zaten Unsloth belleğinde",
+      instructionsDetail: "{path} içeriğini JrupertBAC belleğine ekle",
+      instructionsAlready: "Zaten JrupertBAC belleğinde",
       instructionsInfo:
-        "Talimatlar, Ayarlar > Kişiselleştirme bölümündeki belleğine eklenir. Unsloth bunları her sohbette okur. Talimatları oradan düzenleyebilir veya kaldırabilirsin.",
+        "Talimatlar, Ayarlar > Kişiselleştirme bölümündeki belleğine eklenir. JrupertBAC bunları her sohbette okur. Talimatları oradan düzenleyebilir veya kaldırabilirsin.",
       mcpServers: "MCP sunucuları ({count})",
       mcpServersInfo:
-        "Sunucular, Unsloth içindeki MCP sunucuları listesine kapalı olarak eklenir. Her sunucu ancak sen açtığında çalışır.",
+        "Sunucular, JrupertBAC içindeki MCP sunucuları listesine kapalı olarak eklenir. Her sunucu ancak sen açtığında çalışır.",
       mcpAlready: "Zaten eklendi",
       projects: "Projeler ({count})",
       projectsDetail: "Mevcut proje klasörlerini kullan",
       projectsInfo:
-        "Sohbetlerin için kullandığın her klasör bir Unsloth projesine dönüşür. Seçilmeyen projeler otomatik eşitlemeye de dahil edilmez.",
+        "Sohbetlerin için kullandığın her klasör bir JrupertBAC projesine dönüşür. Seçilmeyen projeler otomatik eşitlemeye de dahil edilmez.",
       chatSessions: "Sohbet oturumları ({count})",
       chatSessionsDetail: "Seçtiğin projelerdeki konuşmalar",
       chatSessionsRecents: "Son sohbetler “Son kullanılanlar”a eklenir",
       chatSessionsInfo:
         "Mesajları, araç çağrılarını ve sonuçlarını, ayrıca yapıştırılan görselleri içerir. Yeniden içe aktarırsan yalnızca yeni içerik eklenir.",
-      importToUnsloth: "Unsloth’a aktar",
+      importToUnsloth: "JrupertBAC’a aktar",
       setupImported: "{source} kaynağındaki yapılandırma içe aktarıldı.",
       addedInstructions: "Talimatlar belleğe eklendi.",
       addedMcpServer: "1 MCP sunucusu kapalı olarak eklendi.",
@@ -1930,7 +1930,7 @@ export const tr = {
         "Projeleri, arşivlenen sohbetleri, bir zaman aralığını ve biçimi seç.",
       exportTitle: "Dışa aktarılacak öğeleri seç",
       exportDescription:
-        "İndirilen dosyaya nelerin ekleneceğini seç. Unsloth içindeki veriler değişmez.",
+        "İndirilen dosyaya nelerin ekleneceğini seç. JrupertBAC içindeki veriler değişmez.",
       exportProjectsDetail: "Projeler ve proje dışındaki sohbetler",
       exportArchived: "Arşivlenen sohbetler ({count})",
       exportArchivedDetail: "Arşivlediğin sohbetleri dahil et",
@@ -2045,7 +2045,7 @@ export const tr = {
         },
         logOut: {
           label: "Oturumu kapat",
-          description: "Unsloth oturumunuzu kapatın",
+          description: "JrupertBAC oturumunuzu kapatın",
         },
         approveToolRequest: {
           label: "İsteği onayla",
@@ -2275,14 +2275,14 @@ export const tr = {
       osIsolation: "İşletim sistemi korumalı alanı ({backend})",
       softwareSafeguards: "Yazılım güvenlik önlemleri",
       noReason:
-        "Burada henüz hiçbir işletim sistemi korumalı alanı çalışmıyor, bu yüzden Unsloth bunun yerine her çağrıyı denetler.",
+        "Burada henüz hiçbir işletim sistemi korumalı alanı çalışmıyor, bu yüzden JrupertBAC bunun yerine her çağrıyı denetler.",
       runsInCmd:
         "Git Bash Windows korumalı alanında başlatılamadığı için cmd.exe içinde çalışır.",
       loadError: "Korumalı alan durumu yüklenemedi",
       saveError: "Korumalı alan ayarı kaydedilemedi",
       prepareError: "Bu bilgisayar hazırlanamadı",
       unsupported:
-        "Bu Unsloth sunucusu henüz korumalı alan durumunu bildirmiyor. Buradan yönetmek için Unsloth'u güncelleyin.",
+        "Bu JrupertBAC sunucusu henüz korumalı alan durumunu bildirmiyor. Buradan yönetmek için JrupertBAC'u güncelleyin.",
       windowsSection: "Windows korumalı alanı (önizleme)",
       windowsDescription:
         "Microsoft'un MXC korumalı alanı. Windows'a yerleşik kapsayıcıyı veya kapsayıcı içermeyen Windows sürümlerinde bir yedek çözümü kullanır.",
@@ -2296,11 +2296,11 @@ export const tr = {
       optInNotNeeded:
         "Yerleşik kapsayıcı çalıştığı için bu bilgisayarda gerekli değil.",
       disclosure:
-        "Yedek çözüm, her yeniden başlatmadan sonra tekrarlanması gereken tek seferlik bir yönetici adımı (Bu bilgisayarı hazırla) gerektirir. Bir araç çalışırken Unsloth ona gereken klasörlere geçici erişim verir. MXC hâlâ bir önizlemedir, bir güvenlik sınırı değildir.",
+        "Yedek çözüm, her yeniden başlatmadan sonra tekrarlanması gereken tek seferlik bir yönetici adımı (Bu bilgisayarı hazırla) gerektirir. Bir araç çalışırken JrupertBAC ona gereken klasörlere geçici erişim verir. MXC hâlâ bir önizlemedir, bir güvenlik sınırı değildir.",
       lockedDacl: "UNSLOTH_MXC_ALLOW_DACL_FALLBACK tarafından ayarlandı",
       grantsLabel: "Daha hızlı araç başlatma",
       grantsDescription:
-        "Unsloth'un kendi çalışma zamanı klasörlerine salt okunur erişimi çağrılar arasında korur. Kapalıyken her çağrı birkaç saniye daha yavaş başlar.",
+        "JrupertBAC'un kendi çalışma zamanı klasörlerine salt okunur erişimi çağrılar arasında korur. Kapalıyken her çağrı birkaç saniye daha yavaş başlar.",
       lockedGrants: "UNSLOTH_MXC_PERSISTENT_READ_GRANTS tarafından ayarlandı",
       memoryLabel: "Bellek sınırı",
       memoryDescription:
@@ -2323,7 +2323,7 @@ export const tr = {
       prepDeclined: "Yönetici izni isteği reddedildi.",
       prepFailed: "Hazırlama başarısız oldu.",
       setupLabel: "İşletim sistemi korumalı alanı",
-      setupCommandHint: "Bunu Unsloth'u çalıştıran bilgisayarda çalıştırın:",
+      setupCommandHint: "Bunu JrupertBAC'u çalıştıran bilgisayarda çalıştırın:",
       macosBuiltIn:
         "macOS'ta yerleşik bir korumalı alan bulunduğundan yüklenecek bir şey yok.",
       setupKeywords:
@@ -2354,13 +2354,13 @@ export const tr = {
       levelHigh: "Yüksek",
       levelLow: "Düşük",
       levelHighShort: "Python ve Terminal'e işletim sistemi yalıtımı ekler",
-      editorMcpWarning: "{name} MCP, korumalı alan düzeyi yüksek olsa bile kodu uygulamanın izinleriyle Unsloth’un korumalı alanı dışında çalıştırır. Bu kod, projenizin dışındaki dosyalara erişebilir.",
+      editorMcpWarning: "{name} MCP, korumalı alan düzeyi yüksek olsa bile kodu uygulamanın izinleriyle JrupertBAC’un korumalı alanı dışında çalıştırır. Bu kod, projenizin dışındaki dosyalara erişebilir.",
       levelLowShort: "Yalnızca yazılım. Riskli kod önce onay ister",
       levelFullAccessNote:
         "Tam erişim korumalı alanı kapatır. Başka bir düzey seçtiğinizde bu ayar yeniden geçerli olur.",
       learnMore: "Daha fazla bilgi",
       managedNote:
-        "İşletim sistemi korumalı alanını bu Unsloth sunucusunun sahibi ayarlar.",
+        "İşletim sistemi korumalı alanını bu JrupertBAC sunucusunun sahibi ayarlar.",
       trustedFoldersTitle: "Güvenilen klasörler",
       trustedFoldersLabel: "Sormadan çalıştır",
       trustedFoldersDescription: "Python ve Terminal bu klasörlerdeki dosyaları onay istemeden okuyabilir ve çalıştırabilir, yalnızca kendi sohbetlerinizde. Bu klasörlere yazmak yine onay ister. Her satıra bir klasör.",
@@ -2372,7 +2372,7 @@ export const tr = {
       trustedFoldersInvalidPathError: "Yolunda satır sonu veya başında ya da sonunda boşluk bulunan klasörler eklenemez.",
     },
     debugging: {
-      description: "Unsloth günlüklerini uygulamadan çıkmadan okuyun.",
+      description: "JrupertBAC günlüklerini uygulamadan çıkmadan okuyun.",
       logSection: "Günlük dosyası",
       source: "Günlük dosyası",
       sourceHint:
@@ -2422,9 +2422,9 @@ export const tr = {
       openLogsFolderFailed: "Günlükler klasörü açılamadı.",
       exportFailed: "Günlükler indirilemedi.",
       exportTooOld:
-        "Çalışan Unsloth arka ucu günlükleri dışa aktarmak için çok eski. Bu arka ucu güncelleyip yeniden başlatın.",
+        "Çalışan JrupertBAC arka ucu günlükleri dışa aktarmak için çok eski. Bu arka ucu güncelleyip yeniden başlatın.",
       exportForbidden:
-        "Tüm günlükleri indirmek için oturum açılmış bir Unsloth oturumu gerekir. API anahtarı yeterli değildir.",
+        "Tüm günlükleri indirmek için oturum açılmış bir JrupertBAC oturumu gerekir. API anahtarı yeterli değildir.",
       keywords:
         "hata ayıklama günlük günlükler hata hatalar çökme sorun giderme tanılama başarısız debug log logs error crash traceback stack trace",
     },
@@ -2434,15 +2434,15 @@ export const tr = {
       dictation: {
         audioUploadTitle: "Kayıtla dikte et",
         audioUploadDescription:
-          "Tarayıcınız, doğrudan Unsloth içinde kayıt yapmak için güvenli bir bağlantı (HTTPS) gerektiriyor. Bu HTTP bağlantısında bunun yerine telefonunuzun ses kaydedicisini kullanın veya kayıtlı bir ses kaydı seçin. Unsloth sunucunuz sesi metne dönüştürür ve metni mesajınıza ekler.",
+          "Tarayıcınız, doğrudan JrupertBAC içinde kayıt yapmak için güvenli bir bağlantı (HTTPS) gerektiriyor. Bu HTTP bağlantısında bunun yerine telefonunuzun ses kaydedicisini kullanın veya kayıtlı bir ses kaydı seçin. JrupertBAC sunucunuz sesi metne dönüştürür ve metni mesajınıza ekler.",
         audioUploadChooseFile: "Kayıt seç",
         audioUploadRecord: "Ses kaydet",
         audioUploadIphoneHint:
           "iPhone'da Sesli Notlar'dan veya başka bir kayıt uygulamasından bir kayıt kaydedin, ardından burada seçin.",
         audioUploadServerModelNote:
-          "Normal dikte farklı bir motor kullansa bile bu kayıt, Unsloth sunucusunda yukarıda gösterilen yerel modeli kullanır.",
+          "Normal dikte farklı bir motor kullansa bile bu kayıt, JrupertBAC sunucusunda yukarıda gösterilen yerel modeli kullanır.",
         audioUploadAutomatic: "Otomatik",
-        audioUploadModelReady: "Bu Unsloth sunucusunda hazır",
+        audioUploadModelReady: "Bu JrupertBAC sunucusunda hazır",
         audioUploadRetryTitle: "Metne dönüştürülemedi: {file}",
         audioUploadRetry: "Metne dönüştürmeyi yeniden dene",
         audioUploadChooseModel:
@@ -2545,7 +2545,7 @@ export const tr = {
           "Aygıt adlarını göstermek için mikrofon erişimine izin verin",
         allowMicrophone: "Mikrofona izin ver",
         micAccessBlocked:
-          "Mikrofon erişimi engellendi. Bu Unsloth sayfası için mikrofon erişimine izin verin ve yeniden deneyin.",
+          "Mikrofon erişimi engellendi. Bu JrupertBAC sayfası için mikrofon erişimine izin verin ve yeniden deneyin.",
         micAccessBlockedDesktop:
           "Mikrofon erişimi engellendi. Yeniden deneyip İzin Ver'i seçin veya sistem gizlilik ayarlarınızda mikrofonu etkinleştirin.",
         micAccessUnsupported:
@@ -2621,7 +2621,7 @@ export const tr = {
         engineStudioDescription:
           "Ses › Metinden Konuşmaya bölümünde yüklenen bir modelle konuşur",
         engineSystem: "Sistem sesleri",
-        engineStudio: "Unsloth modeli",
+        engineStudio: "JrupertBAC modeli",
         engineCustom: "Özel uç nokta",
         engineCustomDescription:
           "Bağlantılarınızdaki OpenAI uyumlu bir TTS sunucusu (ör. Kokoro)",
@@ -2662,7 +2662,7 @@ export const tr = {
     },
     general: {
       title: "Genel",
-      description: "Unsloth için genel tercihler.",
+      description: "JrupertBAC için genel tercihler.",
       account: "Hesap",
       huggingFaceToken: "Hugging Face token'ı",
       huggingFaceTokenDescription:
@@ -2673,7 +2673,7 @@ export const tr = {
       checkingToken: "Token denetleniyor...",
       tokenValidated: "Token doğrulandı",
       password: "Parola",
-      passwordDescription: "Bu Unsloth hesabının parolasını değiştirin.",
+      passwordDescription: "Bu JrupertBAC hesabının parolasını değiştirin.",
       passwordDialog: {
         trigger: "Parolayı değiştir",
         title: "Parolayı değiştir",
@@ -2682,7 +2682,7 @@ export const tr = {
         setTrigger: "Uzak parolayı ayarla",
         setTitle: "Uzak parolayı ayarla",
         setDescription:
-          "Uzak tarayıcıların unsloth olarak oturum açarken kullanacağı parolayı seçin (en az {minLength} karakter). Unsloth Desktop App otomatik olarak oturum açmaya devam eder.",
+          "Uzak tarayıcıların unsloth olarak oturum açarken kullanacağı parolayı seçin (en az {minLength} karakter). JrupertBAC Desktop App otomatik olarak oturum açmaya devam eder.",
         setSubmit: "Parolayı ayarla",
         setting: "Ayarlanıyor...",
         setDone: "Parola ayarlandı.",
@@ -2705,7 +2705,7 @@ export const tr = {
       mlWarmup: {
         sectionTitle: "Başlangıç performansı",
         description: "Seçilen özellikleri ilk kullanımın daha hızlı olması için hazırlayın. Tüm seçenekler varsayılan olarak kapalıdır. Seçenekler ortak bağımlılıkları yükleyebilir ve boşta daha fazla RAM kullanabilir.",
-        restartRequired: "Değişiklikler Unsloth yeniden başlatıldıktan sonra uygulanır.",
+        restartRequired: "Değişiklikler JrupertBAC yeniden başlatıldıktan sonra uygulanır.",
         hardwareLabel: "Donanım algılama",
         hardwareDescription: "GPU'ları algılayın ve PyTorch'u hazırlayın.",
         textLabel: "Metin modelleri",
@@ -2794,27 +2794,33 @@ export const tr = {
           "kv cache context swap resume image video önbellek bağlam devam görüntü",
         apiOnly: "Yalnızca API tarafından yüklenen modelleri bellekten kaldır",
         apiOnlyDescription:
-          "Boştayken bellekten kaldırma, Unsloth'tan yüklediğiniz modeli bellekte bırakır ve yalnızca bir API isteğinin yüklediklerini boşaltır.",
+          "Boştayken bellekten kaldırma, JrupertBAC'tan yüklediğiniz modeli bellekte bırakır ve yalnızca bir API isteğinin yüklediklerini boşaltır.",
       },
       modelAliases: {
         sectionTitle: "Model takma adları (OpenAI API)",
         description:
           "API istemcilerinin modelin tam adı yerine kullanabileceği kısa adlar.",
-        namePlaceholder: "fast-chat",
+        namePlaceholder: "Takma ad, ör. qwen",
         nameAriaLabel: "Takma ad",
         modelAriaLabel: "Takma adın işaret ettiği model",
-        modelPlaceholder: "unsloth/Qwen3-4B-GGUF:Q4_K_M",
+        modelPlaceholder: "Bir model seçin veya kimlik yapıştırın",
         removeAriaLabel: "Takma adı kaldır",
+        loadingModels: "Modeller yükleniyor…",
+        noModels: "Henüz indirilmiş model yok",
+        loadedModels: "Yüklü",
         add: "Takma ad ekle",
         loadError: "Model takma adları yüklenemedi.",
         saveError: "Model takma adları kaydedilemedi.",
         contextLength: "Bağlam uzunluğu",
+        contextLengthHint: "Modelin tutabileceği token sayısı. Otomatik, bu model için kayıtlı çalıştırma ayarlarınız varsa onları kullanır; yoksa JrupertBAC bağlamı belleğinize göre ayarlar.",
         kvCacheType: "KV önbelleği türü",
+        kvCacheTypeHint: "Dikkat önbelleğinin ne kadar hassas saklandığı. q8_0 veya q4_0, küçük bir kalite kaybıyla belleğe daha fazla bağlam sığdırır. Otomatik, bu model için kayıtlı ayarlarınız varsa onları kullanır; yoksa JrupertBAC varsayılanı seçer.",
         speculativeDecoding: "Spekülatif kod çözme",
-        savedSetting: "Kayıtlı ayar",
+        speculativeDecodingHint: "Üretimi hızlandırmak için token'ları önceden taslak olarak hazırlar. Otomatik, bu model için kayıtlı ayarlarınız varsa onları kullanır; yoksa JrupertBAC varsayılanı seçer.",
+        savedSetting: "Otomatik",
         loadSettings: "Yükleme ayarları",
-        loadSettingsHint:
-          "Yalnızca GGUF modelleri için. Boş bırakılan alanlar modelin kayıtlı ayarlarını kullanır.",
+        fillFromSaved: "Kayıtlı ayardan doldur",
+        fillFromSavedLabel: "Bağlamı, KV önbelleğini ve spekülatif kod çözmeyi kopyalar",
       },
       previewSharing: {
         sectionTitle: "Önizleme paylaşımı",
@@ -2872,7 +2878,7 @@ export const tr = {
         fahrenheit: "Fahrenheit sıcaklıklar",
         fahrenheitDescription: "CPU ve GPU sıcaklıklarını °C yerine °F olarak göster.",
         time: "Saat",
-        timeDescription: "Unsloth'ta gösterilen tüm saatler için saat biçimi ve saat dilimi.",
+        timeDescription: "JrupertBAC'ta gösterilen tüm saatler için saat biçimi ve saat dilimi.",
         timeZoneSystem: "Sistem varsayılanı",
         timeZoneSearch: "Saat dilimlerinde ara",
         timeZoneNoResults: "Eşleşen saat dilimi yok",
@@ -2897,16 +2903,16 @@ export const tr = {
       },
       startup: {
         sectionTitle: "Başlangıç",
-        launchAtLogin: "Oturum açıldığında Unsloth'u çalıştır",
+        launchAtLogin: "Oturum açıldığında JrupertBAC'u çalıştır",
         launchAtLoginDescription:
-          "Oturum açtığınızda Unsloth'u arka planda başlatın. Siz açana kadar menü çubuğunda veya sistem tepsisinde kalır.",
+          "Oturum açtığınızda JrupertBAC'u arka planda başlatın. Siz açana kadar menü çubuğunda veya sistem tepsisinde kalır.",
         closeToTray: "Kapatınca sistem tepsisine küçült",
         closeToTrayDescription:
-          "Ana pencereyi kapattığınızda Unsloth'un ve sunucusunun arka planda çalışmaya devam etmesini sağlayın.",
+          "Ana pencereyi kapattığınızda JrupertBAC'un ve sunucusunun arka planda çalışmaya devam etmesini sağlayın.",
         closeToTraySaveError: "Sistem tepsisine küçültme ayarı güncellenemedi.",
         menuBarIcon: "Menü çubuğunda göster",
         menuBarIconDescription:
-          "Unsloth simgesini macOS menü çubuğunda gösterin. Gizlendiğinde Unsloth, oturum açılışında başladığında da dahil olmak üzere bunun yerine Dock'ta kalır.",
+          "JrupertBAC simgesini macOS menü çubuğunda gösterin. Gizlendiğinde JrupertBAC, oturum açılışında başladığında da dahil olmak üzere bunun yerine Dock'ta kalır.",
         menuBarIconSaveError: "Menü çubuğu simgesi ayarı güncellenemedi.",
         loadError: "Oturum açıldığında başlatma ayarı yüklenemedi.",
         saveError: "Oturum açıldığında başlatma ayarı güncellenemedi.",
@@ -2925,7 +2931,7 @@ export const tr = {
         sectionTitle: "Güç",
         keepAwake: "Bilgisayarı uyanık tut",
         keepAwakeDescription:
-          "Unsloth çalışırken bu bilgisayarın kendiliğinden uyku moduna geçmesini engeller. Ekran yine de kapanabilir.",
+          "JrupertBAC çalışırken bu bilgisayarın kendiliğinden uyku moduna geçmesini engeller. Ekran yine de kapanabilir.",
         keepAwakeKeywords: "uyku askıya alma bekleme hazırda bekletme güç sleep caffeinate",
         loadError: "Bilgisayarı uyanık tut ayarı yüklenemedi.",
         saveError: "Bilgisayarı uyanık tut ayarı güncellenemedi.",
@@ -2935,10 +2941,10 @@ export const tr = {
         sourceDescription:
           "Model merkezinin arama ve indirme yaptığı yer. Ağınızda Hugging Face engelliyse veya yavaşsa ModelScope'u seçin.",
         sourceFallback:
-          "ModelScope başlatılamadığı için Hugging Face kullanılıyor. Unsloth günlüklerini kontrol edin.",
+          "ModelScope başlatılamadığı için Hugging Face kullanılıyor. JrupertBAC günlüklerini kontrol edin.",
         autoSourceTitle: "Model kaynağı ModelScope olarak değiştirildi",
         autoSourceDescription:
-          "Hugging Face bölgenizde sık sık yavaş veya engelli olduğundan Unsloth artık modelleri ModelScope'tan indiriyor.",
+          "Hugging Face bölgenizde sık sık yavaş veya engelli olduğundan JrupertBAC artık modelleri ModelScope'tan indiriyor.",
         autoSourceAction: "Model kaynağı ayarlarını aç",
         sectionTitle: "Model merkezi",
         endpoint: "Hugging Face uç noktası",
@@ -3064,7 +3070,7 @@ export const tr = {
         menuSubtitle: "Dosya aramasını destekler",
         device: "Gömme aygıtı",
         deviceDescription:
-          "Gömme modelinin çalıştığı yer (tüm modeller için). GPU büyük belge kümelerini daha hızlı dizinler ancak Unsloth yeniden başlatılana kadar bir miktar VRAM'i kullanımda tutar.",
+          "Gömme modelinin çalıştığı yer (tüm modeller için). GPU büyük belge kümelerini daha hızlı dizinler ancak JrupertBAC yeniden başlatılana kadar bir miktar VRAM'i kullanımda tutar.",
         deviceAuto: "Otomatik",
         deviceCpu: "CPU",
         deviceGpu: "GPU",
@@ -3127,19 +3133,19 @@ export const tr = {
         action: "Tercihleri sıfırla",
         confirmTitle: "Tüm yerel tercihler sıfırlansın mı?",
         confirmDescription:
-          "Yalnızca yerel tercihleri temizler ve Unsloth'u yeniden yükler. Sohbetler, API erişimi ve veritabanında tutulan ayarlar korunur.",
+          "Yalnızca yerel tercihleri temizler ve JrupertBAC'u yeniden yükler. Sohbetler, API erişimi ve veritabanında tutulan ayarlar korunur.",
         confirmAction: "Sıfırla ve yeniden yükle",
       },
     },
     profile: {
       title: "Hesap",
-      description: "Profilinizin Unsloth'ta nasıl göründüğü.",
+      description: "Profilinizin JrupertBAC'ta nasıl göründüğü.",
       changePicture: "Profil resmini değiştir",
       uploadPhoto: "Fotoğraf yükle",
       removePhoto: "Kaldır",
       pictureOptions: "Profil resmi seçenekleri",
       displayName: "Görünen ad",
-      nickname: "Unsloth size nasıl hitap etsin?",
+      nickname: "JrupertBAC size nasıl hitap etsin?",
       nicknamePlaceholder: "Takma ad",
       nicknameSaved: "Tercih edilen ad kaydedildi",
       avatarShape: "Avatar şekli",
@@ -3170,12 +3176,12 @@ export const tr = {
       stats: {
         title: "İstatistikleriniz",
         subtitle:
-          "Aşağıdaki her şey kendi geçmişinizden hesaplanır. Hiçbir şey toplanmaz veya Unsloth'a gönderilmez.",
+          "Aşağıdaki her şey kendi geçmişinizden hesaplanır. Hiçbir şey toplanmaz veya JrupertBAC'a gönderilmez.",
         retry: "Yeniden dene",
         exportCsv: "CSV olarak dışa aktar",
         exportError: "Token kullanımınız dışa aktarılamadı",
         privacyNote:
-          "İstatistikler, Unsloth kurulumunuzda tutulan yerel sohbet, API kullanımı ve eğitim geçmişinden hesaplanır. API istemleri, yanıtları ve anahtarları istatistikler için asla saklanmaz. Hiçbir şey Unsloth'a veya herhangi bir üçüncü tarafa gönderilmez.",
+          "İstatistikler, JrupertBAC kurulumunuzda tutulan yerel sohbet, API kullanımı ve eğitim geçmişinden hesaplanır. API istemleri, yanıtları ve anahtarları istatistikler için asla saklanmaz. Hiçbir şey JrupertBAC'a veya herhangi bir üçüncü tarafa gönderilmez.",
         emptyChats:
           "Henüz sohbet veya API kullanımı yok. Bir sohbet başlatın veya kimliği doğrulanmış bir yerel API isteği yapın; istatistikleriniz burada görünecek.",
         lifetimeTokens: "Toplam token",
@@ -3207,7 +3213,7 @@ export const tr = {
         tokensIn: "Gönderilen token",
         tokensOut: "Üretilen token",
         totalTokens: "Toplam token",
-        studioChatTokens: "Unsloth Sohbet token'ları",
+        studioChatTokens: "JrupertBAC Sohbet token'ları",
         apiTokens: "API token'ları",
         cachedTokens: "Önbelleğe alınmış token",
         cachedValue: "{tokens} (girdinin %{percent} kadarı)",
@@ -3242,7 +3248,7 @@ export const tr = {
         description: "Bu sezon kenar çubuğunda tatil satırını gösterir.",
       },
       title: "Görünüm",
-      description: "Unsloth'un bu cihazda nasıl görüneceği.",
+      description: "JrupertBAC'un bu cihazda nasıl görüneceği.",
       themeFile: {
         title: "Tema dosyası",
         importLabel: "Tema içe aktar",
@@ -3270,7 +3276,7 @@ export const tr = {
         undone: "Önceki görünüm geri yüklendi",
         undoneWithoutBackground: "Önceki görünüm geri yüklendi ancak arka plan resmi geri getirilemedi.",
         fileTooLarge: "Bu dosya bir tema olamayacak kadar büyük.",
-        fileInvalid: "Bu dosya geçerli bir Unsloth teması değil.",
+        fileInvalid: "Bu dosya geçerli bir JrupertBAC teması değil.",
         copyCode: "Özel temayı kopyala veya dışa aktar",
         copyAction: "Kopyala",
         copyNeedsFile: "Yazı tipleri ve arka plan görseli yalnızca dışa aktarılan bir dosyaya sığar.",
@@ -3278,10 +3284,10 @@ export const tr = {
         copied: "Tema kopyalandı. Geri almak için Temayı içe aktar alanına yapıştırın.",
         copyFailed: "Tema kopyalanamadı.",
         importCode: "Temayı içe aktar",
-        pasteDescription: "Unsloth'tan kopyalanan bir temayı yapıştırın veya bir tema dosyası seçin.",
+        pasteDescription: "JrupertBAC'tan kopyalanan bir temayı yapıştırın veya bir tema dosyası seçin.",
         pastePlaceholder: "unsloth-theme-v1:{...}",
         pasteContinue: "Devam",
-        codeInvalid: "Bu, Unsloth'tan kopyalanmış bir tema değil.",
+        codeInvalid: "Bu, JrupertBAC'tan kopyalanmış bir tema değil.",
         change: {
           palette: "Renk teması",
           colors: "Renkler ve kontrast",
@@ -3294,7 +3300,7 @@ export const tr = {
           background: "Arka plan görseli",
         },
         warning: {
-          newerVersion: "Daha yeni bir Unsloth sürümüyle oluşturulmuş. Bu sürümün tanımadığı ayarlar atlandı.",
+          newerVersion: "Daha yeni bir JrupertBAC sürümüyle oluşturulmuş. Bu sürümün tanımadığı ayarlar atlandı.",
           unknownPalette: "Bilinmeyen renk teması “{palette}”, bunun yerine Standart kullanılıyor.",
           unknown: "Bilinmeyen ayar atlandı: {path}",
           invalid: "Geçersiz bir değer değiştirildi: {path}",
@@ -3306,26 +3312,26 @@ export const tr = {
         sectionTitle: "İşleme",
         label: "GPU ile işleme",
         description:
-          "Unsloth'u ekran kartınızla çizin. Otomatik, yalnızca sorunsuz çalıştığı bilinen sistemlerde kullanır. Değişiklikler Unsloth yeniden başlatıldıktan sonra uygulanır.",
+          "JrupertBAC'u ekran kartınızla çizin. Otomatik, yalnızca sorunsuz çalıştığı bilinen sistemlerde kullanır. Değişiklikler JrupertBAC yeniden başlatıldıktan sonra uygulanır.",
         auto: "Otomatik",
         on: "Açık",
         off: "Kapalı",
         oldWebkitWarning:
-          "Wayland üzerinde WebKitGTK {version}: Kesirli ölçekleme kullanılan NVIDIA sistemlerinde GPU ile işleme başlatma sırasında çökebilir (WebKit hatası 280210). Böyle olursa Unsloth kendiliğinden CPU ile işlemeye geri döner. WebKitGTK 2.50.4 üzerinde ölçülebilir bir hızlanma sağlamadı (her iki durumda da 8 fps), bu nedenle burada Açık önerilmez.",
+          "Wayland üzerinde WebKitGTK {version}: Kesirli ölçekleme kullanılan NVIDIA sistemlerinde GPU ile işleme başlatma sırasında çökebilir (WebKit hatası 280210). Böyle olursa JrupertBAC kendiliğinden CPU ile işlemeye geri döner. WebKitGTK 2.50.4 üzerinde ölçülebilir bir hızlanma sağlamadı (her iki durumda da 8 fps), bu nedenle burada Açık önerilmez.",
         oldDriverWarning:
-          "X11 üzerinde NVIDIA sürücüsü {version}: Sürücü 590 veya daha yeni olana kadar Unsloth GPU ile işlemeyi kapalı tutar. Eski sürücüler her karede bir dosya tanımlayıcısı sızdırır ve pencere birkaç dakika içinde çizim yapmayı durdurur.",
+          "X11 üzerinde NVIDIA sürücüsü {version}: Sürücü 590 veya daha yeni olana kadar JrupertBAC GPU ile işlemeyi kapalı tutar. Eski sürücüler her karede bir dosya tanımlayıcısı sızdırır ve pencere birkaç dakika içinde çizim yapmayı durdurur.",
         fallbackNote:
-          "GPU ile işleme bu sistemde başlatma sırasında çöktüğü için Unsloth CPU ile işleme kullanıyor.",
+          "GPU ile işleme bu sistemde başlatma sırasında çöktüğü için JrupertBAC CPU ile işleme kullanıyor.",
         tryAgain: "GPU'yu yeniden dene",
         envOverride:
           "{name} ortam değişkeniyle ayarlandı. Bu değişken kaldırılana kadar bu ayarın etkisi yoktur.",
         macNote:
           "macOS her zaman GPU ile işler. WebKit'te bunu kapatmak için desteklenen bir seçenek yoktur.",
-        restartPending: "Uygulamak için Unsloth'u yeniden başlatın.",
+        restartPending: "Uygulamak için JrupertBAC'u yeniden başlatın.",
         restartNow: "Şimdi yeniden başlat",
         loadError: "GPU ile işleme ayarı yüklenemedi.",
         saveError: "GPU ile işleme ayarı kaydedilemedi.",
-        restartError: "Unsloth yeniden başlatılamadı.",
+        restartError: "JrupertBAC yeniden başlatılamadı.",
       },
       theme: {
         title: "Görsel stil",
@@ -3337,7 +3343,7 @@ export const tr = {
       },
       palette: {
         label: "Tema",
-        description: "Unsloth genelinde açık ve koyu modda kullanılan renkler.",
+        description: "JrupertBAC genelinde açık ve koyu modda kullanılan renkler.",
         standard: "Standart",
         moreThemes: "Diğer temalar",
         christmas: "Mutlu bayramlar",
@@ -3433,7 +3439,7 @@ export const tr = {
         uiFontSize: {
           label: "Arayüz yazı tipi boyutu",
           description:
-            "Unsloth arayüzü için kullanılan temel boyutu ayarlayın.",
+            "JrupertBAC arayüzü için kullanılan temel boyutu ayarlayın.",
         },
         codeFontSize: {
           label: "Kod yazı tipi boyutu",
@@ -3466,7 +3472,7 @@ export const tr = {
       language: {
         title: "Dil",
         label: "Görüntüleme dili",
-        description: "Unsloth tarafından kullanılan dil.",
+        description: "JrupertBAC tarafından kullanılan dil.",
         autoDetect: "Otomatik algıla",
         search: "Dillerde ara",
         noResults: "Eşleşen dil yok",
@@ -3501,7 +3507,7 @@ export const tr = {
     resources: {
       title: "Sistem ve Motor",
       description:
-        "Bu Unsloth sunucusunun donanımını ve depolama alanını izleyin.",
+        "Bu JrupertBAC sunucusunun donanımını ve depolama alanını izleyin.",
       liveUpdates: "Canlı güncellemeler",
       floatingWindow: "Kayan pencere",
       monitorPage: "İzleme sayfası",
@@ -3513,7 +3519,7 @@ export const tr = {
       monitorWindowUnit: "dk",
       showFloatingWindow: "Kayan pencereyi göster",
       showFloatingWindowDescription:
-        "CPU, RAM ve GPU kullanımını Unsloth'un üzerinde ekranda tutun.",
+        "CPU, RAM ve GPU kullanımını JrupertBAC'un üzerinde ekranda tutun.",
       liveMonitor: {
         title: "Canlı izleyici",
         apiTitle: "API izleyici",
@@ -3528,15 +3534,15 @@ export const tr = {
         refreshRate: "Yenileme hızı",
         refreshRateDescription: "Kayan monitör açıkken bellek ve GPU kullanımını ne sıklıkla okur.",
         refreshEvery: "Her {seconds} sn",
-        unsloth: "Unsloth",
+        unsloth: "JrupertBAC",
         otherApps: "Diğer uygulamalar",
         otherInUse: "Diğer kullanım",
         freeLabel: "Boş",
-        unslothApp: "Unsloth uygulaması",
-        unslothShare: "Unsloth'un payını göster",
-        unslothShareDescription: "Belleği Unsloth'un kullandığı, diğer uygulamaların kullandığı ve boş olan kısımlara ayırır.",
+        unslothApp: "JrupertBAC uygulaması",
+        unslothShare: "JrupertBAC'un payını göster",
+        unslothShareDescription: "Belleği JrupertBAC'un kullandığı, diğer uygulamaların kullandığı ve boş olan kısımlara ayırır.",
         modelBreakdown: "Modele göre ayır",
-        modelBreakdownDescription: "Bellek çubuğundaki Unsloth payını yüklü her modele ve uygulamanın geri kalanına ayırır.",
+        modelBreakdownDescription: "Bellek çubuğundaki JrupertBAC payını yüklü her modele ve uygulamanın geri kalanına ayırır.",
         autoOpen: "Kayan izleyici otomatik açılır",
         autoOpenDescription: "API trafiği geldiğinde küçük bir panel açar.",
         cpu: "CPU",
@@ -3643,7 +3649,7 @@ export const tr = {
           hint: "llama-server dosyasını içeren llama.cpp klasörünü veya bu dosyanın build/bin altında bulunduğu bir derlemeyi seçin. Özel çalışma zamanı GGUF sohbeti, gömmeler ve desteklenen ses modelleri için kullanılır. Ortam değişkenleri yine önceliklidir.",
           automatic: "Otomatik (paketle gelen)",
           bundled:
-            "Unsloth tarafından kurulan llama.cpp çalışma zamanını kullanır.",
+            "JrupertBAC tarafından kurulan llama.cpp çalışma zamanını kullanır.",
           active:
             "Bir sonraki model yüklemesinde özel llama-server'ınız kullanılacak.",
           environmentManaged:
@@ -3672,7 +3678,7 @@ export const tr = {
           notInstalled:
             "Yönetilen bir llama.cpp kurulumu bulunamadı, bu nedenle değiştirilecek bir arka uç yok.",
           localLink:
-            "llama.cpp sizin bağladığınız yerel bir dizin olduğundan Unsloth onu değiştirmeyecek.",
+            "llama.cpp sizin bağladığınız yerel bir dizin olduğundan JrupertBAC onu değiştirmeyecek.",
           sourceBuild:
             "Bu llama.cpp kaynaktan derlendiği için arka ucu buradan değiştirilemez.",
           customPath:
@@ -3708,12 +3714,12 @@ export const tr = {
         multiModelDescriptionAlways:
           "Bir model yüklemek hiçbir zaman başka bir modeli bellekten kaldırmaz. Sığmayan bir model yüklenmez. Boşta otomatik bellekten kaldırma ve eğitim yine de bellek boşaltır.",
         multiModelHint:
-          "Sohbet, konuşma, görüntü ve video modellerini kapsar. Yüklü her sohbet modeli, kendi adını belirten istekleri yanıtlar. Birden fazla GPU varsa Unsloth yeni bir modeli başka hiçbir modelin kullanmadığı bir GPU'ya yerleştirmeye çalışır. “Sığdıklarında” yaklaşık 1 GB boş alan bırakır. Diğerlerinin yanına yüklenen bir model, onların boş bıraktığı belleği alır; bu nedenle daha kısa bir bağlamla başlayabilir. “Sığdıklarında” ve “Her zaman” başka bir GPU'daki modeli hiçbir zaman bellekten kaldırmaz.",
+          "Sohbet, konuşma, görüntü ve video modellerini kapsar. Yüklü her sohbet modeli, kendi adını belirten istekleri yanıtlar. Birden fazla GPU varsa JrupertBAC yeni bir modeli başka hiçbir modelin kullanmadığı bir GPU'ya yerleştirmeye çalışır. “Sığdıklarında” yaklaşık 1 GB boş alan bırakır. Diğerlerinin yanına yüklenen bir model, onların boş bıraktığı belleği alır; bu nedenle daha kısa bir bağlamla başlayabilir. “Sığdıklarında” ve “Her zaman” başka bir GPU'daki modeli hiçbir zaman bellekten kaldırmaz.",
         allowOversizedLoad: "Aşırı büyük model yüklemelerine izin ver",
         allowOversizedLoadDescription:
           "Bellek denetimi sığmayacaklarını söylese bile görüntü ve video modellerini yükleyin.",
         allowOversizedLoadHint:
-          "CPU ve GPU'nun tek bir bellek havuzunu paylaştığı sistemlerde (Apple Silicon, tümleşik GPU'lar) geçerlidir. Model ağırlıklarına ilişkin tahmini, işletim sistemine yer ayrıldıktan sonra kalan bellekten büyük olduğunda Unsloth yüklemeyi reddeder. Bu seçenek açıkken bu yüklemeler yine de denenir. Tahmin her iki yönde de yanlış olabilir: aşırı büyük bir yükleme başarısız olabilir, tüm belleği tüketebilir, bilgisayarın yoğun şekilde disk belleği kullanmasına veya yanıt vermemesine ya da Unsloth'un durmasına neden olabilir. Varsayılan olarak kapalıdır.",
+          "CPU ve GPU'nun tek bir bellek havuzunu paylaştığı sistemlerde (Apple Silicon, tümleşik GPU'lar) geçerlidir. Model ağırlıklarına ilişkin tahmini, işletim sistemine yer ayrıldıktan sonra kalan bellekten büyük olduğunda JrupertBAC yüklemeyi reddeder. Bu seçenek açıkken bu yüklemeler yine de denenir. Tahmin her iki yönde de yanlış olabilir: aşırı büyük bir yükleme başarısız olabilir, tüm belleği tüketebilir, bilgisayarın yoğun şekilde disk belleği kullanmasına veya yanıt vermemesine ya da JrupertBAC'un durmasına neden olabilir. Varsayılan olarak kapalıdır.",
         mediaIdleUnloadDescription:
           "Görüntü ve video modellerini bu kadar saniye boşta kaldıktan sonra bellekten kaldırarak VRAM'i boşaltın. 0 modelleri yüklü tutar, en az 60.",
         mlockVetoed:
@@ -3783,7 +3789,7 @@ export const tr = {
           label: "Önbellek dosyaları",
           description:
             "Önbelleklerde {size} var; bunun {reclaimable} kadarı şimdi temizlenebilir.",
-          hint: "Unsloth'un gerektiğinde yeniden oluşturduğu paket indirmeleri, derlenmiş çekirdekler ve aktarım önbellekleri. İndirilen modeller, projeler, sohbetler, ayarlar ve Hugging Face tokenınız burada asla temizlenmez.",
+          hint: "JrupertBAC'un gerektiğinde yeniden oluşturduğu paket indirmeleri, derlenmiş çekirdekler ve aktarım önbellekleri. İndirilen modeller, projeler, sohbetler, ayarlar ve Hugging Face tokenınız burada asla temizlenmez.",
           keywords:
             "önbellek önbellekler temizle sil arındır boş alan disk uv pip npm bun triton inductor cuda numba matplotlib vllm derlenmiş xet geçici cache",
           measuring: "Önbellek boyutları ölçülüyor...",
@@ -3805,7 +3811,7 @@ export const tr = {
           confirmDescription: "Bu işlem yaklaşık {size} alan boşaltır.",
           confirmOneTitle: "{name} temizlensin mi?",
           safety:
-            "Unsloth bir önbelleği bir sonraki ihtiyaç duyduğunda yeniden oluşturur. İndirilen modellere, projelere, sohbetlere, ayarlara ve Hugging Face tokenınıza dokunulmaz.",
+            "JrupertBAC bir önbelleği bir sonraki ihtiyaç duyduğunda yeniden oluşturur. İndirilen modellere, projelere, sohbetlere, ayarlara ve Hugging Face tokenınıza dokunulmaz.",
           hubCost:
             "Bu, model önbelleğidir. Temizlerseniz bu modeller bir sonraki kullanımınızda yeniden indirilir.",
           datasetsCost:
@@ -3828,7 +3834,7 @@ export const tr = {
             numba: "Numba derleme önbelleği",
             matplotlib: "Matplotlib yazı tipi önbelleği",
             vllm: "vLLM önbelleği",
-            unslothCompiled: "Unsloth derlenmiş modülleri",
+            unslothCompiled: "JrupertBAC derlenmiş modülleri",
             hfXet: "Hugging Face aktarım önbelleği",
             hfAssets: "Hugging Face varlık önbelleği",
             hfDatasets: "Hugging Face veri kümesi önbelleği",
@@ -3868,7 +3874,7 @@ export const tr = {
       vscodeNote:
         "VS Code bir istisnadır: bu komut, sunulan modeli VS Code'un Copilot Chat model listesine (chatLanguageModels.json) ekler.",
       intro:
-        "Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode ve diğer ajanları, Unsloth'un yerel olarak sunduğu bir modele tamamen çevrimdışı bağlar. OpenAI uyumlu bir sunucu çalıştırır ve ajanınızın yapılandırma dosyalarına asla dokunmaz.",
+        "Claude Code, Codex, DeepSeek Harness, Hermes, OpenClaw, OpenCode ve diğer ajanları, JrupertBAC'un yerel olarak sunduğu bir modele tamamen çevrimdışı bağlar. OpenAI uyumlu bir sunucu çalıştırır ve ajanınızın yapılandırma dosyalarına asla dokunmaz.",
       readDocs: "Belgeleri okuyun",
       copy: "Kopyala",
       copied: "Kopyalandı",
@@ -3893,17 +3899,17 @@ export const tr = {
       agentDocs: "{agent} kurulum belgelerini aç",
       copyGeneratedCommand: "Oluşturulan komutu kopyala",
       automaticSettingsNote:
-        "Herhangi bir bayrak ayarlamadıysanız Unsloth modelin önerilen ayarlarını otomatik olarak uygular.",
+        "Herhangi bir bayrak ayarlamadıysanız JrupertBAC modelin önerilen ayarlarını otomatik olarak uygular.",
       configurationNote:
         "Herhangi bir yapılandırmayı da değiştirebilirsiniz. Bayraklar için aşağıya veya",
       configurationDocs: "belgelere",
       configurationFlagsSuffix: "göz atın.",
       modelNote:
-        "Claude Code ve Codex, llama-server tarafından sunulan bir GGUF modeli veya bir MLX modeli gerektirir. Diğer ajanlar transformer tabanlı modelleri de kullanabilir; Unsloth'ta zaten yüklü olan modeli kullanmak için --model seçeneğini kaldırın.",
+        "Claude Code ve Codex, llama-server tarafından sunulan bir GGUF modeli veya bir MLX modeli gerektirir. Diğer ajanlar transformer tabanlı modelleri de kullanabilir; JrupertBAC'ta zaten yüklü olan modeli kullanmak için --model seçeneğini kaldırın.",
       subagent: {
         title: "Yerel bir modeli alt ajan olarak kullanın",
         description:
-          "{agent} ajanını mevcut modelinde tutun ve seçtiğiniz görevleri bu yerel Unsloth modeline devredin.",
+          "{agent} ajanını mevcut modelinde tutun ve seçtiğiniz görevleri bu yerel JrupertBAC modeline devredin.",
         setupCommand: "Kurulum komutu",
         copySetupCommand: "Alt ajan kurulum komutunu kopyala",
         usagePrompt: "Ardından {agent} içinde şunu yazın:",
@@ -3914,7 +3920,7 @@ export const tr = {
       quickstart: {
         title: "Komut oluştur",
         description:
-          "Unsloth'ta şu anda yüklü olan modelle bir ajan başlatın. Önce bir model yükleyin, ardından claude yerine aşağıdaki desteklenen ajanlardan herhangi birini yazın.",
+          "JrupertBAC'ta şu anda yüklü olan modelle bir ajan başlatın. Önce bir model yükleyin, ardından claude yerine aşağıdaki desteklenen ajanlardan herhangi birini yazın.",
         noneDetected: "PATH üzerinde desteklenen bir ajan CLI'ı bulunamadı.",
         installed: "Kurulu",
       },
@@ -3933,9 +3939,9 @@ export const tr = {
       options: {
         title: "Sık kullanılan seçenekler",
         description:
-          "Önce Unsloth bayrakları ayrıştırılır; tanınmayan her şey doğrudan ajana iletilir.",
+          "Önce JrupertBAC bayrakları ayrıştırılır; tanınmayan her şey doğrudan ajana iletilir.",
         model:
-          "Bir model seçin. --model belirtilmezse unsloth start, Unsloth'ta şu anda yüklü olan modeli kullanır ve yüklü model yoksa hata verir.",
+          "Bir model seçin. --model belirtilmezse unsloth start, JrupertBAC'ta şu anda yüklü olan modeli kullanır ve yüklü model yoksa hata verir.",
         contextLength:
           "İstenen bağlam uzunluğunu ayarlayın (diğer adı: --max-seq-length).",
         ggufVariant: "GGUF niceleme varyantını seçin.",
@@ -3946,11 +3952,11 @@ export const tr = {
         serve: "Otomatik yerel sunucuyu etkinleştirin veya devre dışı bırakın.",
         launch: "Ajanı başlatın veya yalnızca komutu ve ortamı yazdırın.",
         persist:
-          "Unsloth tarafından yönetilen ajan depolamasını çalıştırmalar arasında koruyun.",
+          "JrupertBAC tarafından yönetilen ajan depolamasını çalıştırmalar arasında koruyun.",
         asSubagent:
-          "Üst ajanı mevcut modelinde tutun ve Unsloth'u yerel bir alt ajan olarak kaydedin (Claude Code, Codex, OpenCode ve Pi).",
+          "Üst ajanı mevcut modelinde tutun ve JrupertBAC'u yerel bir alt ajan olarak kaydedin (Claude Code, Codex, OpenCode ve Pi).",
         apiKey:
-          "Unsloth API anahtarınızı girin (veya UNSLOTH_API_KEY değişkenini ayarlayın).",
+          "JrupertBAC API anahtarınızı girin (veya UNSLOTH_API_KEY değişkenini ayarlayın).",
         reasoning:
           "Sohbette akıl yürütmeyi kullanın: on, off veya auto. auto, modelin sohbet şablonunu izler; bu genellikle açık anlamına gelir.",
         reasoningEffort:
@@ -3958,14 +3964,14 @@ export const tr = {
         yolo: "Onay istemlerini atlayın. Yalnızca güvenilir ortamlarda kullanın.",
       },
       remote: {
-        title: "Uzak bir Unsloth'a bağlanın",
+        title: "Uzak bir JrupertBAC'a bağlanın",
         description:
-          "Başlatmadan önce bunları ayarlayarak unsloth start komutunu başka bir yerde çalışan bir Unsloth örneğine yönlendirin (veya --api-key seçeneğini doğrudan iletin):",
+          "Başlatmadan önce bunları ayarlayarak unsloth start komutunu başka bir yerde çalışan bir JrupertBAC örneğine yönlendirin (veya --api-key seçeneğini doğrudan iletin):",
       },
       passthrough: {
         title: "Ajan bağımsız değişkenlerini iletme",
         description:
-          "Unsloth bayraklarından sonraki bağımsız değişkenler ajanın kendisine iletilir, böylece resume gibi yerel komutlar çalışmaya devam eder:",
+          "JrupertBAC bayraklarından sonraki bağımsız değişkenler ajanın kendisine iletilir, böylece resume gibi yerel komutlar çalışmaya devam eder:",
       },
       dryRun: {
         title: "Başlatmadan önizleyin",
@@ -4093,9 +4099,9 @@ export const tr = {
         "kaydır kaydırma otomatik kaydırma izle takip et alta yapış atla akış oluşturma görünüm kilitle tut otomatik elle scroll autoscroll",
       replyNotification: "Yanıt tamamlandığında bildir",
       replyNotificationDescription:
-        "Unsloth simge durumundayken veya arka plandayken bir yanıt tamamlandığında sistem bildirimi gösterin.",
+        "JrupertBAC simge durumundayken veya arka plandayken bir yanıt tamamlandığında sistem bildirimi gösterin.",
       replyNotificationBlocked:
-        "Bildirimler engellenmiş. Tarayıcınızın veya sisteminizin ayarlarından Unsloth için bildirimlere izin verin, ardından yeniden deneyin.",
+        "Bildirimler engellenmiş. Tarayıcınızın veya sisteminizin ayarlarından JrupertBAC için bildirimlere izin verin, ardından yeniden deneyin.",
       replyNotificationKeywords:
         "bildir bildirim uyarı bitti tamamlandı hazır yanıt cevap arka plan simge durumu masaüstü ses notification",
       showLinkPreviews: "Bağlantı önizlemeleri",
@@ -4165,7 +4171,7 @@ export const tr = {
       toolResultLimitDescription:
         "Modelin okuduğu tek bir Python, Terminal veya MCP araç sonucunun karakter sayısı. Varsayılan: {count}.",
       toolResultLimitHint:
-        "Daha uzun Python ve Terminal çıktısı, modelin parça parça okuyabileceği bir dosyaya kaydedilir. Daha yüksek bir sınır Unsloth'ta çalışan modellere uygulanır ve küçük bağlam pencereleri yine daha azını alır. API modelleri, siz düşürmediğiniz sürece varsayılanı korur.",
+        "Daha uzun Python ve Terminal çıktısı, modelin parça parça okuyabileceği bir dosyaya kaydedilir. Daha yüksek bir sınır JrupertBAC'ta çalışan modellere uygulanır ve küçük bağlam pencereleri yine daha azını alır. API modelleri, siz düşürmediğiniz sürece varsayılanı korur.",
       toolResultLimitDefault: "{count} (varsayılan)",
       toolResultLimitLocked:
         "UNSLOTH_TOOL_RESULT_MAX_CHARS tarafından ayarlandı",
@@ -4298,7 +4304,7 @@ export const tr = {
       importFailed: "İçe aktarma başarısız oldu.",
       importFromSource: "{source} kaynağından içe aktar",
       importFromSourceDescription:
-        "{source} sohbetlerinizi, ait oldukları projeye göre gruplandırarak Unsloth'a kopyalayın.",
+        "{source} sohbetlerinizi, ait oldukları projeye göre gruplandırarak JrupertBAC'a kopyalayın.",
       importingAction: "İçe aktarılıyor...",
       importedSourceOneChat: "{source} kaynağından 1 sohbet içe aktarıldı.",
       importedSourceChatCount:
@@ -4306,12 +4312,12 @@ export const tr = {
       sourceUpdated: "{source} kaynağından {count} yeni mesaj eklendi.",
       sourceUpToDate: "{source} sohbetleri zaten güncel.",
       importedSourcePartial: "Bazı {source} sohbetleri içe aktarılamadı.",
-      importFromUnsloth: "Başka bir Unsloth kurulumundan içe aktar",
+      importFromUnsloth: "Başka bir JrupertBAC kurulumundan içe aktar",
       importFromUnslothDescription:
-        "Daha eski bir kurulum veya başka bir bilgisayardan alınmış bir kopya gibi başka bir Unsloth kurulumundaki sohbetleri ve projeleri birleştirin.",
+        "Daha eski bir kurulum veya başka bir bilgisayardan alınmış bir kopya gibi başka bir JrupertBAC kurulumundaki sohbetleri ve projeleri birleştirin.",
       importFromUnslothDialogDescription:
         "Sohbetler ve projeler sizinkilerin yanına kopyalanır. Aynı klasörü yeniden içe aktarmak yalnızca yeni olanları ekler.",
-      importFromUnslothFolder: "Unsloth klasörü",
+      importFromUnslothFolder: "JrupertBAC klasörü",
       importFromUnslothFolderHint:
         "studio.db dosyasını içeren klasör; genellikle diğer kurulumun ana klasöründeki .unsloth/studio.",
       importFromUnslothFound: "Bu bilgisayarda bulundu",
@@ -4528,12 +4534,12 @@ export const tr = {
       description: "Sağlayıcıları ve harici bağlantıları yönetin.",
     },
     remoteLan: {
-      toolsPaused: "Bu uzaktan erişim bağlantısında Unsloth araçları ve bağlı uygulamalar duraklatıldı.",
+      toolsPaused: "Bu uzaktan erişim bağlantısında JrupertBAC araçları ve bağlı uygulamalar duraklatıldı.",
       imagePaused: "Görsel oluştur da duraklatıldı.",
       allowToolCalls: "Araç çağrılarına izin ver",
       title: "Uzak ve LAN",
       description:
-        "Bu Unsloth'a diğer cihazlarınızdan yerel ağınız veya geçici bir herkese açık URL üzerinden erişin.",
+        "Bu JrupertBAC'a diğer cihazlarınızdan yerel ağınız veya geçici bir herkese açık URL üzerinden erişin.",
     },
     apiKeys: {
       requestUsage: {
@@ -4545,7 +4551,7 @@ export const tr = {
         description: "Bu bağlantının ilk token için ne kadar bekleyebileceği. Ayarlar sınırı, Ayarlar'daki uygulama geneli bekleme sınırını kullanır.",
       },
       title: "API",
-      description: "Unsloth'a OpenAI ve Anthropic uyumlu API üzerinden erişin.",
+      description: "JrupertBAC'a OpenAI ve Anthropic uyumlu API üzerinden erişin.",
       readDocs: "API belgelerini okuyun",
       noAccess: "Henüz API erişimi yok.",
       accessTokens: "Erişim tokenları",
@@ -4566,7 +4572,7 @@ export const tr = {
       expiresInDaysHint: "{n} gün içinde süresi dolar",
       accessFull: "Tam erişim",
       accessInference: "Yalnızca çıkarım",
-      accessFullHint: "Modelleri yükleme, indirme ve silme dahil tüm Unsloth API'sini kullanabilir",
+      accessFullHint: "Modelleri yükleme, indirme ve silme dahil tüm JrupertBAC API'sini kullanabilir",
       accessInferenceHint: "Yüklü modellerle sohbet edebilir ve onları listeleyebilir, ancak model yükleyemez, kaldıramaz, indiremez veya ayarları değiştiremez",
       accessInferenceBadge: "Çıkarım",
       accessError: "Bu anahtarın erişimi değiştirilemedi",
@@ -4592,7 +4598,7 @@ export const tr = {
       osWindows: "Windows",
       secureHttps: "Güvenli HTTPS",
       secureHttpsHint:
-        "0.0.0.0 bağlantı noktasına hâlâ her yerden erişilebilir. Tam güvenlik için Unsloth'u yalnızca bu HTTPS bağlantısını açığa çıkaracak şekilde --secure ile başlatın.",
+        "0.0.0.0 bağlantı noktasına hâlâ her yerden erişilebilir. Tam güvenlik için JrupertBAC'u yalnızca bu HTTPS bağlantısını açığa çıkaracak şekilde --secure ile başlatın.",
       copyTunnelUrl: "Tünel URL'sini kopyala",
       copySnippet: "Kod parçacığını kopyala",
       copy: "Kopyala",
@@ -4737,36 +4743,36 @@ export const tr = {
       mcp: {
         title: "Ajan erişimi (MCP)",
         description:
-          "Claude Code ve Codex gibi kodlama ajanlarının Unsloth'u MCP üzerinden kullanmasına izin verin.",
+          "Claude Code ve Codex gibi kodlama ajanlarının JrupertBAC'u MCP üzerinden kullanmasına izin verin.",
         enable: "Ajan bağlantılarına izin ver",
         enableDescription:
-          "/mcp/ uç noktasını Unsloth API anahtarı taşıyan isteklere sunar.",
+          "/mcp/ uç noktasını JrupertBAC API anahtarı taşıyan isteklere sunar.",
         lockedByEnv: "{name} tarafından ayarlandı.",
         loadError: "Ajan erişimi ayarları yüklenemedi.",
         saveError: "Ajan erişimi ayarı kaydedilemedi.",
         agent: "Ajan",
         exportKeyHint:
-          "Ajanı başlatmadan önce {name} değişkenini bir Unsloth API anahtarına ayarlayın.",
+          "Ajanı başlatmadan önce {name} değişkenini bir JrupertBAC API anahtarına ayarlayın.",
         configFileHint: "Bunu şu dosyaya ekleyin: {path}",
         keywords:
           "mcp model context protocol model bağlam protokolü ajanlar agents claude codex araçlar tools",
       },
     },
     mcp: {
-      title: "Unsloth MCP",
-      keyHint: "Ajanlar bir Unsloth API anahtarıyla oturum açar.",
+      title: "JrupertBAC MCP",
+      keyHint: "Ajanlar bir JrupertBAC API anahtarıyla oturum açar.",
       createKey: "API anahtarı oluştur",
       tools: {
         title: "Araçlar",
         count: "{total} araçtan {on} tanesi açık",
         choose: "Araçları seç",
-        dialogTitle: "Unsloth MCP araçları",
+        dialogTitle: "JrupertBAC MCP araçları",
         allTools: "Tüm araçlar",
         selectAll: "Tümünü seç",
         selectNone: "Hiçbirini seçme",
         description:
           "Açık bıraktığın her araç, ajanların başlamadan önce okuduğu şeye eklenir, bu yüzden ihtiyacın olmayanları kapat. Ajanlar kapalı bir aracı asla görmez ve ona yapılan çağrılar reddedilir. Zaten bağlı olan ajanlar değişikliği yeniden bağlandıklarında görür.",
-        saveError: "Unsloth MCP araç ayarı kaydedilemedi.",
+        saveError: "JrupertBAC MCP araç ayarı kaydedilemedi.",
         chatNote: "Sohbet hiçbir zaman {tools} almaz.",
         groups: {
           models: "Modeller",
@@ -4839,7 +4845,7 @@ export const tr = {
       title: "Hakkında",
       description:
         "Belgeler, sürüm notları, geri bildirim ve derleme bilgileri.",
-      studioVersion: "Unsloth Sürümü",
+      studioVersion: "JrupertBAC Sürümü",
       packageVersion: "Paket Sürümü",
       backendVersion: "Arka uç sürümü",
       desktopAppVersionUnavailable: "Kullanılamıyor",
@@ -4852,7 +4858,7 @@ export const tr = {
       engines: {
         title: "Motorlar",
         description:
-          "Unsloth'un modelleri çalıştırmak için kullandığı çalışma zamanları. Güncellemeler arka planda, yeniden başlatma gerekmeden kurulur.",
+          "JrupertBAC'un modelleri çalıştırmak için kullandığı çalışma zamanları. Güncellemeler arka planda, yeniden başlatma gerekmeden kurulur.",
         updatesLabel: "Motor güncellemeleri",
         notInstalled: "Kurulu değil",
         available: "{version} kullanılabilir",
@@ -4860,7 +4866,7 @@ export const tr = {
         updatesAvailable: "Güncellemeler var",
         checking: "Güncellemeler denetleniyor...",
         checkFailed: "Güncellemeler denetlenemedi. Daha sonra yeniden deneyin.",
-        unsupported: "Bu kurulumun motorları Unsloth dışında yönetiliyor.",
+        unsupported: "Bu kurulumun motorları JrupertBAC dışında yönetiliyor.",
         checkForUpdates: "Güncellemeleri denetle",
         update: "Güncelle",
         updating: "Güncelleniyor...",
@@ -4882,27 +4888,27 @@ export const tr = {
       reportIssue: "Sorun bildir",
       license: {
         sectionTitle: "Lisans",
-        studioLabel: "Unsloth",
+        studioLabel: "JrupertBAC",
         studioLicense: "AGPL-3.0",
         studioDescription: "GNU AGPL v3.0 kapsamında açık kaynak.",
-        libraryLabel: "Unsloth Core",
+        libraryLabel: "JrupertBAC Core",
         libraryLicense: "Apache-2.0",
         libraryDescription: "Apache 2.0 kapsamında lisanslanmıştır.",
       },
       dangerZone: "Tehlikeli bölge",
-      shutDownStudio: "Unsloth'u kapat",
+      shutDownStudio: "JrupertBAC'u kapat",
       shutDownStudioDescription:
-        "Unsloth sunucusunu durdurur ve oturumunuzu sonlandırır.",
+        "JrupertBAC sunucusunu durdurur ve oturumunuzu sonlandırır.",
       shutDown: "Kapat",
       update: {
-        title: "Unsloth'u güncelle",
+        title: "JrupertBAC'u güncelle",
         commandText: "{label} metni",
         copied: "Kopyalandı",
         copyCommand: "Komutu kopyala",
         commandCopied: "{label} kopyalandı",
         copyNamedCommand: "Kopyala: {label}",
-        checkingInstall: "Unsloth'un nasıl kurulduğu denetleniyor...",
-        installIntro: "Unsloth'u kurmak veya güncellemek için:",
+        checkingInstall: "JrupertBAC'un nasıl kurulduğu denetleniyor...",
+        installIntro: "JrupertBAC'u kurmak veya güncellemek için:",
         localUpdateHeading: "Yerel güncelleme",
         installCommandUnix: "macOS/Linux kurulum komutu",
         installCommandWindows: "Windows kurulum komutu",
@@ -4916,11 +4922,11 @@ export const tr = {
           "Kaynak veya VCS paketi kurulumu algılandı. Orijinal yerel yoldan veya Git URL'sinden yeniden kurun.",
         repoCheckoutFallback:
           "Depo checkout'u hâlâ duruyorsa yerel yükleyiciyi oradan çalıştırın:",
-        restartAfterUpdate: "Güncellemeden sonra Unsloth'u yeniden başlatın.",
+        restartAfterUpdate: "Güncellemeden sonra JrupertBAC'u yeniden başlatın.",
         dockerInstallDetected: "Docker kurulumu algılandı. Bu komutları kapsayıcının içinde değil, ana makinede çalıştırın.",
-        dockerUpdateInPlace: "Yerinde güncelleyin; <container> yerine kapsayıcının adını veya kimliğini yazın. Unsloth kendiliğinden yeniden başlar ve güncelleme kapsayıcı silinene kadar kalır:",
+        dockerUpdateInPlace: "Yerinde güncelleyin; <container> yerine kapsayıcının adını veya kimliğini yazın. JrupertBAC kendiliğinden yeniden başlar ve güncelleme kapsayıcı silinene kadar kalır:",
         dockerUpdateCommand: "Docker güncelleme komutu",
-        dockerPullThenRecreate: "En yeni imaja geçmek için onu çekin, ardından kapsayıcıyı silin ve aynı docker run komutu ve aynı birimlerle yeniden başlatın. Birimler Unsloth'un verilerini korur:",
+        dockerPullThenRecreate: "En yeni imaja geçmek için onu çekin, ardından kapsayıcıyı silin ve aynı docker run komutu ve aynı birimlerle yeniden başlatın. Birimler JrupertBAC'un verilerini korur:",
         dockerPullCommand: "docker pull komutu",
         desktopReady: "Masaüstü uygulaması güncellemeleri",
         desktopReadyDescription:
@@ -4931,7 +4937,7 @@ export const tr = {
         desktopAvailableDescription:
           "Şimdi güncelleyin; işlem bittiğinde masaüstü uygulaması yeniden başlar.",
         desktopExternalServer:
-          "Bu uygulamanın başlatmadığı, {port} numaralı bağlantı noktasındaki bir Unsloth sunucusuna bağlı; örneğin bir terminaldeki `unsloth studio`. Güncelleme önce bu sunucuyu durdurur.",
+          "Bu uygulamanın başlatmadığı, {port} numaralı bağlantı noktasındaki bir JrupertBAC sunucusuna bağlı; örneğin bir terminaldeki `unsloth studio`. Güncelleme önce bu sunucuyu durdurur.",
         desktopManualInstall:
           "En son Linux paketini kurmak için sürüm sayfasını açın.",
         desktopCheckFailed: "Güncellemeler denetlenemedi",
@@ -4939,7 +4945,7 @@ export const tr = {
           "Bağlantınızı kontrol edip yeniden deneyin.",
         desktopCurrent: "Masaüstü uygulaması güncel",
         desktopCurrentDescription:
-          "Unsloth otomatik olarak denetlemeye devam edecek.",
+          "JrupertBAC otomatik olarak denetlemeye devam edecek.",
         checkForUpdates: "Güncellemeleri denetle",
         checkAgain: "Yeniden denetle",
         retryCheck: "Yeniden dene",
@@ -4948,7 +4954,7 @@ export const tr = {
         stopServerAndUpdate: "Sunucuyu durdur ve güncelle",
         openReleasePage: "Sürüm sayfasını aç",
         unknownInstall:
-          "Unsloth'un nasıl kurulduğu algılanamadı. Yükleyici veya PyPI kurulumları için yukarıdaki komutları kullanın.",
+          "JrupertBAC'un nasıl kurulduğu algılanamadı. Yükleyici veya PyPI kurulumları için yukarıdaki komutları kullanın.",
         localCheckout:
           "Yerel checkout kurulumlarında yerel yükleyiciyi o checkout'tan çalıştırın:",
         docs: "Kurulum belgeleri:",
@@ -5482,7 +5488,7 @@ export const tr = {
       grpoTemperature: "Sıcaklık",
       grpoBeta: "KL katsayısı (beta)",
       grpoLossType: "Kayıp türü",
-      grpoUnslothDefault: "Unsloth varsayılanı",
+      grpoUnslothDefault: "JrupertBAC varsayılanı",
       grpoUseVllm: "vLLM ile üret",
       grpoUseVllmTooltip: "vLLM kuruluysa daha hızlı üretim. Kapalıyken Hugging Face generate kullanılır.",
       grpoVllmMemory: "vLLM GPU bellek payı",
@@ -5590,7 +5596,7 @@ export const tr = {
         adamwTorch: "AdamW (PyTorch)",
         adamwTorchFused: "AdamW (PyTorch Fused)",
         adamwTorch8bit: "AdamW 8-bit (torchao)",
-        adamw4bitUnsloth: "AdamW 4-bit (Unsloth)",
+        adamw4bitUnsloth: "AdamW 4-bit (JrupertBAC)",
         lion8bit: "Lion 8-bit",
         pagedLion8bit: "Paged Lion 8-bit",
         ademamix8bit: "AdEMAMix 8-bit",
@@ -5729,7 +5735,7 @@ export const tr = {
         decisionColumnsMissing:
           "Karar modelleri için state, questions ve gold (veya answers) sütunları gerekir. Eksik: {columns}.",
         decisionOwnerOnly:
-          "Karar modellerine yalnızca Unsloth sahibi ince ayar yapabilir.",
+          "Karar modellerine yalnızca JrupertBAC sahibi ince ayar yapabilir.",
         hfDatasetRequired: "Önce bir Hugging Face veri kümesi seçin.",
         hfDatasetSplitRequired: "Önce bir eğitim bölümü seçin veya girin.",
         localDatasetRequired: "Önce yerel bir veri kümesi seçin.",
@@ -5737,7 +5743,7 @@ export const tr = {
       },
       startFailed: "Eğitim başlatılamadı",
       startUnconfirmed:
-        "Unsloth eğitimin başlayıp başlamadığını doğrulayamadı. Durum arka planda denetleniyor.",
+        "JrupertBAC eğitimin başlayıp başlamadığını doğrulayamadı. Durum arka planda denetleniyor.",
       stopFailed: "Eğitim durdurulamadı",
       trainingStillActiveTitle: "Eğitim hâlâ etkin",
       stopBeforeConfig: "Önce eğitimi durdurun, ardından yapılandırmaya dönün.",
@@ -6040,7 +6046,7 @@ export const tr = {
     clearSearch: "Aramayı temizle",
     readOnlyClaude:
       "Salt okunur: ~/.claude/skills içinde bulundu. Dosyayı orada düzenleyin.",
-    readOnlyBundled: "Salt okunur: Unsloth ile birlikte gelir.",
+    readOnlyBundled: "Salt okunur: JrupertBAC ile birlikte gelir.",
     readOnlyLinked:
       "Salt okunur: bu öğe bir bağlantıdır. Dosyaları bulundukları yerde düzenleyin.",
     characters: "{count} karakter",
@@ -6057,7 +6063,7 @@ export const tr = {
     sectionClaudeHint:
       "~/.claude/skills içinde bulundu. Burada salt okunur; dosyaları orada düzenleyin.",
     sectionBundled: "Yerleşik",
-    sectionBundledHint: "Unsloth ile birlikte gelir. Salt okunur.",
+    sectionBundledHint: "JrupertBAC ile birlikte gelir. Salt okunur.",
     linked: "Bağlantı",
     agentOnly: "Yalnızca ajan",
     agentOnlyHint: "user-invocable: false. Model bu beceriyi yükleyebilir, ancak @ menüsünde sunulmaz.",
@@ -6305,8 +6311,8 @@ export const tr = {
       mcpNoServers: "Açık MCP sunucusu yok. Mesaj kutusundaki + menüsünde MCP'den bir tane ekleyin.",
       thinking: "Düşünme",
       chatDefault: "Sohbet varsayılanı",
-      preferredModel: "Tercih edilen model",
-      preferredModelHint: "Başka bir model yüklüyken yeni sohbetlerde önerilir. Asla kendiliğinden yüklenmez.",
+      preferredModel: "Model",
+      preferredModelHint: "Bu asistanın sohbetlerinde yanıt verir, bir sohbet ihtiyaç duyduğunda yüklenir.",
       useLoadedModel: "Yüklü modeli kullan",
       suggestModel: "En iyi {model} ile çalışır",
       suggestModelHint: "Bu asistan {model} modelini tercih eder. Değiştirmek için model seçiciyi açın.",
@@ -6434,7 +6440,7 @@ export const tr = {
       examplesHint: "Karakterin sesini gösteren örnek konuşmalar. Her örneğe <START> ile başlayın.",
       promptSection: "İstem geçersiz kılmaları",
       systemPrompt: "Talimatlar",
-      systemPromptHint: "Bu karakter için Unsloth'nun rol yapma talimatlarının yerini alır. Onları koruyup üzerine eklemek için {{original}} yazın. Grup sohbetlerinde kullanılmaz.",
+      systemPromptHint: "Bu karakter için JrupertBAC'nun rol yapma talimatlarının yerini alır. Onları koruyup üzerine eklemek için {{original}} yazın. Grup sohbetlerinde kullanılmaz.",
       postHistory: "Son talimatlar",
       postHistoryHint: "Sohbetten sonra, karakterin her yanıtından hemen önce gönderilir.",
       characterNote: "Karakter notu",
@@ -6461,7 +6467,7 @@ export const tr = {
       discard: "At",
       keepEditing: "Düzenlemeye devam et",
       macrosHint: "{{char}} ve {{user}}, karakterin adına ve sizin adınıza dönüşür.",
-      importedNote: "Bir {spec} kartından içe aktarıldı. Unsloth'nun düzenlemediği alanlar dışa aktarma için korunur.",
+      importedNote: "Bir {spec} kartından içe aktarıldı. JrupertBAC'nun düzenlemediği alanlar dışa aktarma için korunur.",
     },
     lorebook: {
       hint: "Yalnızca anahtar kelimeleri son mesajlarda geçtiğinde isteme eklenen bilgiler.",
@@ -6577,7 +6583,7 @@ export const tr = {
       viewPrompt: "İstemi görüntüle",
       promptTitle: "Modelin aldıkları",
       promptHint: "{name} karakterinin bir sonraki yanıtı için sohbetten önce gönderilenler. Her bölümün altında nereden ayarlandığı yazar.",
-      sourceBuiltIn: "Unsloth'ta yerleşik",
+      sourceBuiltIn: "JrupertBAC'ta yerleşik",
       sourceCard: "Karakter kartı",
       sourceChat: "Bu sohbet",
       lorebookInUse: "Kullanılan bilgiler",
@@ -6602,13 +6608,8 @@ export const tr = {
       section: "Model",
       hint: "Bu karakter olarak yanıt veren model. Grup sohbetinde her karakter kendi modelini kullanabilir, böylece tek bir sohbette farklı modeller bir arada olabilir.",
       chatDefault: "Sohbetin modeli",
-      loaded: "Yüklü modeller",
-      connections: "Bağlantılar",
-      empty: "Yüklü bir sohbet modeli ve açık bir bağlantı yok. Bir sohbetin model seçicisinden bir model yükleyin, sonra burada seçin.",
-      unavailable: "{model} (kullanılamıyor)",
-      notAvailable: "{model} yüklü değil ya da bağlantısı kapalı, bu yüzden şimdilik sohbetin modeli yanıt veriyor. Kendi kendine asla yüklenmez.",
       fallbackTitle: "{name} adlı karakterin modeli kullanılamıyor",
-      fallbackBody: "Bunun yerine sohbetin modeli yanıt verdi. Kullanmak için {model} modelini yükleyin veya bağlantısını açın.",
+      fallbackBody: "Bunun yerine sohbetin modeli yanıt verdi. {model} yüklenemedi ya da bağlantısı kapalı.",
       fallbackTip: "Bu karakterin modeli kullanılamadığı için sohbetin modeli yanıt verdi.",
     },
     voice: {
@@ -6806,15 +6807,15 @@ export const tr = {
       model: "Model",
       modelLoaded: "Hangi model yüklüyse",
       modelNote:
-        "Görev çalıştığında bu model yüklü değilse Unsloth önce size sorar.",
+        "Görev çalıştığında bu model yüklü değilse JrupertBAC önce size sorar.",
       modelNoteAllowed:
-        "Bu modeli yalnızca siz Unsloth'tan uzaktayken yükler, ardından önceki modelinizi geri getirir.",
+        "Bu modeli yalnızca siz JrupertBAC'tan uzaktayken yükler, ardından önceki modelinizi geri getirir.",
       modelMissing: "{model} (bu cihazda değil)",
       modelIncompatible: "{model} (metin çıktısını desteklemiyor)",
       modelAdapter: "{model} bir bağdaştırıcıdır. Birleştirdiğiniz veya dışa aktardığınız modeli seçin.",
       allowLoad: "Uzaktayken otomatik olarak geçiş yap",
       allowLoadHint:
-        "Bu görevin zamanı geldiğinde ve Unsloth'u 5 dakikadır kullanmadıysanız, bu modeli sormadan yükler, görevi çalıştırır ve ardından önceki modelinize geri döner. O sırada Unsloth'u kullanıyor veya eğitim yapıyorsanız çalıştırma atlanır ve modelinize dokunulmaz. Kapalıyken Unsloth yüklemeden önce sorar.",
+        "Bu görevin zamanı geldiğinde ve JrupertBAC'u 5 dakikadır kullanmadıysanız, bu modeli sormadan yükler, görevi çalıştırır ve ardından önceki modelinize geri döner. O sırada JrupertBAC'u kullanıyor veya eğitim yapıyorsanız çalıştırma atlanır ve modelinize dokunulmaz. Kapalıyken JrupertBAC yüklemeden önce sorar.",
       reasoning: "Düşünme düzeyi",
       reasoningDefault: "Varsayılan",
       reasoningLowest: "En düşük",
@@ -6834,12 +6835,12 @@ export const tr = {
       modelLoadFailed:
         "Görevin modeli yüklenemedi. Modelin Model merkezinde hâlâ indirilmiş olduğundan emin olun.",
       modelBusy:
-        "Siz Unsloth'u kullanırken atlandı, bu nedenle modelinize dokunulmadı.",
+        "Siz JrupertBAC'u kullanırken atlandı, bu nedenle modelinize dokunulmadı.",
       connectionUnavailable:
         "Görevin bağlantısı eksik veya kapalı. Bağlantılar bölümünden kontrol edin.",
       timeout: "Modelin yanıt vermesi çok uzun sürdü.",
       cancelled: "Çalıştırma bitmeden durduruldu.",
-      interrupted: "Unsloth, çalıştırma bitmeden kapandı.",
+      interrupted: "JrupertBAC, çalıştırma bitmeden kapandı.",
       empty: "Model boş bir yanıt döndürdü.",
       timeLimit: "Çalıştırma süre sınırına ulaştı.",
       toolsDisabled: "Bu sunucuda araçlar kapalı, bu yüzden görev çalışamadı.",
@@ -6855,7 +6856,7 @@ export const tr = {
       title: "{model} yüklensin mi?",
       description:
         "“{title}” görevi şu anda yüklü olmayan {model} modelinde çalışır. Çalıştırmak, görev bitene kadar {model} modelini yükler, ardından önceki modelinizi geri getirir.",
-      always: "Bir daha sorma. Yalnızca ben Unsloth'tan uzaktayken geçiş yap.",
+      always: "Bir daha sorma. Yalnızca ben JrupertBAC'tan uzaktayken geçiş yap.",
       notNow: "Şimdi değil",
       load: "Yükle ve çalıştır",
     },
@@ -6867,7 +6868,7 @@ export const tr = {
       view: "Görüntüle",
     },
     notificationBody:
-      "Zamanlanmış göreviniz tamamlandı. Yanıtı okumak için Unsloth'u açın.",
+      "Zamanlanmış göreviniz tamamlandı. Yanıtı okumak için JrupertBAC'u açın.",
   },
   library: {
     tabs: {
@@ -7031,7 +7032,7 @@ export const tr = {
         "Ses sayfasında oluşturduğunuz konuşmalar, müzikler ve ayrıştırılmış parçalar burada görünür.",
       modelsTitle: "Henüz ince ayarlı model yok",
       modelsDescription:
-        "Unsloth'ta eğittiğiniz veya dışa aktardığınız modeller burada görünür.",
+        "JrupertBAC'ta eğittiğiniz veya dışa aktardığınız modeller burada görünür.",
       createFolder: "Klasör oluştur",
       generateImage: "Görsel oluştur",
       generateVideo: "Video oluştur",
@@ -7535,7 +7536,7 @@ export const tr = {
     signInToChange:
       "Parolayı değiştirmek için önceden tanımlanmış kimlik bilgileriyle bir kez oturum açın.",
     alreadyUpdated: "Parola zaten güncellendi. Giriş ekranını kullanın.",
-    busy: "Unsloth meşgul. Birazdan tekrar deneyin.",
+    busy: "JrupertBAC meşgul. Birazdan tekrar deneyin.",
     updateFailed: "Parola güncellenemedi.",
     loadFailed: "Yüklenemedi.",
     failed: "Kimlik doğrulama başarısız oldu.",
@@ -7623,7 +7624,7 @@ export const tr = {
   },
   desktopStartup: {
     checking: "Denetleniyor...",
-    installPrompt: "Unsloth'u kurmak için Başlayın'a tıklayın.",
+    installPrompt: "JrupertBAC'u kurmak için Başlayın'a tıklayın.",
     getStarted: "Başlayın",
     chatOnly: "Yalnızca sohbet: daha küçük kurulum, eğitim yok",
     installLocation: "Kurulum konumu:",
@@ -7642,7 +7643,7 @@ export const tr = {
       preparingDetail: "Bu bilgisayarın neye ihtiyacı olduğu denetleniyor.",
       downloading: "Gerekli bileşenler indiriliyor...",
       downloadingDetail: "Yerel ortamınız oluşturuluyor.",
-      installing: "Unsloth kuruluyor...",
+      installing: "JrupertBAC kuruluyor...",
       installingDetail: "Yerel yapay zeka araçları ayarlanıyor...",
       finishing: "Kurulum tamamlanıyor...",
       finishingDetail: "Her şey hazırlanıyor.",
@@ -7667,7 +7668,7 @@ export const tr = {
       upgradeFailed: "Tam kuruluma yükseltilemedi",
       updateFailed: "Güncelleme başarısız oldu",
     },
-    closing: "Unsloth Desktop kapatılıyor...",
+    closing: "JrupertBAC Desktop kapatılıyor...",
     closingDetail: "Arka uç kapatılıyor.",
     diskFull: "Yeterli disk alanı yok",
     setupFailed: "Kurulumda bir sorun oluştu",
@@ -7678,7 +7679,7 @@ export const tr = {
       packages: "Aşağıdaki sistem paketlerinin kurulması gerekiyor:",
       allow: "İzin ver",
     },
-    starting: "Unsloth başlatılıyor...",
+    starting: "JrupertBAC başlatılıyor...",
     loadingProjects: "Projeler yükleniyor...",
     loadingModels: "Modeller yükleniyor...",
     nearlyDone: "Neredeyse bitti...",
@@ -7696,7 +7697,7 @@ export const tr = {
   },
   desktopUpdate: {
     updatingBackend: "Arka uç güncelleniyor...",
-    updatingUnslothAndBackend: "Unsloth ve arka uç güncelleniyor...",
+    updatingUnslothAndBackend: "JrupertBAC ve arka uç güncelleniyor...",
     downloadingApp: "Uygulama güncellemesi indiriliyor...",
     installing: "Güncelleme yükleniyor...",
     failed: "Güncelleme başarısız oldu",
@@ -7712,7 +7713,7 @@ export const tr = {
     banner: {
       dismiss: "Uygulama güncelleme bildirimini kapat",
       failedTitle: "Uygulama güncellemesi başarısız oldu",
-      newVersion: "Yeni Unsloth sürümü",
+      newVersion: "Yeni JrupertBAC sürümü",
       backendRecovered:
         "Arka uç kurtarıldı. Tanılama bilgileri hâlâ kullanılabilir.",
       linuxManual: "Linux paketini kurmak için GitHub sürüm sayfasını açın",
@@ -7770,9 +7771,9 @@ export const tr = {
     newBackend: "Yeni çalışma zamanı arka ucu",
     newUpdate: "Yeni çalışma zamanı güncellemesi",
     hideUpdate:
-      "Unsloth yeniden açılana kadar {component} güncellemesini gizle",
+      "JrupertBAC yeniden açılana kadar {component} güncellemesini gizle",
     hideUpdates:
-      "Unsloth yeniden açılana kadar {components} güncellemelerini gizle",
+      "JrupertBAC yeniden açılana kadar {components} güncellemelerini gizle",
     whatsNew: "Yenilikler",
     hideWhatsNew: "Yenilikleri gizle",
     later: "Daha sonra",
@@ -7836,7 +7837,7 @@ export const tr = {
     },
   },
   onboarding: {
-    dialogTitle: "Unsloth’u kurun",
+    dialogTitle: "JrupertBAC’u kurun",
     close: "Kapat",
     back: "Geri",
     continue: "Devam",
@@ -7844,7 +7845,7 @@ export const tr = {
     getStarted: "Başlayın",
     progress: "Adım {current} / {total}",
     welcome: {
-      title: "Unsloth’a hoş geldiniz",
+      title: "JrupertBAC’a hoş geldiniz",
       titleName: "Hoş geldiniz, {name}",
       body: "Açık modelleri doğrudan bilgisayarınızda çalıştırın ve eğitin.",
     },
@@ -7921,6 +7922,19 @@ export const tr = {
     dropFiles: "Dosyaları buraya bırakın",
     removeAttachment: "Eki kaldır",
     removeAudio: "Sesi kaldır",
+    quotes: {
+      toolbar: "Seçili metin işlemleri",
+      addToChat: "Sohbete ekle",
+      commentPlaceholder: "İsteğe bağlı bir yorum ekleyin…",
+      remove: "Alıntıyı kaldır",
+      removeAll: "Tümünü kaldır",
+      viewAll: "Tümünü gör",
+      more: "Diğer alıntı işlemleri",
+      selectedText: "Seçili metin:",
+      editComment: "Yorumu düzenle",
+      editQuote: "{index}. alıntıyı düzenle",
+      userComment: "Yorum:",
+    },
     toolsAndAttachments: "Araçlar ve ekler",
     addConnectors: "Uygulama bağla",
     addSkill: "Yeni beceri",
@@ -8176,7 +8190,7 @@ export const tr = {
     },
     context: {
       aboveFreeMemory:
-        "Bağlam penceresi, Unsloth'un boş bellek tahminini aşıyor ({count} token). Model yine de yüklenebilir, ancak macOS diğer uygulamaları sıkıştırmak veya takas alanına almak zorunda kalabilir ve üretim yavaşlayabilir. Bağlamı düşürün, Otomatik'te bırakın veya KV önbelleğini q8_0 olarak ayarlayın.",
+        "Bağlam penceresi, JrupertBAC'un boş bellek tahminini aşıyor ({count} token). Model yine de yüklenebilir, ancak macOS diğer uygulamaları sıkıştırmak veya takas alanına almak zorunda kalabilir ve üretim yavaşlayabilir. Bağlamı düşürün, Otomatik'te bırakın veya KV önbelleğini q8_0 olarak ayarlayın.",
       aboveVram:
         "Bağlam penceresi tahmini VRAM kapasitesini aşıyor ({count} token). Model sistem RAM'ini kullanabilir.",
     },
@@ -8269,7 +8283,7 @@ export const tr = {
       minutes: "{count} dakika",
       autoHeal: "Araç Çağrılarını Otomatik Onar",
       autoHealInfo:
-        "Unsloth bozuk araç çağrılarını otomatik olarak düzeltir; böylece çıkarım çıktısı hiçbir zaman bozulmaz.",
+        "JrupertBAC bozuk araç çağrılarını otomatik olarak düzeltir; böylece çıkarım çıktısı hiçbir zaman bozulmaz.",
       nudge: "Araç Çağrılarını Dürt",
       nudgeInfo:
         "Bir araç çağrısı onarılamadığında, amaçlanan aracın yine de çalışması için modele bir kez daha sorar. API isteklerinde bu özellik isteğe bağlı kalır.",
@@ -8278,11 +8292,11 @@ export const tr = {
         "Bu yanıtta zaten başarılı olmuş bir çağrıyla aynı olan araç çağrısını atlar ve modele bunun yinelenen bir çağrı olduğunu bildirir. Yinelenen çağrının tekrar çalışmasına izin vermek için kapatın.",
       confirm: "Araç çağrılarını onayla",
       confirmInfo:
-        "Açıkken, her yerel Unsloth araç çağrısı çalışmadan önce onayınızı bekler (“Onay iste” düzeyi). Kapalıyken, araç çağrıları korumalı alanın içinde sormadan çalışır (“Otomatik çalıştır” düzeyi); çalışan bir işletim sistemi korumalı alanı bulunmayan bilgisayarlarda riskli Python ve Terminal çağrıları yine de onay ister. Sağlayıcı tarafında barındırılan araçlar burada denetlenmez.",
+        "Açıkken, her yerel JrupertBAC araç çağrısı çalışmadan önce onayınızı bekler (“Onay iste” düzeyi). Kapalıyken, araç çağrıları korumalı alanın içinde sormadan çalışır (“Otomatik çalıştır” düzeyi); çalışan bir işletim sistemi korumalı alanı bulunmayan bilgisayarlarda riskli Python ve Terminal çağrıları yine de onay ister. Sağlayıcı tarafında barındırılan araçlar burada denetlenmez.",
       overriddenByFullAccess: "Tam erişim tarafından geçersiz kılındı",
       permissions: "Araç izinleri",
       permissionsInfo:
-        "Unsloth'un araç çağrılarını çalışmadan önce nasıl onaylayacağını seçin. Tam erişim, onayları ve kod korumalı alanını devre dışı bırakır.",
+        "JrupertBAC'un araç çağrılarını çalışmadan önce nasıl onaylayacağını seçin. Tam erişim, onayları ve kod korumalı alanını devre dışı bırakır.",
       fullAccessNote: "Araç çağrıları onay ve korumalı alan olmadan çalışır.",
     },
   },
@@ -8396,7 +8410,7 @@ export const tr = {
   },
   notifications: {
     replyFinished: "Yanıt tamamlandı",
-    replyFinishedBody: "Unsloth'taki yanıtınız hazır.",
+    replyFinishedBody: "JrupertBAC'taki yanıtınız hazır.",
     trainingFinished: "Eğitim tamamlandı",
     trainingFinishedBody: "{model} tamamlandı.",
     trainingFailed: "Eğitim başarısız oldu",
@@ -8513,7 +8527,7 @@ export const tr = {
       saveFailed: "VRAM bütçesi kaydedilemedi",
       resetFailed: "VRAM bütçesi sıfırlanamadı",
       infoShared: "Modeller arasında paylaşılır. Değişiklikler bir sonraki model yüklemesinde uygulanır. Varsayılan: %{percent}.",
-      infoGpu: "Unsloth'un ne kadar GPU belleği kullanabileceğini belirler. Her motor ayrıca modeli çalıştırmak için bellek ayırır, bu yüzden %100 modelin tamamen GPU'da kalmasını garanti etmez.",
+      infoGpu: "JrupertBAC'un ne kadar GPU belleği kullanabileceğini belirler. Her motor ayrıca modeli çalıştırmak için bellek ayırır, bu yüzden %100 modelin tamamen GPU'da kalmasını garanti etmez.",
       imageNote: "Modeller arasında paylaşılır. Bir sonraki yüklemede veya Yeniden uygula ile geçerli olur. Görüntü modelleri ek bellek payı tutar.",
       above: "Varsayılanın üstünde: bellek yetmeyebilir.",
       below: "Varsayılanın altında: daha yavaş çalışabilir.",
@@ -8537,7 +8551,7 @@ export const tr = {
       loadingClears: "Yükleme, bu model için kayıtlı ayarlarınızı temizler. Korumak için yüklemeden kapatın.",
       tickRemember: "Bu ayarları bir sonraki sefer için korumak üzere “Bu model için hatırla” seçeneğini işaretleyin.",
       requested: "{value} istendi, bu cihaza veya modele göre ayarlandı.",
-      summaryFailed: "Bağlantı ayarlarının özeti yüklenemedi. İncelemek için Unsloth'u yeniden yükleyin ve bağlantıyı yeniden açın.",
+      summaryFailed: "Bağlantı ayarlarının özeti yüklenemedi. İncelemek için JrupertBAC'u yeniden yükleyin ve bağlantıyı yeniden açın.",
       variantUnresolved: "GGUF varyantı çözümlenemedi. Bu ayarları çevrimdışı düzenleyip paylaşabilirsiniz. Yüklemeden önce, Hugging Face modeline erişilebildiğinde bağlantıyı yeniden açın. Düzenlemeleri korumak için önce Paylaş ile yeni bir bağlantı kopyalayın.",
       importCancelled: "Çalıştırma ayarlarının içe aktarımı iptal edildi",
       importCancelledDescription: "Düzenleyici, ayarlar içe aktarılmadan kapandı. Yeniden denemek için bağlantıyı yeniden açın.",
@@ -8591,7 +8605,7 @@ export const tr = {
       replacedByKeepResident: "Bu, mmap+mlock ile değiştirilecek: Ayarlar'daki Modeli GPU belleğinde tut seçeneği ağırlıkların nasıl tutulacağını belirler.",
       removedByNoRamReserve: "Bu kaldırılacak: Ayarlar'daki Sistem RAM'i ayırma seçeneği yükleme politikasını belirler. Desteklenen Windows derlemeleri tam GPU aktarımında eşlemeyi atlar; diğer yerleşimler varsayılan mmap yolunu kullanır.",
       label: "Mmap/Mlock",
-      hint: "Ağırlıkların diskten nasıl okunacağı (--load-mode). Otomatik varsayılandır ve seçimi Unsloth'a bırakır. mmap dosyayı eşler, mlock modeli RAM'de tutar, DirectIO onu akıtır ve Yok hiçbir özel mod istemez. Ayarlar'daki Model Belleği açıkken bunu geçersiz kılar.",
+      hint: "Ağırlıkların diskten nasıl okunacağı (--load-mode). Otomatik varsayılandır ve seçimi JrupertBAC'a bırakır. mmap dosyayı eşler, mlock modeli RAM'de tutar, DirectIO onu akıtır ve Yok hiçbir özel mod istemez. Ayarlar'daki Model Belleği açıkken bunu geçersiz kılar.",
     },
     chatTemplate: {
       label: "Sohbet Şablonu",
@@ -8616,14 +8630,14 @@ export const tr = {
       tokens: "{tokens} token",
       autoCurrently: "Otomatik, şu anda {tokens} token",
       diffusionNotApplied: "DiffusionGemma bu değeri uygulamadı. Bağlamı belleğe sığacak şekilde boyutlandırdı ve {tokens} tokenla çalışıyor.",
-      aboveUnifiedEstimate: "Unsloth'un boş bellek tahmininin ({tokens} token) üstünde. Yine de yüklenebilir, ancak macOS diğer uygulamaları sıkıştırmak veya takas alanına almak zorunda kalabilir ve üretim yavaşlayabilir.",
+      aboveUnifiedEstimate: "JrupertBAC'un boş bellek tahmininin ({tokens} token) üstünde. Yine de yüklenebilir, ancak macOS diğer uygulamaları sıkıştırmak veya takas alanına almak zorunda kalabilir ve üretim yavaşlayabilir.",
       exceedsVram: "Tahmini VRAM kapasitesini ({tokens} token) aşıyor. Model sistem RAM'ini kullanabilir.",
       npuHint: "NPU'nun modeli yüklediği bağlam. Otomatik, yükleme anındaki boş RAM'e göre, en fazla 65.536 token veya modelin sınırına kadar ayarlar.",
       npuExceedsEstimate: "Bu pencere, yükleme anındaki boş bellek tahminini ({tokens} token) aşıyor.",
     },
     gpuMemory: {
       label: "GPU Belleği",
-      defaultHint: "Unsloth modeli ve bağlamı GPU'larınıza sığdırır.",
+      defaultHint: "JrupertBAC modeli ve bağlamı GPU'larınıza sığdırır.",
       manualHint: "GPU Katmanlarını kendiniz ayarlayın.",
       gpuLayers: "GPU Katmanları",
       gpuLayersHint: "GPU'da tutulacak katmanlar (--gpu-layers); geri kalanı CPU'da çalışır. Otomatik, bölüşümü VRAM'e sığacak şekilde boyutlandırır.",
@@ -8632,7 +8646,7 @@ export const tr = {
     },
     gpus: {
       label: "GPU'lar",
-      hint: "Unsloth GPU'ları otomatik seçer. Burada işaretlemek onu bu GPU'larla sınırlar.",
+      hint: "JrupertBAC GPU'ları otomatik seçer. Burada işaretlemek onu bu GPU'larla sınırlar.",
       orderHint: "Buradaki sıraları, modelin onları alacağı sıradır.",
       keepOne: "En az birini seçili tutun.",
       splitPercentHint: "Her birinin yanındaki sayı, her katmandaki payının yüzdesidir (--tensor-split).",
@@ -8648,16 +8662,16 @@ export const tr = {
     },
     diskOffload: {
       experts: "Diskteki Uzmanlar",
-      expertsHint: "MoE uzmanlarının bellekte tutulmak yerine gerektikçe diskten okunan payı. Bellek kazandırır ancak üretimi çok yavaşlatır. %0 tüm uzmanları bellekte tutar; Otomatik kararı Unsloth'a bırakır.",
+      expertsHint: "MoE uzmanlarının bellekte tutulmak yerine gerektikçe diskten okunan payı. Bellek kazandırır ancak üretimi çok yavaşlatır. %0 tüm uzmanları bellekte tutar; Otomatik kararı JrupertBAC'a bırakır.",
       ple: "Diskteki PLE",
-      pleHint: "Katman başına gömme tablolarının bellekte tutulmak yerine diskten okunan payı. Üretim hızından az bir ödünle bellek kazandırır. %0 hepsini bellekte tutar; Otomatik kararı Unsloth'a bırakır.",
+      pleHint: "Katman başına gömme tablolarının bellekte tutulmak yerine diskten okunan payı. Üretim hızından az bir ödünle bellek kazandırır. %0 hepsini bellekte tutar; Otomatik kararı JrupertBAC'a bırakır.",
       label: "Diske Aktarma",
-      defaultHint: "Unsloth, modelin parçalarını yalnızca aksi halde belleğe sığmayacaksa diskten okur.",
+      defaultHint: "JrupertBAC, modelin parçalarını yalnızca aksi halde belleğe sığmayacaksa diskten okur.",
       manualHint: "her parçanın ne kadarının diskte kalacağını ayarlayın.",
     },
     advanced: {
       label: "Gelişmiş ayarlar",
-      hint: "Modelin nasıl yükleneceğine dair ek seçenekler. Unsloth cihazınız için en iyi ayarları zaten seçer, bu yüzden çoğu kurulumun bunlara ihtiyacı yoktur.",
+      hint: "Modelin nasıl yükleneceğine dair ek seçenekler. JrupertBAC cihazınız için en iyi ayarları zaten seçer, bu yüzden çoğu kurulumun bunlara ihtiyacı yoktur.",
       showAria: "Gelişmiş ayarları göster",
     },
     vision: {
@@ -8677,7 +8691,7 @@ export const tr = {
     batch: {
       mlxBatchHint: "Birlikte başlatılan yanıtlar genelinde bir ön doldurma adımının okuduğu en fazla istem tokenı. Bekleyen tüm yanıtları tek seferde okumak için boş bırakın. Düşük değerler aynı anda daha az bellek tutar; mikro toplu iş boyutunun altında yanıtlar tek tek okunur.",
       mlxCacheRamHint: "Önceki istemleri yeniden kullanmak için ayrılan MiB cinsinden bellek; böylece geri dönen bir konuşma yeniden okunmaz. Varsayılan için (GPU'nun kullanabileceği belleğin %15'i) boş bırakın; 0 kapatır. Modelin ve bağlamının kullanabileceği bellekten düşülür.",
-      mlxMicroBatchHint: "Her ön doldurma adımının okuduğu istem tokenı. Varsayılan için (2048) boş bırakın. Büyük değerler uzun istemleri daha hızlı okur ancak daha fazla bellek kullanır; uzmanlar diskten okunduğunda Unsloth'un kendi adımı kullanılabilecek en yüksek değerdir.",
+      mlxMicroBatchHint: "Her ön doldurma adımının okuduğu istem tokenı. Varsayılan için (2048) boş bırakın. Büyük değerler uzun istemleri daha hızlı okur ancak daha fazla bellek kullanır; uzmanlar diskten okunduğunda JrupertBAC'un kendi adımı kullanılabilecek en yüksek değerdir.",
       batchSize: "Toplu İş Boyutu",
       batchSizeAria: "İstem toplu iş boyutu",
       microBatchSize: "Mikro Toplu İş Boyutu",
@@ -8703,7 +8717,7 @@ export const tr = {
       label: "Spekülatif Kod Çözme",
       mlxHint: "Daha hızlı üretim. Otomatik, önbellekteki ilk taslakçıyı kullanır (bir MTP başlığı veya asistan, ardından DFlash2, DFlash, DSpark, EAGLE-3), taslak uzunluğunu bu makineye göre ayarlar ve yalnızca daha hızlı olduğunda taslak üretir. Zorlamak için bir tür seçin. Her taslakçı yinelenen metni de kopyalar; Ngram bunu taslakçı olmadan yapar. Taslakçılar yerel Hugging Face önbelleğinden okunur, asla indirilmez.",
       draftTokens: "Taslak Tokenları",
-      mlxDraftTokensHint: "Taslak başına token: taslakçının derinliğine kadar (MTP başlıkları için 3) her adım tam olarak bu kadar taslak üretir, düz kod çözme daha hızlı olsa bile (daha fazla sağlayacaksa yinelenen metnin kopyası taslağın yerini alır). Bu derinliğin üstünde veya Ngram için bu bir üst sınırdır ve taslak üretmek daha yavaş olacaksa Unsloth düz kod çözer. Unsloth'un bunu bu makine için ayarlaması için boş bırakın.",
+      mlxDraftTokensHint: "Taslak başına token: taslakçının derinliğine kadar (MTP başlıkları için 3) her adım tam olarak bu kadar taslak üretir, düz kod çözme daha hızlı olsa bile (daha fazla sağlayacaksa yinelenen metnin kopyası taslağın yerini alır). Bu derinliğin üstünde veya Ngram için bu bir üst sınırdır ve taslak üretmek daha yavaş olacaksa JrupertBAC düz kod çözer. JrupertBAC'un bunu bu makine için ayarlaması için boş bırakın.",
       draftTokensAria: "Spekülatif kod çözme taslak tokenları",
       drafter: "Taslakçı",
       drafterHint: "Yerel Hugging Face önbelleğinden bu modele uyan bir taslakçı. Otomatik, modelin kendi başlığını veya onun için adlandırılmış önbellekteki ilk taslakçıyı kullanır.",
@@ -8790,7 +8804,7 @@ export const tr = {
     extraArgs: {
       label: "Ek Argümanlar",
       hint: "Yukarıdaki ayarlardan sonra doğrudan llama-server'a iletilir, bu yüzden her ikisinde de ayarlanan değer buradan alınır.",
-      quotingHint: "Boşluk veya ters eğik çizgi içeren değerleri tırnak içine alın. Hiçbir kabuk çalıştırılmaz, bu yüzden $HOME, ; ve | sıradan karakterlerdir. Model ve port gibi Unsloth'un yönettiği bayraklar reddedilir.",
+      quotingHint: "Boşluk veya ters eğik çizgi içeren değerleri tırnak içine alın. Hiçbir kabuk çalıştırılmaz, bu yüzden $HOME, ; ve | sıradan karakterlerdir. Model ve port gibi JrupertBAC'un yönettiği bayraklar reddedilir.",
       aria: "Ek llama-server argümanları",
       countOne: "1 argüman",
       countOther: "{count} argüman",
@@ -8822,7 +8836,7 @@ export const tr = {
         spacesAround: "\"{token}\" çevresindeki boşlukları kaldırın. llama-server bunları bayrağın parçası olarak okur.",
         equalsForm: "llama-server \"{flag}=value\" biçimini okumaz. {flag} ve değerini iki ayrı argüman olarak yazın.",
         setByControl: "{flag}, yukarıdaki {control} tarafından ayarlanır ve buraya iletilemez.",
-        managed: "{flag} Unsloth tarafından yönetilir ve buraya iletilemez.",
+        managed: "{flag} JrupertBAC tarafından yönetilir ve buraya iletilemez.",
         requestScoped: "{flag} burada yalnızca bir varsayılan belirler. Bir konuşmanın örneklemesi kendi sohbet ayarlarındadır.",
         requestScopedApi: "{flag}, bunu belirtmeyen API istekleri için bu modelin varsayılanıdır. Sohbetler kendi sohbet ayarlarını kullanır.",
         strippedGpuSelection: "{flags} kaldırılacak: yerleşimi yukarıdaki GPU seçimi belirler. Kendiniz iletmek için GPU Belleği'ni Varsayılan yapın.",
@@ -8922,7 +8936,7 @@ export const tr = {
     },
     sections: {
       recommended: "Önerilen",
-      unsloth: "Unsloth",
+      unsloth: "JrupertBAC",
       other: "Diğer modeller",
       npu: "NPU",
       exported: "Dışa aktarılan",
@@ -9105,7 +9119,7 @@ export const tr = {
       effort: "Çaba",
     },
     toasts: {
-      notAudioModel: "{model}, Unsloth'un henüz çalıştırabildiği bir ses modeli değil. Ses sayfası desteklenen aileleri listeler.",
+      notAudioModel: "{model}, JrupertBAC'un henüz çalıştırabildiği bir ses modeli değil. Ses sayfası desteklenen aileleri listeler.",
       npuLoadFailed: "Bu model NPU'da yüklenemiyor",
       mlxMacOnly: "MLX modelleri yalnızca Apple Silicon işlemcili Mac'lerde çalışır, bu yüzden bu bilgisayarda yüklenemez.",
       alreadyDownloaded: "{model} zaten indirildi",
@@ -9276,9 +9290,9 @@ export const tr = {
     },
     folderStatus: {
       permissionMac: "Sistem Ayarları > Gizlilik ve Güvenlik > Dosyalar ve Klasörler bölümünden erişim izni verin, ardından listeyi yenileyin.",
-      permissionWindows: "Klasörün güvenlik izinlerini denetleyin veya Denetimli Klasör Erişimi'nde Unsloth'a izin verin, ardından listeyi yenileyin.",
+      permissionWindows: "Klasörün güvenlik izinlerini denetleyin veya Denetimli Klasör Erişimi'nde JrupertBAC'a izin verin, ardından listeyi yenileyin.",
       permission: "Klasörün izinlerini denetleyin, ardından listeyi yenileyin.",
-      denied: "Unsloth'un bu klasörü okumasına izin verilmiyor",
+      denied: "JrupertBAC'un bu klasörü okumasına izin verilmiyor",
       partial: "Bu klasördeki bazı modeller okunamadı",
       missing: "Bu klasör artık yok",
       missingHint: "Taşınmış, yeniden adlandırılmış veya bağlı olmayan bir sürücüde olabilir.",
@@ -9446,9 +9460,9 @@ export const tr = {
     workingFolder: {
       title: "Çalışma klasörü",
       description: "Bu projedeki her sohbet için kod ve dosya araçlarının çalıştığı yer.",
-      managedFolder: "Unsloth tarafından yönetilen klasör",
+      managedFolder: "JrupertBAC tarafından yönetilen klasör",
       chosenHint: "Araçlar dosyaları burada okur ve yazar.",
-      managedHint: "Unsloth bu projenin dosyalarını kendine ait bir klasörde tutar.",
+      managedHint: "JrupertBAC bu projenin dosyalarını kendine ait bir klasörde tutar.",
       branch: "Dal {name}",
       copyPath: "Klasör yolunu kopyala",
       pathCopied: "Klasör yolu kopyalandı",
@@ -9458,7 +9472,7 @@ export const tr = {
       change: "Klasörü değiştir",
       choose: "Klasör seç",
       reselect: "Yeniden denemek için klasörü tekrar seçin veya yönetilen klasörü kullanın.",
-      remoteHint: "Burada klasör seçmek yalnızca bu bilgisayarda ve uzaktan erişim kapalıyken çalışır. Aksi halde Unsloth Desktop'u veya yönetilen klasörü kullanın.",
+      remoteHint: "Burada klasör seçmek yalnızca bu bilgisayarda ve uzaktan erişim kapalıyken çalışır. Aksi halde JrupertBAC Desktop'u veya yönetilen klasörü kullanın.",
       ownerOnly: "Yerel çalışma klasörünü yalnızca sahip seçebilir.",
       unavailable: "Bu bağlantıyla klasör seçimi kullanılamıyor.",
       changeFailed: "Çalışma klasörü değiştirilemedi",
@@ -9476,7 +9490,7 @@ export const tr = {
       chooseLocal: "Yerel bir klasör seçin",
       description: "Desteklenen belgeleri sohbetlerin araması için eşitlenmiş tutun. Bağlamak, orijinal dosyaları düzenleme izni vermez.",
       unavailableDesktop: "Bu bağlantıyla klasör seçimi kullanılamıyor. Yine de belge yükleyebilirsiniz.",
-      unavailableWeb: "Kaynak klasör eklemek için Unsloth Desktop'u açın. Yine de belge yükleyebilirsiniz.",
+      unavailableWeb: "Kaynak klasör eklemek için JrupertBAC Desktop'u açın. Yine de belge yükleyebilirsiniz.",
     },
     sources: {
       title: "Kaynaklar",

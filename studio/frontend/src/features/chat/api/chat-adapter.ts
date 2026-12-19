@@ -8,7 +8,7 @@ import {
   prepareCharacterRun,
   resolveCharacterTurn,
 } from "@/features/characters/chat-runtime";
-import { speakerModelRun } from "@/features/characters/speaker-model-run";
+import { restoreDisplacedChatModel, speakerModelRun } from "@/features/characters/speaker-model-run";
 import { assistantMcpServerIds } from "@/features/characters/assistant-mcp";
 import type { ModelStamp } from "../model-switch";
 import { estimateTokenCount } from "@/lib/estimate-tokens";
@@ -3679,7 +3679,7 @@ async function ensureDefaultModelDownloaded(
   };
   const totalLabel = formatDownloadBytes(expectedBytes);
   const description =
-    `Unsloth couldn’t find an existing model. Unsloth is now getting ` +
+    `JrupertBAC couldn't find an existing model. JrupertBAC is now getting ` +
     `${DEFAULT_CHAT_MODEL_LABEL} ready for use. You can stop the download or ` +
     `manage models later in the 'Model hub'`;
   setToast(
@@ -4021,7 +4021,7 @@ async function autoLoadSmallestModel(options?: AutoLoadOptions): Promise<{
       label,
       // Older backends and non-Error throws carry no detail; still name the model that failed.
       detail:
-        detail || "The server did not report a reason. Check the Unsloth logs.",
+        detail || "The server did not report a reason. Check the JrupertBAC logs.",
       blamesModel,
     };
   }
@@ -5059,7 +5059,7 @@ async function deepResearchRunSettings(
       ) !== true)
   ) {
     throw new Error(
-      "Deep research requires a selected local model or a connection whose provider supports Unsloth tools.",
+      "Deep research requires a selected local model or a connection whose provider supports JrupertBAC tools.",
     );
   }
   const reasoningRequested =
@@ -5722,6 +5722,12 @@ export function createOpenAIStreamAdapter(
         speakerModelMeta = speaking.meta;
         speakerChatModel = speaking.chatModel;
         speakerServedModel = speaking.served;
+      } else if (!options.pairId) {
+        await restoreDisplacedChatModel(
+          runtime.params.checkpoint,
+          isExternalModelId(runtime.params.checkpoint) ? null : (runtime.activeGgufVariant ?? null),
+          abortSignal,
+        );
       }
       const { params } = runtime;
       if (
@@ -6466,6 +6472,7 @@ export function createOpenAIStreamAdapter(
                 generationRun?.lastEventSeq ?? Number.POSITIVE_INFINITY,
               ),
               generationLocallyInterrupted: generationStalled,
+              ...(generationRun?.finishReason === "interrupted" ? { generationInterrupted: true } : {}),
               serverManaged: true,
               parseThinkTags: parseThink,
             }
@@ -8111,7 +8118,7 @@ export function createOpenAIStreamAdapter(
                 throw new ChatGenerationTerminalError(
                   "failed",
                   generationRun?.error ||
-                    "The Unsloth backend restarted during generation.",
+                    "The JrupertBAC backend restarted during generation.",
                 );
               }
               if (generationStatus === "cancelled" && !runSignal.aborted) {
@@ -8544,7 +8551,7 @@ export function createOpenAIStreamAdapter(
                         body: JSON.stringify({
                           action_id: raw.id,
                           session_id: typeof raw.session_id === "string" ? raw.session_id : "",
-                          result: { ok: false, error: "the browser panel could not load; ask the user to reload Unsloth." },
+                          result: { ok: false, error: "the browser panel could not load; ask the user to reload JrupertBAC." },
                         }),
                       }).catch(() => undefined);
                     },
@@ -9995,7 +10002,7 @@ export function createOpenAIStreamAdapter(
               toast.error("Response interrupted", {
                 description:
                   err.message ||
-                  "The Unsloth backend stopped during generation.",
+                  "The JrupertBAC backend stopped during generation.",
                 duration: 8000,
               });
             }

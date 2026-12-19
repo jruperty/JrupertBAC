@@ -75,7 +75,7 @@ function fail(instance: Worker, reason: string): void {
   worker = null;
   instance.terminate();
   console.warn(
-    "[Unsloth Code] highlight worker unavailable, highlighting on the main thread:",
+    "[JrupertBAC Code] highlight worker unavailable, highlighting on the main thread:",
     reason,
   );
   flushListeners();
@@ -85,7 +85,7 @@ function stall(instance: Worker): void {
   if (worker !== instance || boot?.instance !== instance) return;
   state = "stalled";
   console.warn(
-    "[Unsloth Code] highlight worker did not answer within",
+    "[JrupertBAC Code] highlight worker did not answer within",
     READY_TIMEOUT_MS,
     "ms, highlighting on the main thread until it does",
   );
@@ -97,7 +97,7 @@ function silenced(instance: Worker): void {
   if (awaitingReply.size === 0) return;
   state = "stalled";
   console.warn(
-    "[Unsloth Code] highlight worker sent nothing for",
+    "[JrupertBAC Code] highlight worker sent nothing for",
     REPLY_SILENCE_MS,
     "ms, highlighting on the main thread until it does",
   );
@@ -132,7 +132,7 @@ function getWorker(patient = false): Worker | null {
   } catch (error) {
     state = "unavailable";
     console.warn(
-      "[Unsloth Code] highlight worker unavailable, highlighting on the main thread:",
+      "[JrupertBAC Code] highlight worker unavailable, highlighting on the main thread:",
       error,
     );
     return null;

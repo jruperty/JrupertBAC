@@ -572,7 +572,7 @@ function CpuCard({
       )}
       {process != null && (
         <div className="flex justify-between text-ui-11 text-muted-foreground">
-          <span>Unsloth</span>
+          <span>JrupertBAC</span>
           <span className="tabular-nums text-foreground">
             {process.toFixed(1)}% of the machine
           </span>
@@ -657,7 +657,7 @@ function MemoryCard({
           {unsloth != null && (
             <span className="flex items-center gap-1.5">
               <span className="size-1.5 rounded-full bg-control-accent" />
-              Unsloth{" "}
+              JrupertBAC{" "}
               <span className="tabular-nums text-foreground">
                 {formatGiB(unsloth)}
               </span>

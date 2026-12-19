@@ -80,7 +80,13 @@ function stateDotClass(state?: RemoteAccessStatus["state"]): string {
   return state === "error" ? "bg-red-500" : "bg-muted-foreground";
 }
 
-function AccessStatus({ status }: { status: RemoteAccessStatus | null }) {
+function AccessStatus({
+  status,
+  inline = false,
+}: {
+  status: RemoteAccessStatus | null;
+  inline?: boolean;
+}) {
   const owner = status?.managedBy ? OWNER_LABEL[status.managedBy] : null;
   return (
     <output
@@ -88,7 +94,12 @@ function AccessStatus({ status }: { status: RemoteAccessStatus | null }) {
       aria-live="polite"
     >
       <span
-        className={cn("size-2 rounded-full", stateDotClass(status?.state))}
+        className={cn(
+          "size-2 rounded-full",
+          // Beside the inline title the heading font sets its caps high: lift the dot onto their centre.
+          inline && "relative -top-[0.0625em]",
+          stateDotClass(status?.state),
+        )}
       />
       {status ? STATE_LABEL[status.state] : "Unavailable"}
       {owner ? ` · ${owner}` : ""}
@@ -216,7 +227,7 @@ function RemotePasswordRow({
       description={
         multi
           ? "This changes the installation owner's password. Every other account signs in with its own."
-          : "Remote browsers sign in as unsloth. The Unsloth Desktop App keeps signing in automatically."
+          : "Remote browsers sign in as unsloth. The JrupertBAC Desktop App keeps signing in automatically."
       }
     >
       <ChangePasswordDialog initial={status.passwordPending} onDone={onDone} />
@@ -441,7 +452,7 @@ export function RemoteAccessSection({
         <div className="flex items-center justify-between gap-x-4 gap-y-2 py-2.5">
           <h2 className="settings-heading flex min-w-0 items-center gap-2 text-base font-semibold font-heading">
             {title}
-            <AccessStatus status={status} />
+            <AccessStatus status={status} inline={true} />
           </h2>
           {actions}
         </div>
@@ -454,7 +465,7 @@ export function RemoteAccessSection({
     <SettingsSection title={title} badge={<AccessStatus status={status} />}>
       <SettingsRow
         label="Cloudflare URL"
-        description="Use Unsloth and its APIs from other devices over a secure, temporary Cloudflare URL."
+        description="Use JrupertBAC and its APIs from other devices over a secure, temporary Cloudflare URL."
       >
         {actions}
       </SettingsRow>
@@ -465,7 +476,7 @@ export function RemoteAccessSection({
 
       <SettingsRow
         label="Start automatically"
-        description="Create a new remote URL each time Unsloth starts. Stopping now won’t turn this off."
+        description="Create a new remote URL each time JrupertBAC starts. Stopping now won’t turn this off."
       >
         <Switch
           checked={status?.autoStart ?? false}

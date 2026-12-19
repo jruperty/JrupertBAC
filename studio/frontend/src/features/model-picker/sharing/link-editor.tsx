@@ -135,8 +135,8 @@ export function SharedRunConfigLinkEditor({
           <DialogTitle>Choose {mlx ? "an MLX" : "a GGUF"} model</DialogTitle>
           <DialogDescription>
             {mlx
-              ? "This link contains MLX settings without a model. Enter a Hugging Face MLX model ID or a local MLX folder on the machine running Unsloth to review the settings with that model."
-              : "This link contains settings without a model. Enter a Hugging Face GGUF model ID, a local GGUF path on the machine running Unsloth, or an Ollama reference to review the settings with that model."}
+              ? "This link contains MLX settings without a model. Enter a Hugging Face MLX model ID or a local MLX folder on the machine running JrupertBAC to review the settings with that model."
+              : "This link contains settings without a model. Enter a Hugging Face GGUF model ID, a local GGUF path on the machine running JrupertBAC, or an Ollama reference to review the settings with that model."}
           </DialogDescription>
         </DialogHeader>
         <form

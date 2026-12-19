@@ -204,7 +204,7 @@ export function GitHubCopilotConnect({
       title="GitHub Copilot subscription"
       description={
         connected
-          ? "Connected securely on this Unsloth installation."
+          ? "Connected securely on this JrupertBAC installation."
           : expired
             ? "Your saved authorization is no longer valid. Reconnect to continue."
             : "Authorize in your system browser with a GitHub device code. Tokens never enter browser storage."

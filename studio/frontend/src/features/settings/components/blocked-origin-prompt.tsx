@@ -65,7 +65,7 @@ export function BlockedOriginPrompt() {
           toast("A web page was blocked", {
             id: toastId(fresh.origin),
             className: "toast-action-pair",
-            description: `${fresh.origin} tried to call Unsloth. Allow it only if you recognise it.`,
+            description: `${fresh.origin} tried to call JrupertBAC. Allow it only if you recognise it.`,
             duration: Number.POSITIVE_INFINITY,
             action: { label: "Allow", onClick: () => void allow(fresh.origin) },
             cancel: {
