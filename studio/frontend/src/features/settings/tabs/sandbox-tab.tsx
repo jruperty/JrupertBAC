@@ -7,7 +7,7 @@ import { Input } from "@/components/ui/input";
 import { Spinner } from "@/components/ui/spinner";
 import { Switch } from "@/components/ui/switch";
 import { Textarea } from "@/components/ui/textarea";
-import { useIsAccountOwner } from "@/features/auth";
+import { useIsAccountOwner, useAccountCapabilities } from "@/features/auth";
 import {
   FullAccessConfirmDialog,
   SandboxSetupDialog,
@@ -391,6 +391,7 @@ function PermissionsSection() {
           <Switch
             aria-label={t(`settings.general.permissions.names.${option.value}`)}
             checked={choice.permissionMode === option.value}
+            disabled={!choice.sandboxEnabled && option.value !== "ask"}
             onCheckedChange={(on) => {
               if (on) choice.choose(option.value);
             }}
@@ -405,14 +406,17 @@ function PermissionsSection() {
 function SandboxLevelSection() {
   const t = useT();
   const activePermission = useActivePermissionMode();
+  const { sandboxEnabled } = useAccountCapabilities();
   const sandboxLevel = useChatRuntimeStore((s) => s.sandboxLevel);
   const setSandboxLevel = useChatRuntimeStore((s) => s.setSandboxLevel);
   const capability = useSandboxCapability(sandboxLevel === "high");
-  const { checked, disabled } = sandboxSwitchState(
+  const { checked, disabled: modeDisabled } = sandboxSwitchState(
     sandboxLevel,
     activePermission.value,
     capability,
   );
+  // Owner-disabled sandbox tools: show Disabled and lock Low and High, like full access.
+  const disabled = modeDisabled || !sandboxEnabled;
   const [setupOpen, setSetupOpen] = useState(false);
   const levelDescriptionId = useId();
   const pillId = useId();
@@ -428,12 +432,18 @@ function SandboxLevelSection() {
       <SettingsRow
         label={t("settings.sandbox.levelRowLabel")}
         description={
-          <span id={levelDescriptionId}>
-            <SelectedOptionDescription
-              name={t(SANDBOX_LEVEL_TEXT[activeLevel].name)}
-              detail={t(SANDBOX_LEVEL_TEXT[activeLevel].detail)}
-            />
-          </span>
+          !sandboxEnabled ? (
+            <span id={levelDescriptionId}>
+              {t("settings.sandbox.levelOffAccount")}
+            </span>
+          ) : (
+            <span id={levelDescriptionId}>
+              <SelectedOptionDescription
+                name={t(SANDBOX_LEVEL_TEXT[activeLevel].name)}
+                detail={t(SANDBOX_LEVEL_TEXT[activeLevel].detail)}
+              />
+            </span>
+          )
         }
       >
         {/* Same toggle as Follow-up behavior. */}

@@ -315,17 +315,22 @@ function SandboxLevelMenuPicker({ onOsSandboxMissing }: { onOsSandboxMissing?: (
 }
 
 /** The option rows shared by every permission dropdown or submenu. Non-full levels apply
- *  directly; picking Full access must go through the caller's danger confirmation. */
+ *  directly; picking Full access must go through the caller's danger confirmation. An account
+ *  whose owner disabled sandbox tools is locked to Ask for approval, like full access downgrades. */
 function useAccountPermissionMode() {
   const fullAccessAllowed = useFullAccessAllowed();
+  const { sandboxEnabled } = useAccountCapabilities();
   const permissionMode = useChatRuntimeStore((s) => s.permissionMode);
   const setPermissionMode = useChatRuntimeStore((s) => s.setPermissionMode);
   useEffect(() => {
     if (!fullAccessAllowed && permissionMode === "full") setPermissionMode("auto");
-  }, [fullAccessAllowed, permissionMode, setPermissionMode]);
+    if (!sandboxEnabled && permissionMode !== "ask") setPermissionMode("ask");
+  }, [fullAccessAllowed, sandboxEnabled, permissionMode, setPermissionMode]);
+  const unrestricted = !fullAccessAllowed && permissionMode === "full" ? "auto" : permissionMode;
   return {
-    permissionMode: !fullAccessAllowed && permissionMode === "full" ? "auto" : permissionMode,
+    permissionMode: sandboxEnabled ? unrestricted : "ask",
     fullAccessAllowed,
+    sandboxEnabled,
   };
 }
 
@@ -360,7 +365,7 @@ export function PermissionModeMenuItems({
   onRequestFullAccess: () => void;
 }) {
   const t = useT();
-  const { permissionMode, fullAccessAllowed } = useAccountPermissionMode();
+  const { permissionMode, fullAccessAllowed, sandboxEnabled } = useAccountPermissionMode();
   const setPermissionMode = useChatRuntimeStore((s) => s.setPermissionMode);
 
   return (
@@ -368,6 +373,7 @@ export function PermissionModeMenuItems({
       {PERMISSION_MODE_OPTIONS.filter((option) => fullAccessAllowed || option.value !== "full").map((option) => (
         <DropdownMenuItem
           key={option.value}
+          disabled={!sandboxEnabled && option.value !== "ask"}
           onSelect={() => {
             if (option.value === permissionMode) return;
             // Run automatically applies at once: without an OS sandbox the switch reads Low and
@@ -415,23 +421,27 @@ export function useActivePermissionMode() {
 }
 
 export function usePermissionModeChoice() {
-  const { fullAccessAllowed } = useAccountPermissionMode();
+  const { fullAccessAllowed, sandboxEnabled } = useAccountPermissionMode();
   const saved = useSyncExternalStore(
     useChatRuntimeStore.subscribe,
     loadDefaultPermissionMode,
     loadDefaultPermissionMode,
   );
   const live = useChatRuntimeStore((s) => s.permissionMode);
-  const permissionMode = settingsPermissionMode(live, saved, fullAccessAllowed);
+  const unrestricted = settingsPermissionMode(live, saved, fullAccessAllowed);
+  const permissionMode = sandboxEnabled ? unrestricted : "ask";
   const setPermissionMode = useChatRuntimeStore((s) => s.setDefaultPermissionMode);
   const [confirmOpen, setConfirmOpen] = useState(false);
   return {
     permissionMode,
+    sandboxEnabled,
     options: PERMISSION_MODE_OPTIONS.filter(
       (option) => fullAccessAllowed || option.value !== "full",
     ),
     choose: (mode: PermissionMode) => {
       if (mode === permissionMode) return;
+      // Owner-disabled sandbox tools: Ask for approval is the only selectable mode.
+      if (!sandboxEnabled && mode !== "ask") return;
       if (mode === "full") setConfirmOpen(true);
       else setPermissionMode(mode);
     },
@@ -565,11 +575,12 @@ export function PermissionModeDropdown({
   sandboxControls?: boolean;
 } = {}) {
   const t = useT();
-  const { permissionMode, fullAccessAllowed } = useAccountPermissionMode();
+  const { permissionMode, fullAccessAllowed, sandboxEnabled } = useAccountPermissionMode();
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [sandboxSetupOpen, setSandboxSetupOpen] = useState(false);
   const active = permissionModeOption(permissionMode);
   const ActiveIcon = active.icon;
+  const label = sandboxEnabled ? t(active.labelKey) : t("permissionMenu.sandboxDisabled");
 
   return (
     <>
@@ -579,11 +590,11 @@ export function PermissionModeDropdown({
             variant="picker"
             size="sm"
             className={cn("gap-1.5", triggerClassName)}
-            aria-label={t("permissionMenu.triggerLabel")}
+            aria-label={label}
           >
             <ActiveIcon className="size-3.5 shrink-0" strokeWidth={2} />
             <span className="min-w-0 flex-1 truncate text-left">
-              {t(active.labelKey)}
+              {label}
             </span>
             <HugeiconsIcon icon={ChevronDownStandardIcon} className="size-3.5 shrink-0 opacity-60" />
           </Button>
@@ -625,12 +636,13 @@ export function PermissionModeComposerPill({
   side?: "top" | "bottom";
 } = {}) {
   const t = useT();
-  const { permissionMode, fullAccessAllowed } = useAccountPermissionMode();
+  const { permissionMode, fullAccessAllowed, sandboxEnabled } = useAccountPermissionMode();
   const setBypassConfirmOpen = useChatRuntimeStore(
     (s) => s.setBypassConfirmOpen,
   );
   const active = permissionModeOption(permissionMode);
   const ActiveIcon = active.icon;
+  const label = sandboxEnabled ? t(active.labelKey) : t("permissionMenu.sandboxDisabled");
 
   return (
     <DropdownMenu>
@@ -638,14 +650,14 @@ export function PermissionModeComposerPill({
         <button
           type="button"
           className="composer-pill-btn composer-pill-permissions"
-          data-pill-label={t(active.labelKey)}
-          aria-label={t("permissionMenu.triggerLabel")}
+          data-pill-label={label}
+          aria-label={label}
           title={t("permissionMenu.change")}
         >
           <span className="composer-pill-glyph">
             <ActiveIcon className="size-[calc(15px*var(--ui-space-scale,1))]" strokeWidth={2} />
           </span>
-          <span>{t(active.labelKey)}</span>
+          <span>{label}</span>
           <HugeiconsIcon
             icon={ChevronDownStandardIcon}
             strokeWidth={1.5}

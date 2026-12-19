@@ -7767,6 +7767,7 @@ export const en = {
   permissionMenu: {
     triggerLabel: "Permission level for tool calls",
     change: "Change permissions",
+    sandboxDisabled: "Sandbox disabled",
     descriptions: {
       ask: "Ask before using tools or the internet",
       auto: "Only ask for actions that look risky",
