@@ -108,6 +108,7 @@ import {
 } from "@/features/native-intents";
 import { useMarkChatCompare } from "@/features/chat-background";
 import { isNpuModelId } from "@/features/npu";
+import { useAccountCapabilities } from "@/features/auth/account-capabilities";
 import { GuidedTour, useGuidedTourController } from "@/features/tour";
 import { isTauri } from "@/lib/api-base";
 // The images and video barrels export only their pages; the status calls alone keep those pages out of the chat chunk.
@@ -3045,6 +3046,7 @@ export function ChatPage({
   active,
 }: { search: ChatSearch; active: boolean }): ReactElement {
   const t = useT();
+  const canLoadModels = useAccountCapabilities().canLoadModels;
   const [contextMeterHost, setContextMeterHost] = useState<HTMLDivElement | null>(null);
   const showContextWindowUsage = useChatPreferencesStore(
     (s) => s.showContextWindowUsage,
@@ -5732,7 +5734,7 @@ export function ChatPage({
                 </TooltipContent>
               </Tooltip>
             ) : null}
-            {!settingsOpen && (
+            {!settingsOpen && canLoadModels && (
               <Tooltip>
                 <TooltipPrimitive.Trigger asChild={true}>
                   <button
