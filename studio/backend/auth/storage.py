@@ -421,6 +421,8 @@ _ACCOUNT_COLUMNS = (
     ("code_tools_enabled", "INTEGER NOT NULL DEFAULT 1"),
     # JSON list of Studio tool names the owner turned off for this account; NULL = none.
     ("disabled_tools", "TEXT"),
+    # JSON list of sidebar/menu section ids the owner hid from this account; NULL = none.
+    ("disabled_sections", "TEXT"),
 )
 
 
@@ -904,6 +906,11 @@ def _public_account(row) -> dict:
             if "disabled_tools" in row.keys()
             else []
         ),
+        "disabled_sections": (
+            (_decode_disabled_tools(row["disabled_sections"]) or [])
+            if "disabled_sections" in row.keys()
+            else []
+        ),
     }
 
 
@@ -1312,6 +1319,45 @@ def set_account_disabled_tools(account_id: str, names) -> dict:
                 _managed_account(conn, account_id)
                 conn.execute(
                     "UPDATE auth_user SET disabled_tools = ? WHERE account_id = ?",
+                    (payload, account_id),
+                )
+                result = _public_account(_managed_account(conn, account_id))
+        finally:
+            conn.close()
+    return result
+
+
+def account_disabled_sections(account_id: str) -> frozenset[str]:
+    """Sidebar/menu section ids the owner turned off for this account. The owner is never
+    restricted; an unreadable store raises, so enforcement can fail closed instead of granting."""
+    conn = get_connection()
+    try:
+        row = conn.execute(
+            "SELECT role, disabled_sections FROM auth_user WHERE account_id = ?",
+            (account_id,),
+        ).fetchone()
+    finally:
+        conn.close()
+    if row is None or row["role"] == "owner":
+        return frozenset()
+    decoded = _decode_disabled_tools(row["disabled_sections"])
+    if decoded is None:
+        raise ValueError("disabled_sections is unreadable")
+    return frozenset(decoded)
+
+
+def set_account_disabled_sections(account_id: str, ids) -> dict:
+    from auth.policy import account_mutation
+
+    payload = json.dumps(sorted({entry for entry in ids if isinstance(entry, str)}))
+    with account_mutation():
+        conn = get_connection()
+        try:
+            with conn:
+                conn.execute("BEGIN IMMEDIATE")
+                _managed_account(conn, account_id)
+                conn.execute(
+                    "UPDATE auth_user SET disabled_sections = ? WHERE account_id = ?",
                     (payload, account_id),
                 )
                 result = _public_account(_managed_account(conn, account_id))

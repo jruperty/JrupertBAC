@@ -22,6 +22,7 @@ export interface StudioAccount {
   web_search_enabled?: boolean;
   code_tools_enabled?: boolean;
   disabled_tools?: string[];
+  disabled_sections?: string[];
   display_name?: string | null;
   avatar_url?: string | null;
 }
@@ -128,6 +129,7 @@ export async function setAccountPermissions(
   webSearchEnabled: boolean,
   codeToolsEnabled: boolean,
   disabledTools?: string[],
+  disabledSections?: string[],
 ): Promise<void> {
   await accountsRequest(`${accountPath(accountId)}/permissions`, {
     method: "PUT",
@@ -138,6 +140,9 @@ export async function setAccountPermissions(
       web_search_enabled: webSearchEnabled,
       code_tools_enabled: codeToolsEnabled,
       ...(disabledTools === undefined ? {} : { disabled_tools: disabledTools }),
+      ...(disabledSections === undefined
+        ? {}
+        : { disabled_sections: disabledSections }),
     }),
   });
 }

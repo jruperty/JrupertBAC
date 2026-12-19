@@ -290,6 +290,10 @@ def set_account_permissions(account_id: str, payload: AccountPermissionsRequest)
                     detail = f"Unknown tools: {', '.join(unknown)}",
                 )
             result = storage.set_account_disabled_tools(account_id, payload.disabled_tools)
+        if payload.disabled_sections is not None:
+            result = storage.set_account_disabled_sections(
+                account_id, payload.disabled_sections
+            )
     if not payload.can_load_models:
         # A shared resident it may no longer load needs a fresh, gated load to join again.
         account_access.retire_resident_shares(account_id)

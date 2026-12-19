@@ -426,10 +426,12 @@ async def authenticated_account(current_subject: str = Depends(get_current_subje
             storage.account_permissions(account.account_id)
         )
         disabled_tools = sorted(storage.account_disabled_tools(account.account_id))
+        disabled_sections = sorted(storage.account_disabled_sections(account.account_id))
     except Exception:  # noqa: BLE001 - an unreadable store reports both off, like the gates
         can_load_models = sandbox_enabled = False
         web_search_enabled = code_tools_enabled = False
         disabled_tools = []
+        disabled_sections = []
     return {
         "account_id": account.account_id,
         "username": account.username,
@@ -440,6 +442,7 @@ async def authenticated_account(current_subject: str = Depends(get_current_subje
         "web_search_enabled": web_search_enabled,
         "code_tools_enabled": code_tools_enabled,
         "disabled_tools": disabled_tools,
+        "disabled_sections": disabled_sections,
     }
 
 

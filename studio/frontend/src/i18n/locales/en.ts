@@ -1130,6 +1130,7 @@ export const en = {
     brand: "unsloth",
     product: "Unsloth",
     accountMenu: "{name} account menu",
+    disabledByAdmin: "This has been disabled by the admin.",
     updateAvailable: "Update available",
     resize: {
       collapse: "Click to collapse",
@@ -1546,6 +1547,10 @@ export const en = {
       permissionsToolsTitle: "Chat tools",
       permissionsToolsHint:
         "Turn off individual tools this account's model can call. Python and Terminal are controlled above.",
+      permissionsSectionsTitle: "Sidebar and menu",
+      permissionsSectionsHint:
+        "Turn off sidebar pages and profile-menu items this account can open. Account and Appearance stay available.",
+      sectionsOff: "Some sidebar pages or menu items are turned off for this account.",
       toolWebSearch: "Web search",
       toolEditFile: "Edit files",
       toolViewImage: "View images",

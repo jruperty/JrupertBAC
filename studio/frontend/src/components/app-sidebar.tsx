@@ -330,6 +330,7 @@ import {
   fetchAuthStatus,
   logout,
   markDesktopSignedOut,
+  useAccountCapabilities,
   useIsAccountOwner,
 } from "@/features/auth";
 import { TOUR_OPEN_EVENT, getTourId, useTourAvailable } from "@/features/tour";
@@ -1463,6 +1464,23 @@ export function AppSidebar() {
     }),
   );
   const navigateFromRow = rowNavigation.go;
+  // Owner-disabled sidebar/menu sections: a basic user who tries one gets a notice, not the page.
+  const { disabledSections } = useAccountCapabilities();
+  const disabledSectionSet = useMemo(
+    () => new Set(disabledSections),
+    [disabledSections],
+  );
+  const guardSection = useCallback(
+    (id: string, run: () => void) =>
+      () => {
+        if (disabledSectionSet.has(id)) {
+          toast(t("shell.disabledByAdmin"));
+          return;
+        }
+        run();
+      },
+    [disabledSectionSet, t],
+  );
   useEffect(
     () =>
       router.subscribe("onResolved", () => rowNavigation.resolved()),
@@ -6697,7 +6715,7 @@ export function AppSidebar() {
                     }
                     spinner={rowState.spinner}
                     testId={`nav-row-${id}`}
-                    onClick={row.onClick}
+                    onClick={guardSection(id, row.onClick)}
                     onIntent={row.onIntent}
                     className={cn(
                       row.className,
@@ -6893,6 +6911,10 @@ export function AppSidebar() {
                             spinner: rowState.spinner,
                             onIntent: row.onIntent,
                             onOpen: () => {
+                              if (disabledSectionSet.has(id)) {
+                                toast(t("shell.disabledByAdmin"));
+                                return;
+                              }
                               setMoreOpen(false);
                               row.onClick();
                             },
@@ -6934,7 +6956,7 @@ export function AppSidebar() {
                             description={row.description}
                             spinner={rowState.spinner}
                             newAction={row.newAction}
-                            onSelect={row.onClick}
+                            onSelect={guardSection(id, row.onClick)}
                             onIntent={row.onIntent}
                           />
                         );
@@ -7399,10 +7421,10 @@ export function AppSidebar() {
                     return (
                       <DropdownMenuItem
                         key={item.id}
-                        onSelect={() => {
+                        onSelect={guardSection("api", () => {
                           navigateFromRow({ to: "/api-monitor" });
                           closeMobileIfOpen();
-                        }}
+                        })}
                       >
                         <HugeiconsIcon icon={ApiIcon} strokeWidth={1.75} className="size-[calc(18px*var(--ui-space-scale,1))]" />
                         <span>{t("shell.navigation.api")}</span>
@@ -7414,7 +7436,14 @@ export function AppSidebar() {
                       <DropdownMenuItem
                         key={item.id}
                         ref={anchorRef as React.Ref<HTMLDivElement>}
-                        onSelect={(e) => { e.preventDefault(); toggleTheme(); }}
+                        onSelect={(e) => {
+                          e.preventDefault();
+                          if (disabledSectionSet.has("darkMode")) {
+                            toast(t("shell.disabledByAdmin"));
+                            return;
+                          }
+                          toggleTheme();
+                        }}
                       >
                         {isDark ? <HugeiconsIcon icon={Sun03Icon} strokeWidth={1.75} className="size-icon" /> : <HugeiconsIcon icon={Moon02Icon} strokeWidth={1.75} className="size-icon" />}
                         <span>
@@ -7430,13 +7459,13 @@ export function AppSidebar() {
                     return (
                       <DropdownMenuItem
                         key={item.id}
-                        onSelect={() => {
+                        onSelect={guardSection("guidedTour", () => {
                           window.dispatchEvent(
                             new CustomEvent(TOUR_OPEN_EVENT, {
                               detail: { id: routeTourId },
                             }),
                           );
-                        }}
+                        })}
                       >
                         <HugeiconsIcon icon={CursorInfo02Icon} strokeWidth={1.75} className="size-icon" />
                         <span>{t("shell.navigation.guidedTour")}</span>
@@ -7448,7 +7477,9 @@ export function AppSidebar() {
                   return (
                     <DropdownMenuItem
                       key={item.id}
-                      onSelect={() => useSettingsDialogStore.getState().openDialog(settingsTabId)}
+                      onSelect={guardSection(settingsTabId, () =>
+                        useSettingsDialogStore.getState().openDialog(settingsTabId),
+                      )}
                     >
                       <HugeiconsIcon icon={tab.icon} strokeWidth={1.75} className="size-icon" />
                       <span>{t(tab.labelKey)}</span>

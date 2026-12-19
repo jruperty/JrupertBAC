@@ -51,6 +51,7 @@ def test_account_endpoint_uses_the_api_keys_account(account_client, name):
         "web_search_enabled": True,
         "code_tools_enabled": True,
         "disabled_tools": [],
+        "disabled_sections": [],
     }
     assert current_account().is_owner
 

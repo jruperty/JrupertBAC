@@ -44,7 +44,11 @@ import {
   AlertDialogTitle,
 } from "@/components/ui/alert-dialog";
 import { copyToClipboard } from "@/lib/copy-to-clipboard";
-import { useLocale, useT } from "@/i18n";
+import { useLocale, useT, type TranslationKey } from "@/i18n";
+import {
+  SIDEBAR_MENU_ITEM_IDS,
+  SIDEBAR_NAV_ITEM_IDS,
+} from "../stores/appearance-custom-store";
 import {
   Dialog,
   DialogContent,
@@ -89,6 +93,38 @@ const ACCOUNT_TOOL_SWITCHES = [
   { name: "search_knowledge_base", labelKey: "settings.accounts.toolSearchKnowledgeBase" },
 ] as const;
 
+// Sidebar pages + profile-menu items an owner can hide per account. Account (profile) and
+// Appearance stay available to everyone, so they are excluded here.
+const SECTION_LABELS: Record<string, TranslationKey> = {
+  hub: "shell.navigation.hub",
+  projects: "shell.navigation.projects",
+  library: "shell.navigation.library",
+  images: "shell.navigation.images",
+  video: "shell.navigation.video",
+  audio: "shell.navigation.audio",
+  train: "shell.navigation.train",
+  recipes: "shell.navigation.recipes",
+  api: "shell.navigation.api",
+  tasks: "shell.navigation.tasks",
+  translate: "shell.navigation.translate",
+  characters: "shell.navigation.characters",
+  monitor: "shell.navigation.monitor",
+  assistants: "shell.navigation.assistants",
+  darkMode: "shell.navigation.darkMode",
+  guidedTour: "shell.navigation.guidedTour",
+  resources: "settings.tabs.resources",
+  chat: "settings.tabs.chat",
+  connections: "settings.tabs.connections",
+};
+const ACCOUNT_NAV_SECTIONS: { id: string; labelKey?: TranslationKey }[] = [
+  ...new Set([
+    ...SIDEBAR_NAV_ITEM_IDS,
+    ...SIDEBAR_MENU_ITEM_IDS.filter(
+      (id) => id !== "profile" && id !== "appearance",
+    ),
+  ]),
+].map((id) => ({ id, labelKey: SECTION_LABELS[id] }));
+
 export function AccountsTab() {
   const owner = useIsAccountOwner();
   return owner ? <OwnerAccountsTab /> : null;
@@ -115,6 +151,7 @@ function OwnerAccountsTab() {
   const [permSearch, setPermSearch] = useState(true);
   const [permCodeTools, setPermCodeTools] = useState(true);
   const [permTools, setPermTools] = useState<string[]>([]);
+  const [permSections, setPermSections] = useState<string[]>([]);
   const [renaming, setRenaming] = useState<StudioAccount | null>(null);
   const [renameDraft, setRenameDraft] = useState("");
   const [allowlistText, setAllowlistText] = useState("");
@@ -412,6 +449,12 @@ function OwnerAccountsTab() {
                             {t("settings.accounts.toolsOff")}
                           </p>
                         ) : null}
+                        {account.role !== "owner" &&
+                        account.disabled_sections?.length ? (
+                          <p className="text-xs text-muted-foreground">
+                            {t("settings.accounts.sectionsOff")}
+                          </p>
+                        ) : null}
                         {setupHint(account) && (
                           <p className="text-xs text-amber-800 dark:text-amber-300">
                             {setupHint(account)}
@@ -569,6 +612,7 @@ function OwnerAccountsTab() {
                               setPermTools(account.disabled_tools ?? []);
                               setPermSearch(account.web_search_enabled !== false);
                               setPermCodeTools(account.code_tools_enabled !== false);
+                              setPermSections(account.disabled_sections ?? []);
                               setPermissions(account);
                             }}
                           >
@@ -961,6 +1005,7 @@ function OwnerAccountsTab() {
                   permSearch,
                   permCodeTools,
                   permTools,
+                  permSections,
                 );
                 setPermissions(null);
               });
@@ -1059,6 +1104,41 @@ function OwnerAccountsTab() {
                             enabled
                               ? current.filter((name) => name !== tool.name)
                               : [...current, tool.name],
+                          )
+                        }
+                      />
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+            <div className="space-y-2">
+              <p className="text-xs font-medium">
+                {t("settings.accounts.permissionsSectionsTitle")}
+              </p>
+              <p className="text-xs text-muted-foreground">
+                {t("settings.accounts.permissionsSectionsHint")}
+              </p>
+              <div className="max-h-56 space-y-3 overflow-y-auto rounded-lg border border-border/60 p-3">
+                {ACCOUNT_NAV_SECTIONS.map((section) => {
+                  const label = section.labelKey ? t(section.labelKey) : section.id;
+                  return (
+                    <div
+                      key={section.id}
+                      className="flex items-center justify-between gap-4"
+                    >
+                      <p className="min-w-0 break-words text-xs font-medium">
+                        {label}
+                      </p>
+                      <Switch
+                        aria-label={label}
+                        checked={!permSections.includes(section.id)}
+                        disabled={busy}
+                        onCheckedChange={(enabled) =>
+                          setPermSections((current) =>
+                            enabled
+                              ? current.filter((id) => id !== section.id)
+                              : [...current, section.id],
                           )
                         }
                       />

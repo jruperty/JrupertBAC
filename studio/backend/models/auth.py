@@ -197,6 +197,10 @@ class AccountPermissionsRequest(BaseModel):
         None,
         description = "Replacement list of Studio tool names to turn off; null leaves the list",
     )
+    disabled_sections: Optional[list[str]] = Field(
+        None,
+        description = "Replacement list of sidebar/menu section ids to hide; null leaves the list",
+    )
 
 
 class AccountResponse(BaseModel):
@@ -214,6 +218,7 @@ class AccountResponse(BaseModel):
     web_search_enabled: bool = True
     code_tools_enabled: bool = True
     disabled_tools: list[str] = Field(default_factory = list)
+    disabled_sections: list[str] = Field(default_factory = list)
     display_name: Optional[str] = None
     avatar_url: Optional[str] = None
 

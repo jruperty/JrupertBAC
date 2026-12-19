@@ -15,6 +15,7 @@ export type AccountCapabilities = {
   sandboxEnabled: boolean;
   webSearchEnabled: boolean;
   codeToolsEnabled: boolean;
+  disabledSections: string[];
 };
 
 const ALLOWED: AccountCapabilities = {
@@ -22,6 +23,7 @@ const ALLOWED: AccountCapabilities = {
   sandboxEnabled: true,
   webSearchEnabled: true,
   codeToolsEnabled: true,
+  disabledSections: [],
 };
 
 /** Owner edits land here within one interval; focus/visibility refetches close the gap. */
@@ -51,6 +53,9 @@ function refresh(): Promise<void> {
             sandboxEnabled: data.sandbox_enabled !== false,
             webSearchEnabled: data.web_search_enabled !== false,
             codeToolsEnabled: data.code_tools_enabled !== false,
+            disabledSections: Array.isArray(data.disabled_sections)
+              ? data.disabled_sections
+              : [],
           },
         };
       }

@@ -283,6 +283,32 @@ class TestSharedOwnerResident:
         assert account_access.joins_resident_runtime("chat", self.REF) is True
 
 
+class TestDisabledSections:
+    """Per-account sidebar/menu section switches: storage round-trip and owner exemption."""
+
+    def test_round_trips_sections(self, auth_db):
+        from auth import storage
+
+        storage.set_account_disabled_sections("acct-bob", ["train", "hub", "train"])
+        assert storage.account_disabled_sections("acct-bob") == frozenset({"train", "hub"})
+        accounts = {a["username"]: a for a in storage.list_accounts()}
+        assert accounts["bob"]["disabled_sections"] == ["hub", "train"]
+        assert accounts["owner"]["disabled_sections"] == []
+
+    def test_owner_never_restricted(self, auth_db):
+        from auth import storage
+
+        # The owner is exempt at read time; a write is rejected, so just assert the read.
+        assert storage.account_disabled_sections("owner") == frozenset()
+
+    def test_empty_clears(self, auth_db):
+        from auth import storage
+
+        storage.set_account_disabled_sections("acct-bob", ["train"])
+        storage.set_account_disabled_sections("acct-bob", [])
+        assert storage.account_disabled_sections("acct-bob") == frozenset()
+
+
 class TestDisabledTools:
     """Per-account tool switches: storage, the public row, and the policy gate."""
 
