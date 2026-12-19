@@ -22,10 +22,16 @@ import { DownloadApprovalDialog } from "@/features/browser/download-approval";
 import {
   AUTH_SESSION_CLEARED_EVENT,
   AUTH_SESSION_STORED_EVENT,
+  fetchDisabledSections,
   hasAuthToken,
   hasSettledAuthSession,
   useIsAccountOwner,
 } from "@/features/auth";
+import {
+  rememberBlockedSection,
+  sectionForRoute,
+  takeBlockedSection,
+} from "../section-route-guard";
 import type { ChatSearch } from "@/features/chat/chat-search";
 import { loadChatPage, loadedChatPage } from "@/features/chat/load-chat-page";
 import {
@@ -51,6 +57,7 @@ import { ManagedEngineOfferDialog } from "@/features/model-picker/components/man
 import { SharedRunConfigLinkHandler } from "@/features/model-picker/sharing/link-handler";
 import { backfillModelOverrides } from "@/features/model-picker/api/migrate-model-overrides";
 import { hydratePins } from "@/lib/pins-mirror";
+import { toast } from "@/lib/toast";
 import { usePersonalizationSync } from "@/features/profile";
 import { useDeviceSettingsSync } from "@/features/settings/hooks/use-device-settings-sync";
 import { ScheduledTaskRunNotifier } from "@/features/scheduled-tasks/run-notifier";
@@ -431,6 +438,14 @@ export const Route = createRootRoute({
     ) {
       throw redirect({ to: "/chat" });
     }
+    // The owner's section restrictions stop the page itself, not only the grayed menu entry: a
+    // typed or linked URL for a disabled section bounces to chat and explains itself on arrival.
+    const blockedSection = sectionForRoute(location.pathname, location.search);
+    if (blockedSection && (await fetchDisabledSections()).includes(blockedSection)) {
+      // Preloads stay silent; the marker rides to the landing page, which says it once.
+      if (!preload) rememberBlockedSection(blockedSection);
+      throw redirect({ to: "/chat" });
+    }
   },
   component: RootLayout,
 });
@@ -469,6 +484,12 @@ function RootLayout() {
   const videoDisabled =
     videoNavHint(chatOnlyMeasured, chatOnlyReason, videoCpuOptIn, cpuTraining) !== undefined;
   const isChatRoute = pathname === "/chat";
+  // A bounce from the section guard leaves its reason here; the page it lands on says it once.
+  // href, not pathname: a bounce back onto the page the user is already on still speaks.
+  const locationHref = useRouterState({ select: (s) => s.location.href });
+  useEffect(() => {
+    if (takeBlockedSection()) toast(t("shell.disabledByAdmin"));
+  }, [locationHref, t]);
   // The in-page titlebar, shared by Windows and Linux; the data-windows-* names predate Linux using it.
   const windowsTitlebar = shouldUseCustomWindowTitlebar();
   const windowsWallpaperPage = !isChatRoute && windowsTitlebar;

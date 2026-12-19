@@ -34,6 +34,7 @@ globalThis.fetch = (async (url: string) => {
 const { fetchDeviceType, forgetMeasuredVerdict, usePlatformStore } = await import("../src/config/env.ts");
 const { isServedByMlx } = await import("../src/features/model-picker/model-config/per-model-config.ts");
 const { routeNeedsHardware } = await import("../src/config/hardware-verdict.ts");
+const { sectionForRoute } = await import("../src/app/section-route-guard.ts");
 
 function reset() {
   store.set("unsloth_auth_token", "token");
@@ -158,10 +159,12 @@ test("the real route guard keeps hover preloads cold and starts detection on nav
   const beforeLoad = new Function(
     "fetchDeviceType", "routeNeedsHardware", "usePlatformStore",
     "isChatOnlyAllowed", "waitsOutUnknownVerdict", "redirect",
+    "sectionForRoute", "fetchDisabledSections", "rememberBlockedSection",
     "return async ({ location, preload }) => {" + match[1] + "};",
   )(
     fetchDeviceType, routeNeedsHardware, usePlatformStore,
     () => true, () => true, () => { throw new Error("unexpected redirect"); },
+    sectionForRoute, async () => [], () => {},
   ) as (options: { location: { pathname: string }; preload: boolean }) => Promise<void>;
 
   await beforeLoad({ location: { pathname: "/studio" }, preload: true });
@@ -248,10 +251,12 @@ test("a deferred verdict neither redirects nor blocks Train entry points on a gu
   const beforeLoad = new Function(
     "fetchDeviceType", "routeNeedsHardware", "usePlatformStore",
     "isChatOnlyAllowed", "waitsOutUnknownVerdict", "redirect",
+    "sectionForRoute", "fetchDisabledSections", "rememberBlockedSection",
     "return async ({ location, preload }) => {" + match[1] + "};",
   )(
     fetchDeviceType, routeNeedsHardware, usePlatformStore,
     () => false, () => false, () => { throw new Error("redirected"); },
+    sectionForRoute, async () => [], () => {},
   ) as (options: { location: { pathname: string }; preload: boolean }) => Promise<void>;
 
   await beforeLoad({ location: { pathname: "/settings" }, preload: false });

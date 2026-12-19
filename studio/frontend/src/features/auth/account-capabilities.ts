@@ -29,13 +29,17 @@ const ALLOWED: AccountCapabilities = {
 /** Owner edits land here within one interval; focus/visibility refetches close the gap. */
 const REFRESH_INTERVAL_MS = 20_000;
 
-let cache: { token: string | null; caps: AccountCapabilities } = { token: null, caps: ALLOWED };
+let cache: { token: string | null; caps: AccountCapabilities; updatedAt: number } = {
+  token: null,
+  caps: ALLOWED,
+  updatedAt: 0,
+};
 let inflight: Promise<void> | null = null;
 
 function refresh(): Promise<void> {
   const token = getAuthToken();
   if (!token) {
-    cache = { token: null, caps: ALLOWED };
+    cache = { token: null, caps: ALLOWED, updatedAt: 0 };
     return Promise.resolve();
   }
   if (inflight) return inflight;
@@ -48,6 +52,7 @@ function refresh(): Promise<void> {
         const data = await response.json();
         cache = {
           token,
+          updatedAt: Date.now(),
           caps: {
             canLoadModels: data.can_load_models !== false,
             sandboxEnabled: data.sandbox_enabled !== false,
@@ -66,6 +71,20 @@ function refresh(): Promise<void> {
     }
   })();
   return inflight;
+}
+
+/** Route-guard read: the signed-in account's disabled sections. Reuses the poll cache while it
+ *  is fresh so navigation adds no request; otherwise fetches once. An unknown read stays allowed,
+ *  matching the display policy above — this is display policy too; the server enforces what it
+ *  enforces. The owner's read comes back empty from the server, so the owner is never bounced. */
+export async function fetchDisabledSections(): Promise<readonly string[]> {
+  const token = getAuthToken();
+  if (!token) return [];
+  if (cache.token === token && Date.now() - cache.updatedAt < REFRESH_INTERVAL_MS) {
+    return cache.caps.disabledSections;
+  }
+  await refresh();
+  return cache.token === token ? cache.caps.disabledSections : [];
 }
 
 export function useAccountCapabilities(): AccountCapabilities {
