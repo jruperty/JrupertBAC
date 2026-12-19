@@ -26,7 +26,7 @@ import {
   snapshotQueuedTextPrompt,
   type QueuedPrompt,
 } from "@/features/chat/utils/queued-text-attachments";
-import { getAuthSessionEpoch } from "@/features/auth";
+import { getAuthSessionEpoch, useAccountCapabilities } from "@/features/auth";
 import {
   useChatWelcomeShown,
   useMarkChatWelcome,
@@ -7019,6 +7019,7 @@ const PillGlyph: FC<{ children: ReactNode }> = ({ children }) => (
 
 const WebSearchToggle: FC = () => {
   const t = useT();
+  const { webSearchEnabled } = useAccountCapabilities();
   const modelLoaded = useChatRuntimeStore(
     (s) => !!s.params.checkpoint && !s.modelLoading,
   );
@@ -7048,11 +7049,13 @@ const WebSearchToggle: FC = () => {
   // Disable only when a loaded model lacks the capability; with no model the
   // tool can still be pre-selected, matching the + menu.
   const disabled = modelLoaded && !(supportsTools || supportsBuiltinWebSearch);
+  // Owner can turn Search off for the account: gray the pill out.
+  const pillDisabled = disabled || !webSearchEnabled;
 
   return (
     <button
       type="button"
-      disabled={disabled}
+      disabled={pillDisabled}
       onClick={() => {
         const next = !toolsEnabled;
         setToolsEnabled(next);
@@ -7064,7 +7067,7 @@ const WebSearchToggle: FC = () => {
       }}
       className="composer-pill-btn"
       data-pill-label="Search"
-      data-active={toolsEnabled && !disabled ? "true" : "false"}
+      data-active={toolsEnabled && !pillDisabled ? "true" : "false"}
       aria-label={toolsEnabled ? t("chatComposer.disableWebSearch") : t("chatComposer.enableWebSearch")}
     >
       <PillGlyph>
@@ -7077,6 +7080,7 @@ const WebSearchToggle: FC = () => {
 
 const CodeToolsToggle: FC = () => {
   const t = useT();
+  const { codeToolsEnabled: accountCodeToolsEnabled } = useAccountCapabilities();
   const modelLoaded = useChatRuntimeStore(
     (s) => !!s.params.checkpoint && !s.modelLoading,
   );
@@ -7088,15 +7092,17 @@ const CodeToolsToggle: FC = () => {
   const codeToolsEnabled = useChatRuntimeStore(codeToolsOn);
   const setCodeToolsEnabled = useChatRuntimeStore((s) => s.setCodeToolsEnabled);
   const disabled = modelLoaded && !(supportsTools || supportsBuiltinCodeExecution);
+  // Owner can turn Tools off for the account: gray the pill out.
+  const pillDisabled = disabled || !accountCodeToolsEnabled;
 
   return (
     <button
       type="button"
-      disabled={disabled}
+      disabled={pillDisabled}
       onClick={() => setCodeToolsEnabled(!codeToolsEnabled)}
       className="composer-pill-btn"
       data-pill-label="Tools"
-      data-active={codeToolsEnabled && !disabled ? "true" : "false"}
+      data-active={codeToolsEnabled && !pillDisabled ? "true" : "false"}
       aria-label={
         codeToolsEnabled ? t("chatComposer.disableTools") : t("chatComposer.enableTools")
       }
@@ -7316,6 +7322,10 @@ const ComposerToolsMenu: FC<{
   );
   // Disable only when a loaded model lacks the capability; with no model the
   // tool can still be pre-selected, matching the pill logic above.
+  const {
+    webSearchEnabled: accountWebSearchEnabled,
+    codeToolsEnabled: accountCodeToolsEnabled,
+  } = useAccountCapabilities();
   const searchDisabled =
     modelLoaded && !(supportsTools || supportsBuiltinWebSearch);
   const codeDisabled =
@@ -7796,9 +7806,9 @@ const ComposerToolsMenu: FC<{
     ),
     webSearch: (
         <DropdownMenuItem
-          disabled={searchDisabled}
+          disabled={searchDisabled || !accountWebSearchEnabled}
           className={
-            toolsEnabled && !searchDisabled
+            toolsEnabled && !searchDisabled && accountWebSearchEnabled
               ? "text-primary font-medium"
               : undefined
           }
@@ -7827,9 +7837,9 @@ const ComposerToolsMenu: FC<{
     ),
     tools: (
         <DropdownMenuItem
-          disabled={codeDisabled}
+          disabled={codeDisabled || !accountCodeToolsEnabled}
           className={
-            codeToolsEnabled && !codeDisabled
+            codeToolsEnabled && !codeDisabled && accountCodeToolsEnabled
               ? "text-primary font-medium"
               : undefined
           }
