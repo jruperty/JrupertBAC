@@ -8698,6 +8698,10 @@ export const en = {
     },
   },
   composerModelPicker: {
+    loadingDisabled: {
+      title: "Model loading is disabled",
+      hint: "Ask the Unsloth owner to enable model loading for your account. You can still chat with the model they have loaded.",
+    },
     chip: {
       selectModel: "Select model",
       ariaLabel: "Model: {model}",

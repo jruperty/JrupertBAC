@@ -6357,6 +6357,16 @@ export function ComposerModelPicker({
             />
           </>
         ) : isExpanded ? (
+          !canLoadModels ? (
+            <div className="flex flex-col items-center gap-1 px-4 py-8 text-center">
+              <span className="text-ui-14 font-medium text-foreground">
+                {t("composerModelPicker.loadingDisabled.title")}
+              </span>
+              <span className="text-ui-12 text-muted-foreground">
+                {t("composerModelPicker.loadingDisabled.hint")}
+              </span>
+            </div>
+          ) : (
           <>
             <div className="relative flex shrink-0 items-center gap-1">
               <div
@@ -6728,6 +6738,7 @@ export function ComposerModelPicker({
             </div>
             <ListScrollbar target={listRef} />
           </>
+          )
         ) : (
           <div className="group/collapsed flex h-[calc(32px*var(--ui-space-scale,1))] w-full shrink-0 items-center max-md:h-10">
             <button
