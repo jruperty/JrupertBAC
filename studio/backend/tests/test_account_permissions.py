@@ -193,8 +193,8 @@ class TestSandboxGate:
 
 class TestSharedOwnerResident:
     """The chat model the owner loaded is shared with every account: visible and chat-able
-    even with can_load_models off. An owner-set allowlist still refuses it, and only the
-    owner's sharers may control (stop/unload) it."""
+    even with can_load_models off. An owner-set allowlist still refuses it; control (stop/unload)
+    belongs to the owner's sharers or to any account with model-loading rights."""
 
     REF = "unsloth/shared-gguf"
 
@@ -247,14 +247,23 @@ class TestSharedOwnerResident:
             account_access.require_model_access(self.REF)
         assert account_access.resident_hidden("chat", self.REF) is True
 
-    def test_non_sharer_cannot_control_it(self, auth_db, bob_context, owner_resident):
+    def test_non_sharer_cannot_control_it(self, auth_db, bob_context, owner_resident, monkeypatch):
         from fastapi import HTTPException
 
+        from auth import storage
         from hub.services.models import account_access
 
+        monkeypatch.setattr(storage, "account_permissions", lambda account_id: (False, True))
         with pytest.raises(HTTPException) as exc:
             account_access.require_resident_control("chat", self.REF)
         assert exc.value.status_code == 404
+
+    def test_loading_enabled_allows_control(self, auth_db, bob_context, owner_resident):
+        # Bob defaults to can_load_models=1: an account with loading rights may control the
+        # shared owner resident even without having joined it.
+        from hub.services.models import account_access
+
+        account_access.require_resident_control("chat", self.REF)  # must not raise
 
     def test_sharer_keeps_control(self, auth_db, bob_context, owner_resident):
         from hub.services.models import account_access

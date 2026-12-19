@@ -39,7 +39,7 @@ import {
   type ModelConfigHandoffRequest,
   createModelConfigHandoffRequestId,
 } from "@/features/model-picker";
-import { useIsAccountOwner } from "@/features/auth";
+import { useAccountCapabilities, useIsAccountOwner } from "@/features/auth";
 import { loadedModelLabel } from "@/features/loaded-models";
 import { isNpuModelId, useNpuDisplayNames } from "@/features/npu";
 import {
@@ -1081,6 +1081,7 @@ export function ApiMonitorPage(): ReactElement {
   const signalReady = useAppShellReadySignal();
   const isMobileShell = useIsMobileShell();
   const { pinned } = useSidebar();
+  const { canLoadModels } = useAccountCapabilities();
   const tour = useGuidedTourController({
     id: "api-monitor",
     steps: apiMonitorTourSteps,
@@ -1766,31 +1767,33 @@ export function ApiMonitorPage(): ReactElement {
                       : "Reload"}
                 </Button>
               </ToolbarTooltip>
-              <ToolbarTooltip label={ejectLabel}>
-                <Button
-                  type="button"
-                  variant="outline"
-                  size="sm"
-                  onClick={() =>
-                    void (served.length > 1
-                      ? ejectAll()
-                      : ejectServed(served[0]))
-                  }
-                  disabled={ejecting || modelLoading || served.length === 0}
-                  className="gap-1.5 rounded-full"
-                >
-                  <HugeiconsIcon
-                    icon={RemoveCircleIcon}
-                    strokeWidth={1.75}
-                    className={cn("size-4", ejecting && "animate-pulse")}
-                  />
-                  {ejecting
-                    ? "Ejecting"
-                    : served.length > 1
-                      ? "Eject all"
-                      : "Eject"}
-                </Button>
-              </ToolbarTooltip>
+              {canLoadModels ? (
+                <ToolbarTooltip label={ejectLabel}>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="sm"
+                    onClick={() =>
+                      void (served.length > 1
+                        ? ejectAll()
+                        : ejectServed(served[0]))
+                    }
+                    disabled={ejecting || modelLoading || served.length === 0}
+                    className="gap-1.5 rounded-full"
+                  >
+                    <HugeiconsIcon
+                      icon={RemoveCircleIcon}
+                      strokeWidth={1.75}
+                      className={cn("size-4", ejecting && "animate-pulse")}
+                    />
+                    {ejecting
+                      ? "Ejecting"
+                      : served.length > 1
+                        ? "Eject all"
+                        : "Eject"}
+                  </Button>
+                </ToolbarTooltip>
+              ) : null}
             </div>
             {reload.error ? (
               <span
@@ -1838,7 +1841,7 @@ export function ApiMonitorPage(): ReactElement {
                       <span className="order-3 ml-auto flex shrink-0 items-center gap-0.5 justify-self-end @3xl/served:order-none @3xl/served:ml-0">
                         {settingsButton(model)}
                         {reloadButton(model)}
-                        {ejectButton(model)}
+                        {canLoadModels && ejectButton(model)}
                       </span>
                     </div>
                   ))}

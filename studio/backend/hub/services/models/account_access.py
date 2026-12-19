@@ -575,8 +575,10 @@ def require_resident_control(modality: str, reference: str | None = None) -> Non
         and managed_account()
         and _owner_chat_resident()
         and not resident_shared_with(modality, current_account_id())
+        and not model_loading_allowed()
     ):
-        # Shared for chat, not for control: a non-sharer may not stop or unload the owner's model.
+        # Shared for chat, not for control: without loading rights a non-sharer may not stop
+        # or unload the owner's model; an account with loading rights may.
         raise HTTPException(status_code = 404, detail = "Model not found")
 
 

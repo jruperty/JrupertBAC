@@ -6181,7 +6181,7 @@ export function ComposerModelPicker({
             >
               {modelLoading || pending ? (
                 <Spinner className="size-[calc(14px*var(--ui-space-scale,1))] shrink-0" />
-              ) : chosenName && chosenEjectable ? (
+              ) : chosenName && canEject ? (
                 <Hint label={t("composerModelPicker.chip.ejectModel")}>
                   {/* biome-ignore lint/a11y/useKeyWithClickEvents: mouse-only shortcut; keyboard and screen readers eject from the panel. */}
                   <span
