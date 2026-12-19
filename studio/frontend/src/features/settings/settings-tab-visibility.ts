@@ -5,6 +5,7 @@ import type { SettingsTab } from "./stores/settings-dialog-store";
 
 // Tabs whose every route is owner-only (installation-wide settings), so managed accounts would only
 // see 403s; Sandbox is excluded: only OS sections are owner-only (SandboxTab skips them).
+// Import/Export reads the installation's own conversations and imports, so it joins them.
 export const OWNER_ONLY_SETTINGS_TABS: ReadonlySet<SettingsTab> = new Set<SettingsTab>([
   "accounts",
   "resources",
@@ -12,6 +13,7 @@ export const OWNER_ONLY_SETTINGS_TABS: ReadonlySet<SettingsTab> = new Set<Settin
   "agents",
   "computer-use",
   "debugging",
+  "import-export",
 ]);
 
 // Tabs that mirror a hideable sidebar/profile section: when the owner turns the section off for a
