@@ -419,11 +419,19 @@ def identity(nonce: str, request: Request) -> dict:
 async def authenticated_account(current_subject: str = Depends(get_current_subject)) -> dict:
     from utils.account_context import current_account
     account = current_account()
+    # Display policy for the session's own UI; the server enforces the same flags elsewhere.
+    from auth import storage
+    try:
+        can_load_models, sandbox_enabled = storage.account_permissions(account.account_id)
+    except Exception:  # noqa: BLE001 - an unreadable store reports both off, like the gates
+        can_load_models = sandbox_enabled = False
     return {
         "account_id": account.account_id,
         "username": account.username,
         "role": account.role,
         "via_api_key": account.via_api_key,
+        "can_load_models": can_load_models,
+        "sandbox_enabled": sandbox_enabled,
     }
 
 

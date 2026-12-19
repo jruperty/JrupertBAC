@@ -46,8 +46,23 @@ def test_account_endpoint_uses_the_api_keys_account(account_client, name):
         "username": "unsloth" if name == "owner" else "alice",
         "role": "owner" if name == "owner" else "user",
         "via_api_key": True,
+        "can_load_models": True,
+        "sandbox_enabled": True,
     }
     assert current_account().is_owner
+
+
+def test_account_endpoint_exposes_capability_flags(account_client):
+    client, keys, alice_id = account_client
+    storage.set_account_permissions(alice_id, False, False)
+    response = client.get("/api/auth/account", headers = {"Authorization": f"Bearer {keys['alice']}"})
+    assert response.status_code == 200
+    body = response.json()
+    assert body["can_load_models"] is False
+    assert body["sandbox_enabled"] is False
+    owner = client.get("/api/auth/account", headers = {"Authorization": f"Bearer {keys['owner']}"})
+    assert owner.json()["can_load_models"] is True
+    assert owner.json()["sandbox_enabled"] is True
 
 
 @pytest.mark.parametrize("route", ["account", "model-access"])

@@ -189,3 +189,86 @@ class TestSandboxGate:
         monkeypatch.setattr(storage, "account_permissions", boom)
         assert tool_policy.account_sandbox_enabled() is False
         assert tool_policy.os_tool_block_message("terminal") is not None
+
+
+class TestSharedOwnerResident:
+    """The chat model the owner loaded is shared with every account: visible and chat-able
+    even with can_load_models off. An owner-set allowlist still refuses it, and only the
+    owner's sharers may control (stop/unload) it."""
+
+    REF = "unsloth/shared-gguf"
+
+    @pytest.fixture
+    def owner_resident(self, auth_db, monkeypatch):
+        from hub.services.models import account_access
+
+        monkeypatch.setattr(
+            account_access, "_resident_accounts", {"chat": ("owner", frozenset({self.REF}))}
+        )
+        monkeypatch.setattr(account_access, "_resident_sharers", {})
+        monkeypatch.setattr(account_access, "_allowlists", {})
+        return self.REF
+
+    def test_visible_to_basic_user(self, auth_db, bob_context, owner_resident):
+        from hub.services.models import account_access
+
+        assert account_access.resident_hidden("chat", self.REF) is False
+
+    def test_chat_with_it_allowed_while_loading_disabled(
+        self, auth_db, bob_context, owner_resident, monkeypatch
+    ):
+        from auth import storage
+        from hub.services.models import account_access
+
+        monkeypatch.setattr(storage, "account_permissions", lambda account_id: (False, True))
+        account_access.require_model_access(self.REF)  # must not raise
+
+    def test_other_models_still_blocked_while_loading_disabled(
+        self, auth_db, bob_context, owner_resident, monkeypatch
+    ):
+        from fastapi import HTTPException
+
+        from auth import storage
+        from hub.services.models import account_access
+
+        monkeypatch.setattr(storage, "account_permissions", lambda account_id: (False, True))
+        with pytest.raises(HTTPException) as exc:
+            account_access.require_model_access("someone/other-model")
+        assert exc.value.status_code == 403
+
+    def test_allowlist_still_refuses_it(self, auth_db, bob_context, owner_resident, monkeypatch):
+        from fastapi import HTTPException
+
+        from auth import storage
+        from hub.services.models import account_access
+
+        monkeypatch.setattr(storage, "account_model_allowlist", lambda account_id: ("other/*",))
+        with pytest.raises(HTTPException):
+            account_access.require_model_access(self.REF)
+        assert account_access.resident_hidden("chat", self.REF) is True
+
+    def test_non_sharer_cannot_control_it(self, auth_db, bob_context, owner_resident):
+        from fastapi import HTTPException
+
+        from hub.services.models import account_access
+
+        with pytest.raises(HTTPException) as exc:
+            account_access.require_resident_control("chat", self.REF)
+        assert exc.value.status_code == 404
+
+    def test_sharer_keeps_control(self, auth_db, bob_context, owner_resident):
+        from hub.services.models import account_access
+
+        account_access._resident_sharers["chat"] = {"acct-bob"}
+        account_access.require_resident_control("chat", self.REF)  # must not raise
+
+    def test_owner_unaffected(self, auth_db, owner_resident):
+        from hub.services.models import account_access
+
+        assert account_access.resident_hidden("chat", self.REF) is False
+        account_access.require_resident_control("chat", self.REF)
+
+    def test_basic_user_joining_the_owner_resident(self, auth_db, bob_context, owner_resident):
+        from hub.services.models import account_access
+
+        assert account_access.joins_resident_runtime("chat", self.REF) is True

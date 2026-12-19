@@ -359,6 +359,36 @@ def _resident_loader(modality: str) -> str | None:
     return gpu_arbiter.owner_account(modality) if gpu_arbiter.holds(modality) else None
 
 
+def _owner_chat_resident() -> bool:
+    """True when the owner loaded the resident chat model: every account may chat on it."""
+    if not policy.installation_has_managed_accounts():
+        return False
+    loader = _resident_loader("chat")
+    return loader is not None and loader == OWNER.account_id
+
+
+def _is_shared_owner_resident(reference) -> bool:
+    """The owner's resident chat model under any of its load-time spellings: the owner's load
+    authorized it, so callers do not re-prove visibility or loading rights for it."""
+    if not isinstance(reference, str) or not reference.strip():
+        return False
+    recorded = _resident_accounts.get("chat")
+    if recorded is None or recorded[0] != OWNER.account_id:
+        return False
+    target = reference.strip()
+    target_repo = _reference_repo_id(target)
+    for ref in recorded[1]:
+        if not isinstance(ref, str) or not ref.strip():
+            continue
+        ref = ref.strip()
+        if ref == target or normalize_path(ref) == normalize_path(target):
+            return True
+        ref_repo = _reference_repo_id(ref)
+        if ref_repo is not None and ref_repo == target_repo:
+            return True
+    return False
+
+
 def shares_resident_with_others(modality: str) -> bool:
     """Whether release_shared_resident would drop the caller's share, without dropping it."""
     if not policy.installation_has_managed_accounts():
@@ -466,6 +496,9 @@ def resident_hidden(modality: str | None = None, reference: str | None = None) -
         return True
     if modality is not None and resident_shared_with(modality, current_account_id()):
         return False
+    # The owner's loaded chat model is shared: every account sees it, even without a load.
+    if modality == "chat" and _owner_chat_resident():
+        return False
     from core.inference import gpu_arbiter
 
     if modality is None:
@@ -489,6 +522,9 @@ def resident_hidden(modality: str | None = None, reference: str | None = None) -
 def joins_resident_runtime(modality: str, reference: str | None = None) -> bool:
     """A managed caller that did not load the resident: an ordinary load joins it (#12365)."""
     if resident_hidden(modality, reference):
+        return True
+    # The owner's shared chat model joins for every account, visible or not to its loader.
+    if modality == "chat" and _owner_chat_resident() and _resident_loader(modality) != current_account_id():
         return True
     if not managed_account() or not resident_shared_with(modality, current_account_id()):
         return False
@@ -533,6 +569,14 @@ def require_idle_other_accounts(path: str | None = None) -> None:
 def require_resident_control(modality: str, reference: str | None = None) -> None:
     require_idle_other_accounts()
     if resident_hidden(modality, reference):
+        raise HTTPException(status_code = 404, detail = "Model not found")
+    if (
+        modality == "chat"
+        and managed_account()
+        and _owner_chat_resident()
+        and not resident_shared_with(modality, current_account_id())
+    ):
+        # Shared for chat, not for control: a non-sharer may not stop or unload the owner's model.
         raise HTTPException(status_code = 404, detail = "Model not found")
 
 
@@ -1174,6 +1218,13 @@ def require_model_access(
     offline: bool = False,
     hf_token = None,
 ) -> None:
+    if repo_type == "model" and _is_shared_owner_resident(reference):
+        # The owner's load authorized the resident; chatting on it is not loading. An
+        # owner-set allowlist still refuses it; visibility and the loading flag do not apply.
+        repo_id = _reference_repo_id(reference.strip())
+        if repo_id is not None and not model_allowed(repo_id):
+            raise HTTPException(status_code = 403, detail = MODEL_NOT_ALLOWED)
+        return
     require_model_loading_allowed()
     access_options = {"offline": True} if offline else {}
     if not model_visible(reference, repo_type = repo_type, **access_options):
