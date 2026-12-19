@@ -10,6 +10,7 @@ import {
   PencilEdit02Icon,
   PlusSignIcon,
   Search01Icon,
+  Shield01Icon,
   UserBlock01Icon,
   UserCheck01Icon,
 } from "@hugeicons/core-free-icons";
@@ -18,6 +19,7 @@ import { HugeiconsIcon } from "@hugeicons/react";
 import { Tick02Icon } from "@/lib/tick-icon";
 import { cn } from "@/lib/utils";
 import { Spinner } from "@/components/ui/spinner";
+import { Switch } from "@/components/ui/switch";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -59,6 +61,7 @@ import {
   renameAccount,
   setAccountActive,
   setAccountModelAllowlist,
+  setAccountPermissions,
   setOwnerLoginAlias,
   type AccountSetupCode,
   type StudioAccount,
@@ -95,6 +98,9 @@ function OwnerAccountsTab() {
   const [resetting, setResetting] = useState<StudioAccount | null>(null);
   const [retiring, setRetiring] = useState<StudioAccount | null>(null);
   const [modelAccess, setModelAccess] = useState<StudioAccount | null>(null);
+  const [permissions, setPermissions] = useState<StudioAccount | null>(null);
+  const [permModels, setPermModels] = useState(true);
+  const [permSandbox, setPermSandbox] = useState(true);
   const [renaming, setRenaming] = useState<StudioAccount | null>(null);
   const [renameDraft, setRenameDraft] = useState("");
   const [allowlistText, setAllowlistText] = useState("");
@@ -280,7 +286,7 @@ function OwnerAccountsTab() {
         </Button>
       </div>
 
-      {error && !confirming && !editorOpen && !modelAccess && !renaming && (
+      {error && !confirming && !editorOpen && !modelAccess && !permissions && !renaming && (
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-destructive/20 bg-destructive/5 p-3">
           <p
             role="alert"
@@ -374,6 +380,18 @@ function OwnerAccountsTab() {
                               {t("settings.accounts.modelAccessLimited")}
                             </p>
                           ) : null}
+                        {account.role !== "owner" &&
+                        account.can_load_models === false ? (
+                          <p className="text-xs text-muted-foreground">
+                            {t("settings.accounts.modelLoadingOff")}
+                          </p>
+                        ) : null}
+                        {account.role !== "owner" &&
+                        account.sandbox_enabled === false ? (
+                          <p className="text-xs text-muted-foreground">
+                            {t("settings.accounts.sandboxOff")}
+                          </p>
+                        ) : null}
                         {setupHint(account) && (
                           <p className="text-xs text-amber-800 dark:text-amber-300">
                             {setupHint(account)}
@@ -521,6 +539,22 @@ function OwnerAccountsTab() {
                               aria-hidden="true"
                             />
                             {t("settings.accounts.modelAccess")}
+                          </DropdownMenuItem>
+                          <DropdownMenuItem
+                            disabled={busy}
+                            onSelect={() => {
+                              setError(null);
+                              setPermModels(account.can_load_models ?? true);
+                              setPermSandbox(account.sandbox_enabled ?? true);
+                              setPermissions(account);
+                            }}
+                          >
+                            <HugeiconsIcon
+                              icon={Shield01Icon}
+                              className="size-4"
+                              aria-hidden="true"
+                            />
+                            {t("settings.accounts.permissions")}
                           </DropdownMenuItem>
                           <DropdownMenuItem
                             disabled={busy}
@@ -848,6 +882,110 @@ function OwnerAccountsTab() {
                 disabled={busy}
                 onClick={() => {
                   setModelAccess(null);
+                  setError(null);
+                }}
+              >
+                {t("settings.accounts.cancel")}
+              </Button>
+              <Button type="submit" variant="dark" disabled={busy}>
+                {busy && <Spinner label={t("common.loading")} />}
+                {t("settings.accounts.modelAccessSave")}
+              </Button>
+            </DialogFooter>
+          </form>
+        </DialogContent>
+      </Dialog>
+      <Dialog
+        open={permissions !== null}
+        onOpenChange={(open) => {
+          if (open || busy) return;
+          setPermissions(null);
+          setError(null);
+        }}
+      >
+        <DialogContent
+          className="sm:max-w-md max-sm:max-w-[calc(100%-2rem)]"
+          onCloseAutoFocus={(event) => {
+            event.preventDefault();
+            const trigger = actionTrigger.current;
+            (trigger?.isConnected && !trigger.disabled
+              ? trigger
+              : createTrigger.current
+            )?.focus({ preventScroll: true });
+          }}
+        >
+          <DialogHeader>
+            <DialogTitle className="break-words">
+              {t("settings.accounts.permissionsTitle", {
+                username: permissions?.username ?? "",
+              })}
+            </DialogTitle>
+            <DialogDescription>
+              {t("settings.accounts.permissionsDescription")}
+            </DialogDescription>
+          </DialogHeader>
+          <form
+            className="space-y-6"
+            onSubmit={(event) => {
+              event.preventDefault();
+              const target = permissions;
+              if (busy || !target) return;
+              void perform(async () => {
+                await setAccountPermissions(
+                  target.account_id,
+                  permModels,
+                  permSandbox,
+                );
+                setPermissions(null);
+              });
+            }}
+          >
+            <div className="space-y-4">
+              <div className="flex items-center justify-between gap-4">
+                <div className="min-w-0 space-y-0.5">
+                  <p className="text-xs font-medium">
+                    {t("settings.accounts.allowModelLoading")}
+                  </p>
+                  <p className="text-xs text-muted-foreground">
+                    {t("settings.accounts.allowModelLoadingHint")}
+                  </p>
+                </div>
+                <Switch
+                  aria-label={t("settings.accounts.allowModelLoading")}
+                  checked={permModels}
+                  disabled={busy}
+                  onCheckedChange={setPermModels}
+                />
+              </div>
+              <div className="flex items-center justify-between gap-4">
+                <div className="min-w-0 space-y-0.5">
+                  <p className="text-xs font-medium">
+                    {t("settings.accounts.allowSandboxTools")}
+                  </p>
+                  <p className="text-xs text-muted-foreground">
+                    {t("settings.accounts.allowSandboxToolsHint")}
+                  </p>
+                </div>
+                <Switch
+                  aria-label={t("settings.accounts.allowSandboxTools")}
+                  checked={permSandbox}
+                  disabled={busy}
+                  onCheckedChange={setPermSandbox}
+                />
+              </div>
+            </div>
+            {error && (
+              <p role="alert" className="break-words text-xs text-destructive">
+                {error}
+              </p>
+            )}
+            <DialogFooter>
+              <Button
+                type="button"
+                variant="ghost"
+                disabled={busy}
+                onClick={() => {
+                  setPermissions(null);
                   setError(null);
                 }}
               >

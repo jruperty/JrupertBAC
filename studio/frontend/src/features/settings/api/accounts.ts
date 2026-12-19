@@ -16,6 +16,9 @@ export interface StudioAccount {
   // null = every model; set by the owner per account.
   model_allowlist?: string[] | null;
   login_alias?: string | null;
+  // Owner-set capability flags; absent/true = allowed.
+  can_load_models?: boolean;
+  sandbox_enabled?: boolean;
   display_name?: string | null;
   avatar_url?: string | null;
 }
@@ -113,6 +116,20 @@ export async function setAccountModelAllowlist(
     method: "PUT",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ model_allowlist: allowlist }),
+  });
+}
+export async function setAccountPermissions(
+  accountId: string,
+  canLoadModels: boolean,
+  sandboxEnabled: boolean,
+): Promise<void> {
+  await accountsRequest(`${accountPath(accountId)}/permissions`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      can_load_models: canLoadModels,
+      sandbox_enabled: sandboxEnabled,
+    }),
   });
 }
 export async function setOwnerLoginAlias(
