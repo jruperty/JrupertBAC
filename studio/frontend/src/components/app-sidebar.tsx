@@ -6690,6 +6690,7 @@ export function AppSidebar() {
               {inlineNavIds.map((id) => {
                 const row = navRows[id];
                 const rowState = resolveNavRowState(row);
+                const sectionDisabled = disabledSectionSet.has(id);
                 return (
                   <NavItem
                     key={id}
@@ -6719,7 +6720,8 @@ export function AppSidebar() {
                     onIntent={row.onIntent}
                     className={cn(
                       row.className,
-                      row.dimmed && "opacity-50",
+                      (row.dimmed || sectionDisabled) && "opacity-50",
+                      sectionDisabled && "cursor-not-allowed",
                       id === "images" && "group/images-item",
                       id === "audio" && "group/audio-item",
                     )}
@@ -6899,13 +6901,14 @@ export function AppSidebar() {
                       {overflowNavIds.map((id) => {
                         const row = navRows[id];
                         const rowState = resolveNavRowState(row);
+                        const sectionDisabled = disabledSectionSet.has(id);
                         if (id === "images" || id === "audio") {
                           const submenu = {
                             icon: row.icon,
                             label: row.label,
                             badge: row.badge,
                             active: row.active,
-                            disabled: rowState.disabled,
+                            disabled: rowState.disabled || sectionDisabled,
                             tooltip: rowState.tooltip,
                             description: row.description,
                             spinner: rowState.spinner,
@@ -6946,7 +6949,7 @@ export function AppSidebar() {
                             badge={row.badge}
                             active={row.active}
                             disabled={rowState.disabled}
-                            dimmed={row.dimmed}
+                            dimmed={row.dimmed || sectionDisabled}
                             // A menu item holds no button, but selecting it runs the same action.
                             tooltip={
                               row.tooltipAction && !rowState.pending
@@ -7417,10 +7420,15 @@ export function AppSidebar() {
                     the separator are pinned. */}
                 {sidebarMenu.map((item) => {
                   if (!item.visible) return null;
+                  const sectionDisabled = disabledSectionSet.has(item.id);
+                  const sectionCls = sectionDisabled
+                    ? "opacity-50 cursor-not-allowed"
+                    : undefined;
                   if (item.id === "api") {
                     return (
                       <DropdownMenuItem
                         key={item.id}
+                        className={sectionCls}
                         onSelect={guardSection("api", () => {
                           navigateFromRow({ to: "/api-monitor" });
                           closeMobileIfOpen();
@@ -7435,6 +7443,7 @@ export function AppSidebar() {
                     return (
                       <DropdownMenuItem
                         key={item.id}
+                        className={sectionCls}
                         ref={anchorRef as React.Ref<HTMLDivElement>}
                         onSelect={(e) => {
                           e.preventDefault();
@@ -7459,6 +7468,7 @@ export function AppSidebar() {
                     return (
                       <DropdownMenuItem
                         key={item.id}
+                        className={sectionCls}
                         onSelect={guardSection("guidedTour", () => {
                           window.dispatchEvent(
                             new CustomEvent(TOUR_OPEN_EVENT, {
@@ -7477,6 +7487,7 @@ export function AppSidebar() {
                   return (
                     <DropdownMenuItem
                       key={item.id}
+                      className={sectionCls}
                       onSelect={guardSection(settingsTabId, () =>
                         useSettingsDialogStore.getState().openDialog(settingsTabId),
                       )}
