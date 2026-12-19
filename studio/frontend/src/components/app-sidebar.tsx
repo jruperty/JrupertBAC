@@ -7554,7 +7554,7 @@ export function AppSidebar() {
                 <HugeiconsIcon icon={Logout05Icon} strokeWidth={1.75} className="size-icon" />
                 <span>{t("shell.navigation.logOut")}</span>
               </DropdownMenuItem>
-              {!isTauri && (
+              {!isTauri && isOwner && (
                 <DropdownMenuItem onSelect={() => setShutdownOpen(true)}>
                   <HugeiconsIcon icon={PowerIcon} strokeWidth={1.75} className="size-icon" />
                   <span>{t("common.shutdown")}</span>

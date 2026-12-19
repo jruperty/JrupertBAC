@@ -4,7 +4,7 @@
 import { ShutdownDialog } from "@/components/shutdown-dialog";
 import { Button } from "@/components/ui/button";
 import { usePlatformStore } from "@/config/env";
-import { getAuthToken } from "@/features/auth";
+import { getAuthToken, useIsAccountOwner } from "@/features/auth";
 import { useNpuStatus } from "@/features/npu";
 import { openOnboarding } from "@/features/onboarding/store";
 import { removeTrainingUnloadGuard } from "@/features/training";
@@ -162,6 +162,7 @@ export function AboutTab() {
     (s) => s.consumeScrollTarget,
   );
   const [shutdownOpen, setShutdownOpen] = useState(false);
+  const isOwner = useIsAccountOwner();
   const [installSource, setInstallSource] = useState<
     UpdateInstallSource | "loading"
   >("loading");
@@ -412,7 +413,7 @@ export function AboutTab() {
         </SettingsRow>
       </SettingsSection>
 
-      {!isTauri && (
+      {!isTauri && isOwner && (
         <SettingsSection danger={true} title={t("settings.about.dangerZone")}>
           <SettingsRow
             label={t("settings.about.shutDownStudio")}
