@@ -1538,6 +1538,11 @@ export const en = {
       allowSandboxTools: "Allow sandbox tools",
       allowSandboxToolsHint: "When off, Python and Terminal tool calls are refused.",
       toolsOff: "Some chat tools are turned off for this account.",
+      permissionsSearch: "Search",
+      permissionsSearchHint: "Lets the model search the web in chat.",
+      permissionsCodeTools: "Tools",
+      permissionsCodeToolsHint:
+        "Lets the model use code tools (Python, Terminal, edit files, view images) in chat.",
       permissionsToolsTitle: "Chat tools",
       permissionsToolsHint:
         "Turn off individual tools this account's model can call. Python and Terminal are controlled above.",

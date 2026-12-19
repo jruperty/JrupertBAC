@@ -70,7 +70,7 @@ class TestMigration:
         storage._auth_schema_ready.clear()
         assert {"account_id", "can_load_models", "sandbox_enabled"} <= columns
         assert tuple(row[1:]) == (1, 1)
-        assert storage.account_permissions(account_id) == (True, True)
+        assert storage.account_permissions(account_id) == (True, True, True, True)
 
 
 class TestStorage:
@@ -84,13 +84,13 @@ class TestStorage:
     def test_permissions_default_on(self, auth_db):
         from auth import storage
 
-        assert storage.account_permissions("acct-bob") == (True, True)
+        assert storage.account_permissions("acct-bob") == (True, True, True, True)
 
     def test_owner_is_never_restricted(self, auth_db):
         from auth import storage
 
         storage.set_account_permissions("acct-bob", False, False)
-        assert storage.account_permissions("owner") == (True, True)
+        assert storage.account_permissions("owner") == (True, True, True, True)
 
     def test_set_permissions_roundtrip(self, auth_db):
         from auth import storage
@@ -98,7 +98,7 @@ class TestStorage:
         result = storage.set_account_permissions("acct-bob", False, True)
         assert result["can_load_models"] is False
         assert result["sandbox_enabled"] is True
-        assert storage.account_permissions("acct-bob") == (False, True)
+        assert storage.account_permissions("acct-bob") == (False, True, True, True)
 
     def test_public_account_exposes_flags(self, auth_db):
         from auth import storage
@@ -333,6 +333,31 @@ class TestDisabledTools:
         monkeypatch.setattr(storage, "account_disabled_tools", boom)
         assert account_disabled_tool_names() == frozenset()
         assert account_tool_block_message("web_search") is None
+
+    def test_search_flag_blocks_web_search(self, auth_db, bob_context):
+        from auth import storage
+        from state.tool_policy import account_disabled_tool_names
+
+        storage.set_account_permissions("acct-bob", True, True, False, True)
+        names = account_disabled_tool_names()
+        assert "web_search" in names
+        assert "python" not in names
+
+    def test_code_tools_flag_blocks_the_group(self, auth_db, bob_context):
+        from auth import storage
+        from state.tool_policy import account_disabled_tool_names
+
+        storage.set_account_permissions("acct-bob", True, True, True, False)
+        names = account_disabled_tool_names()
+        assert {"python", "terminal", "edit_file", "view_image"} <= names
+        assert "web_search" not in names
+
+    def test_flags_default_on_and_owner_unrestricted(self, auth_db, bob_context):
+        from auth import storage
+        from state.tool_policy import account_disabled_tool_names
+
+        assert storage.account_permissions("acct-bob")[2:] == (True, True)
+        assert account_disabled_tool_names() == frozenset()
 
     def test_request_tools_hide_disabled(self, auth_db, bob_context, monkeypatch):
         """The chat request's tool list drops the account's disabled tools entirely."""

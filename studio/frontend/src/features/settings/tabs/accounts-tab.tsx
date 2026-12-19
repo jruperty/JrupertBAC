@@ -112,6 +112,8 @@ function OwnerAccountsTab() {
   const [permissions, setPermissions] = useState<StudioAccount | null>(null);
   const [permModels, setPermModels] = useState(true);
   const [permSandbox, setPermSandbox] = useState(true);
+  const [permSearch, setPermSearch] = useState(true);
+  const [permCodeTools, setPermCodeTools] = useState(true);
   const [permTools, setPermTools] = useState<string[]>([]);
   const [renaming, setRenaming] = useState<StudioAccount | null>(null);
   const [renameDraft, setRenameDraft] = useState("");
@@ -565,6 +567,8 @@ function OwnerAccountsTab() {
                               setPermModels(account.can_load_models ?? true);
                               setPermSandbox(account.sandbox_enabled ?? true);
                               setPermTools(account.disabled_tools ?? []);
+                              setPermSearch(account.web_search_enabled !== false);
+                              setPermCodeTools(account.code_tools_enabled !== false);
                               setPermissions(account);
                             }}
                           >
@@ -954,6 +958,8 @@ function OwnerAccountsTab() {
                   target.account_id,
                   permModels,
                   permSandbox,
+                  permSearch,
+                  permCodeTools,
                   permTools,
                 );
                 setPermissions(null);
@@ -991,6 +997,38 @@ function OwnerAccountsTab() {
                   checked={permSandbox}
                   disabled={busy}
                   onCheckedChange={setPermSandbox}
+                />
+              </div>
+              <div className="flex items-center justify-between gap-4">
+                <div className="min-w-0 space-y-0.5">
+                  <p className="text-xs font-medium">
+                    {t("settings.accounts.permissionsSearch")}
+                  </p>
+                  <p className="text-xs text-muted-foreground">
+                    {t("settings.accounts.permissionsSearchHint")}
+                  </p>
+                </div>
+                <Switch
+                  aria-label={t("settings.accounts.permissionsSearch")}
+                  checked={permSearch}
+                  disabled={busy}
+                  onCheckedChange={setPermSearch}
+                />
+              </div>
+              <div className="flex items-center justify-between gap-4">
+                <div className="min-w-0 space-y-0.5">
+                  <p className="text-xs font-medium">
+                    {t("settings.accounts.permissionsCodeTools")}
+                  </p>
+                  <p className="text-xs text-muted-foreground">
+                    {t("settings.accounts.permissionsCodeToolsHint")}
+                  </p>
+                </div>
+                <Switch
+                  aria-label={t("settings.accounts.permissionsCodeTools")}
+                  checked={permCodeTools}
+                  disabled={busy}
+                  onCheckedChange={setPermCodeTools}
                 />
               </div>
             </div>

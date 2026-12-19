@@ -273,7 +273,11 @@ def set_account_model_access(account_id: str, payload: AccountModelAccessRequest
 def set_account_permissions(account_id: str, payload: AccountPermissionsRequest):
     with _account_errors():
         result = storage.set_account_permissions(
-            account_id, payload.can_load_models, payload.sandbox_enabled
+            account_id,
+            payload.can_load_models,
+            payload.sandbox_enabled,
+            payload.web_search_enabled,
+            payload.code_tools_enabled,
         )
         if payload.disabled_tools is not None:
             from core.inference.tools import ALL_TOOLS

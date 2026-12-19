@@ -2,6 +2,7 @@
 // Copyright 2026-present the Unsloth AI Inc. team. All rights reserved. See /studio/LICENSE.AGPL-3.0
 
 import "@/i18n/en/surfaces";
+import { useAccountCapabilities } from "@/features/auth";
 import {
   engineDisplayName,
   engineForModel,
@@ -910,6 +911,11 @@ export function SharedComposer({
   const setToolsEnabled = useChatRuntimeStore((s) => s.setToolsEnabled);
   const codeToolsEnabled = useChatRuntimeStore(codeToolsOn);
   const setCodeToolsEnabled = useChatRuntimeStore((s) => s.setCodeToolsEnabled);
+  // Owner-set Search/Tools flags: gray the pills out when the account may not use them.
+  const {
+    webSearchEnabled: accountWebSearchEnabled,
+    codeToolsEnabled: accountCodeToolsEnabled,
+  } = useAccountCapabilities();
   const createImageEnabled = useCreateImageStore((s) => s.enabled);
   const mcpEnabledForChat = useChatRuntimeStore((s) => s.mcpEnabledForChat);
   const setMcpEnabledForChat = useChatRuntimeStore(
@@ -3148,7 +3154,7 @@ export function SharedComposer({
             <PermissionModeComposerPill side="top" />
             <button
               type="button"
-              disabled={searchDisabled}
+              disabled={searchDisabled || !accountWebSearchEnabled}
               onClick={() => {
                 const next = !toolsEnabled;
                 setToolsEnabled(next);
@@ -3162,7 +3168,7 @@ export function SharedComposer({
               }}
               className="composer-pill-btn"
               data-pill-label="Search"
-              data-active={toolsEnabled && !searchDisabled ? "true" : "false"}
+              data-active={toolsEnabled && !searchDisabled && accountWebSearchEnabled ? "true" : "false"}
               aria-label={
                 toolsEnabled ? t("chatComposer.disableWebSearch") : t("chatComposer.enableWebSearch")
               }
@@ -3174,11 +3180,11 @@ export function SharedComposer({
             </button>
             <button
               type="button"
-              disabled={codeDisabled}
+              disabled={codeDisabled || !accountCodeToolsEnabled}
               onClick={() => setCodeToolsEnabled(!codeToolsEnabled)}
               className="composer-pill-btn"
               data-pill-label="Tools"
-              data-active={codeToolsEnabled && !codeDisabled ? "true" : "false"}
+              data-active={codeToolsEnabled && !codeDisabled && accountCodeToolsEnabled ? "true" : "false"}
               aria-label={
                 codeToolsEnabled
                   ? t("chatComposer.disableTools")

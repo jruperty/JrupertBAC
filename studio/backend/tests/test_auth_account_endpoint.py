@@ -48,6 +48,8 @@ def test_account_endpoint_uses_the_api_keys_account(account_client, name):
         "via_api_key": True,
         "can_load_models": True,
         "sandbox_enabled": True,
+        "web_search_enabled": True,
+        "code_tools_enabled": True,
         "disabled_tools": [],
     }
     assert current_account().is_owner
@@ -55,16 +57,20 @@ def test_account_endpoint_uses_the_api_keys_account(account_client, name):
 
 def test_account_endpoint_exposes_capability_flags(account_client):
     client, keys, alice_id = account_client
-    storage.set_account_permissions(alice_id, False, False)
+    storage.set_account_permissions(alice_id, False, False, False, False)
     response = client.get("/api/auth/account", headers = {"Authorization": f"Bearer {keys['alice']}"})
     assert response.status_code == 200
     body = response.json()
     assert body["can_load_models"] is False
     assert body["sandbox_enabled"] is False
+    assert body["web_search_enabled"] is False
+    assert body["code_tools_enabled"] is False
     assert body["disabled_tools"] == []
     owner = client.get("/api/auth/account", headers = {"Authorization": f"Bearer {keys['owner']}"})
     assert owner.json()["can_load_models"] is True
     assert owner.json()["sandbox_enabled"] is True
+    assert owner.json()["web_search_enabled"] is True
+    assert owner.json()["code_tools_enabled"] is True
 
 
 @pytest.mark.parametrize("route", ["account", "model-access"])

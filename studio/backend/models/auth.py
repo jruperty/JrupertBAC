@@ -186,6 +186,13 @@ class AccountPermissionsRequest(BaseModel):
     sandbox_enabled: bool = Field(
         description = "False blocks the Python and Terminal sandbox tools for this account"
     )
+    web_search_enabled: bool = Field(
+        True, description = "False blocks the chat's web search (Search pill) for this account"
+    )
+    code_tools_enabled: bool = Field(
+        True,
+        description = "False blocks the chat's code tools (Tools pill) for this account",
+    )
     disabled_tools: Optional[list[str]] = Field(
         None,
         description = "Replacement list of Studio tool names to turn off; null leaves the list",
@@ -204,6 +211,8 @@ class AccountResponse(BaseModel):
     login_alias: Optional[str] = None
     can_load_models: bool = True
     sandbox_enabled: bool = True
+    web_search_enabled: bool = True
+    code_tools_enabled: bool = True
     disabled_tools: list[str] = Field(default_factory = list)
     display_name: Optional[str] = None
     avatar_url: Optional[str] = None

@@ -8,10 +8,24 @@ import { AUTH_SESSION_CLEARED_EVENT, AUTH_SESSION_STORED_EVENT, getAuthToken } f
 
 /** The owner-set capability flags for the signed-in account. Display policy only: the server
  *  enforces the same flags on every gated route. An unknown read stays allowed, so a slow or
- *  failed read never hides a control the server would accept; the next load settles it. */
-export type AccountCapabilities = { canLoadModels: boolean; sandboxEnabled: boolean };
+ *  failed read never hides a control the server would accept; the next load settles it.
+ *  Polls so an owner's change shows up on the basic user's side without a refresh. */
+export type AccountCapabilities = {
+  canLoadModels: boolean;
+  sandboxEnabled: boolean;
+  webSearchEnabled: boolean;
+  codeToolsEnabled: boolean;
+};
 
-const ALLOWED: AccountCapabilities = { canLoadModels: true, sandboxEnabled: true };
+const ALLOWED: AccountCapabilities = {
+  canLoadModels: true,
+  sandboxEnabled: true,
+  webSearchEnabled: true,
+  codeToolsEnabled: true,
+};
+
+/** Owner edits land here within one interval; focus/visibility refetches close the gap. */
+const REFRESH_INTERVAL_MS = 20_000;
 
 let cache: { token: string | null; caps: AccountCapabilities } = { token: null, caps: ALLOWED };
 let inflight: Promise<void> | null = null;
@@ -35,6 +49,8 @@ function refresh(): Promise<void> {
           caps: {
             canLoadModels: data.can_load_models !== false,
             sandboxEnabled: data.sandbox_enabled !== false,
+            webSearchEnabled: data.web_search_enabled !== false,
+            codeToolsEnabled: data.code_tools_enabled !== false,
           },
         };
       }
@@ -58,7 +74,19 @@ export function useAccountCapabilities(): AccountCapabilities {
     window.addEventListener(AUTH_SESSION_CLEARED_EVENT, sync);
     window.addEventListener("storage", sync);
     void refresh().then(sync);
+    // Live updates: poll while mounted, and refetch when the tab regains focus/visibility.
+    const timer = window.setInterval(() => {
+      void refresh().then(sync);
+    }, REFRESH_INTERVAL_MS);
+    const refetchVisible = () => {
+      if (document.visibilityState === "visible") void refresh().then(sync);
+    };
+    document.addEventListener("visibilitychange", refetchVisible);
+    window.addEventListener("focus", refetchVisible);
     return () => {
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", refetchVisible);
+      window.removeEventListener("focus", refetchVisible);
       window.removeEventListener(AUTH_SESSION_STORED_EVENT, sync);
       window.removeEventListener(AUTH_SESSION_CLEARED_EVENT, sync);
       window.removeEventListener("storage", sync);
